@@ -3,7 +3,7 @@
 
 Fetch original bytes from immutable upstream revisions or verify an existing external
 cache. The descriptor contains hashes and provenance only, not PDFs or raw ground truth.
-Use --build-from-stages PARSEBENCH OLMOCR to regenerate it from verified external staging.
+Use --build-from-stages PARSEBENCH OLMOCR OMNIDOCBENCH to regenerate it from verified external staging.
 """
 
 import argparse
@@ -18,18 +18,18 @@ from corpus_tools.pool import THIRD_PARTY_SOURCE_JOBS, add_jobs_argument, map_pa
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source", choices=sorted(SOURCES), action="append", help="repeatable; default: both sources")
+    parser.add_argument("--source", choices=sorted(SOURCES), action="append", help="repeatable; default: every source")
     parser.add_argument("--root", type=Path, help="external cache; default: ~/.cache/xberg/reference-benchmarks")
     parser.add_argument("--manifest", type=Path, default=INVENTORY_PATH)
     parser.add_argument("--verify-only", action="store_true", help="verify all selected local files without network")
-    parser.add_argument("--build-from-stages", nargs=2, type=Path, metavar=("PARSEBENCH", "OLMOCR"))
+    parser.add_argument("--build-from-stages", nargs=3, type=Path, metavar=("PARSEBENCH", "OLMOCR", "OMNIDOCBENCH"))
     add_jobs_argument(parser, default=THIRD_PARTY_SOURCE_JOBS)
     args = parser.parse_args(argv)
     try:
         if args.build_from_stages:
             if args.source or args.root or args.verify_only:
                 parser.error("--build-from-stages cannot be combined with acquisition options")
-            count = build_inventory(args.build_from_stages[0], args.build_from_stages[1], args.manifest)
+            count = build_inventory(*args.build_from_stages, args.manifest)
             print(f"generated {count} metadata pins at {args.manifest}")
             return 0
         return _acquire(args)

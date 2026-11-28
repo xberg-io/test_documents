@@ -6,7 +6,7 @@ from dataclasses import replace
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from corpus_tools.benchmark_inventory import build_inventory
+from corpus_tools.benchmark_inventory import _omnidocbench, build_inventory
 from corpus_tools.benchmark_upstreams import (
     INVENTORY_PATH,
     AssetPin,
@@ -20,6 +20,8 @@ from corpus_tools.http import RetryPolicy
 
 PAYLOAD = b"%PDF-1.4\nsynthetic integrity control"
 REVISION = "54a96a6fb6a2bd3b297e59869491db4d3625b711"
+OMNIDOC_DATASET_REVISION = "aa1ee96d106dbe53d0ae59474d75c6e6d9b53fec"
+OMNIDOC_PDF_REVISION = "f5f559bddf50e36f7f9899d842d0006f13ce8afc"
 
 
 class StubTransport:
@@ -152,13 +154,30 @@ class UpstreamAcquisitionTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "duplicate"):
             load_inventory(manifest)
 
-    def test_committed_inventory_has_every_pdf_and_jsonl(self):
+    def test_committed_inventory_has_every_pdf_and_annotation_file(self):
         inventory = load_inventory()
-        self.assertEqual(len(inventory), 1493)
-        self.assertEqual(sum(asset.kind == "pdf" for asset in inventory), 1487)
+        self.assertEqual(len(inventory), 2475)
+        self.assertEqual(sum(asset.kind == "pdf" for asset in inventory), 2468)
         self.assertEqual(sum(asset.kind == "jsonl" for asset in inventory), 6)
+        self.assertEqual(sum(asset.kind == "json" for asset in inventory), 1)
         self.assertEqual(sum(asset.source == "parsebench-tables" for asset in inventory), 504)
         self.assertEqual(sum(asset.source == "olmocr-issue2331" for asset in inventory), 989)
+        self.assertEqual(sum(asset.source == "omnidocbench-v1" for asset in inventory), 982)
+
+    def test_omnidocbench_pdfs_resolve_at_the_pdf_revision_and_annotations_at_the_dataset_revision(self):
+        pins = {asset.kind: asset for asset in load_inventory() if asset.source == "omnidocbench-v1"}
+        self.assertIn(f"/resolve/{OMNIDOC_PDF_REVISION}/ori_pdfs/", pins["pdf"].url)
+        self.assertTrue(pins["json"].url.endswith(f"/resolve/{OMNIDOC_DATASET_REVISION}/OmniDocBench.json"))
+
+    def test_omnidocbench_pdf_pinned_at_the_annotation_revision_is_rejected(self):
+        asset = next(a for a in load_inventory() if a.source == "omnidocbench-v1" and a.kind == "pdf")
+        with self.assertRaisesRegex(ValueError, "pinned"):
+            validate_pin(replace(asset, url=asset.url.replace(OMNIDOC_PDF_REVISION, OMNIDOC_DATASET_REVISION)))
+
+    def test_omnidocbench_rejects_a_jsonl_annotation_kind(self):
+        asset = next(a for a in load_inventory() if a.source == "omnidocbench-v1" and a.kind == "json")
+        with self.assertRaisesRegex(ValueError, "kind"):
+            validate_pin(replace(asset, kind="jsonl"))
 
     def test_changed_source_revision_cannot_relabel_pinned_assets(self):
         value = json.loads(INVENTORY_PATH.read_text())
@@ -195,8 +214,15 @@ class UpstreamAcquisitionTest(unittest.TestCase):
         stage.joinpath("hf-table-tree.json").write_text("[]")
         output = self.root / "inventory.json"
         with self.assertRaisesRegex(ValueError, "tree metadata changed"):
-            build_inventory(stage, self.root / "olmocr-stage", output)
+            build_inventory(stage, self.root / "olmocr-stage", self.root / "omnidocbench-stage", output)
         self.assertFalse(output.exists())
+
+    def test_omnidocbench_generator_rejects_a_changed_hub_tree(self):
+        stage = self.root / "omnidocbench-stage"
+        stage.mkdir()
+        stage.joinpath("hf-ori_pdfs-tree.json").write_text("[]")
+        with self.assertRaisesRegex(ValueError, "tree metadata changed"):
+            _omnidocbench(stage)
 
     def test_missing_inventory_object_cannot_look_complete(self):
         value = json.loads(INVENTORY_PATH.read_text())

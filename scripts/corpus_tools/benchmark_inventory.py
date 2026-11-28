@@ -19,6 +19,10 @@ OLMOCR_TREE_SHA256 = {
     "headers_footers": "97b6eaeb6aa298fc81c43370e02a4fc3165ad2fdc2261f63c5b2bd1de72a53c9",
 }
 OLMOCR_BENCH_TREE_SHA256 = "41f60caa7836fa5ef3bd8b2ebbeae6c9fcde73daa23f1d8931d7f682009a4824"
+# Saved Hub tree listings (/api/datasets/opendatalab/OmniDocBench/tree/<revision>[/ori_pdfs]):
+# the annotation revision's root and the PDF revision's ori_pdfs/ directory. ~keep
+OMNIDOCBENCH_ROOT_TREE_SHA256 = "36bb0aaad3c5b4371dd5aa230a796d3ff4eecc2cd3630a462aa865a2bd372963"
+OMNIDOCBENCH_PDF_TREE_SHA256 = "9f5fb3f6718c16fb853575d57dee45d659c90b236a35ca55f9296af7fd1e03d3"
 
 
 def _rows(value: object) -> list[dict[str, object]]:
@@ -185,9 +189,43 @@ def _olmocr(root: Path) -> dict[str, dict[str, object]]:
     return objects
 
 
-def build_inventory(parsebench: Path, olmocr: Path, destination: Path) -> int:
+def _omnidocbench(root: Path) -> dict[str, dict[str, object]]:
+    """Pin ori_pdfs/ and OmniDocBench.json from a download verified against the two Hub trees."""
+    source = "omnidocbench-v1"
+    descriptor = SOURCES[source]
+    group = "pages"
+    expected = _object(_object(descriptor["groups"])[group])
+    pdf_tree = _tree(root / "hf-ori_pdfs-tree.json", OMNIDOCBENCH_PDF_TREE_SHA256)
+    root_tree = _tree(root / "hf-root-tree.json", OMNIDOCBENCH_ROOT_TREE_SHA256)
+    if len(pdf_tree) != expected["pdf_count"]:
+        raise ValueError("OmniDocBench PDF count mismatch")
+    objects: dict[str, dict[str, object]] = {}
+    for upstream in sorted(pdf_tree):
+        digest, size = _check_original(_checked_path(root, upstream), pdf_tree[upstream])
+        record_id = hashlib.sha1(upstream.encode(), usedforsecurity=False).hexdigest()[:12]
+        _add(
+            objects,
+            source,
+            upstream,
+            _entry(source, upstream, "pdf", group=group, digest=digest, size=size, record_id=record_id),
+        )
+    upstream = "OmniDocBench.json"
+    path = _checked_path(root, upstream)
+    digest, size = _check_original(path, root_tree[upstream])
+    if len(_rows(json.loads(path.read_text(encoding="utf-8")))) != expected["test_rows"]:
+        raise ValueError("OmniDocBench annotated page count mismatch")
+    _add(
+        objects,
+        source,
+        upstream,
+        _entry(source, upstream, "json", group=group, digest=digest, size=size, record_id=None),
+    )
+    return objects
+
+
+def build_inventory(parsebench: Path, olmocr: Path, omnidocbench: Path, destination: Path) -> int:
     """Reproduce the inventory without copying document or annotation contents."""
-    objects = {**_parsebench(parsebench), **_olmocr(olmocr)}
+    objects = {**_parsebench(parsebench), **_olmocr(olmocr), **_omnidocbench(omnidocbench)}
     descriptor = {"format": FORMAT, "schema_version": 1, "sources": SOURCES, "objects": dict(sorted(objects.items()))}
     text = json.dumps(descriptor, indent=2, ensure_ascii=False) + "\n"
     temporary = destination.with_suffix(destination.suffix + ".tmp")

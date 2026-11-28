@@ -55,7 +55,25 @@ SOURCES: dict[str, dict[str, object]] = {
         "content_rights": CONTENT_RIGHTS,
         "redistribution": "reference-only",
     },
+    "omnidocbench-v1": {
+        "dataset": "opendatalab/OmniDocBench",
+        "dataset_revision": "aa1ee96d106dbe53d0ae59474d75c6e6d9b53fec",
+        "pdf_revision": "f5f559bddf50e36f7f9899d842d0006f13ce8afc",
+        "evaluator": "opendatalab/OmniDocBench",
+        "evaluator_revision": "baf13e5a009cb3bc7400ab7891b6a05d7fd330b7",
+        "pdf_count": 981,
+        "jsonl_count": 0,
+        "groups": {"pages": {"pdf_count": 981, "test_rows": 1651}},
+        "annotations_license": "not separately specified",
+        "database_license": "not specified; dataset card: research purposes only, not for commercial use",
+        "attribution": "Ouyang et al. / OpenDataLab, OmniDocBench (arXiv:2412.07626)",
+        "content_rights": CONTENT_RIGHTS,
+        "redistribution": "reference-only",
+    },
 }
+# ~keep OmniDocBench ships one JSON annotation file per revision instead of JSONL tests, and its
+# v1.5 release deleted the original PDFs, so they are pinned at `pdf_revision` instead.
+ANNOTATION_KINDS = {"omnidocbench-v1": "json"}
 
 
 @dataclass(frozen=True)
@@ -102,11 +120,17 @@ def read_json(path: Path) -> dict[str, object]:
     return _mapping(json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=_unique_object))
 
 
+def annotation_kind(source: str) -> str:
+    return ANNOTATION_KINDS.get(source, "jsonl")
+
+
 def upstream_url(source: str, upstream_path: str) -> str:
     descriptor = SOURCES[source]
+    revision = descriptor["dataset_revision"]
+    if upstream_path.endswith(".pdf"):
+        revision = descriptor.get("pdf_revision", revision)
     return (
-        f"https://huggingface.co/datasets/{descriptor['dataset']}/resolve/"
-        f"{descriptor['dataset_revision']}/{quote(upstream_path, safe='/')}"
+        f"https://huggingface.co/datasets/{descriptor['dataset']}/resolve/{revision}/{quote(upstream_path, safe='/')}"
     )
 
 
@@ -118,7 +142,7 @@ def validate_pin(pin: AssetPin) -> None:
     if pin.source not in SOURCES or pin.path != f"{pin.source}/{pin.upstream_path}":
         raise ValueError("asset path does not match source namespace")
     groups = _mapping(SOURCES[pin.source]["groups"])
-    if pin.group not in groups or pin.kind not in {"pdf", "jsonl"}:
+    if pin.group not in groups or pin.kind not in {"pdf", annotation_kind(pin.source)}:
         raise ValueError("unexpected asset kind or group")
     if pin.url != upstream_url(pin.source, pin.upstream_path):
         raise ValueError("asset URL does not match pinned upstream revision and path")
@@ -136,6 +160,13 @@ def _validate_asset_shape(pin: AssetPin) -> None:
             else pin.upstream_path == "table.jsonl"
         )
         id_length = 20
+    elif pin.source == "omnidocbench-v1":
+        valid = (
+            pin.upstream_path.startswith("ori_pdfs/") and pin.upstream_path.endswith(".pdf")
+            if pin.kind == "pdf"
+            else pin.upstream_path == "OmniDocBench.json"
+        )
+        id_length = 12
     else:
         valid = (
             pin.upstream_path.startswith(f"bench_data/pdfs/{pin.group}/") and pin.upstream_path.endswith(".pdf")
@@ -151,8 +182,8 @@ def _validate_asset_shape(pin: AssetPin) -> None:
         or any(character not in "0123456789abcdef" for character in pin.record_id)
     ):
         raise ValueError("invalid opaque PDF record id")
-    if pin.kind == "jsonl" and pin.record_id is not None:
-        raise ValueError("JSONL assets do not have PDF record ids")
+    if pin.kind != "pdf" and pin.record_id is not None:
+        raise ValueError("annotation assets do not have PDF record ids")
 
 
 def _parse_pin(path: str, value: object) -> AssetPin:
@@ -198,7 +229,8 @@ def _validate_counts(pins: list[AssetPin]) -> None:
     for source, descriptor in SOURCES.items():
         for group, expected_value in _mapping(descriptor["groups"]).items():
             expected = _mapping(expected_value)
-            if counts[source, "pdf", group] != expected["pdf_count"] or counts[source, "jsonl", group] != 1:
+            annotations = counts[source, annotation_kind(source), group]
+            if counts[source, "pdf", group] != expected["pdf_count"] or annotations != 1:
                 raise ValueError(f"incomplete inventory count for {source}/{group}")
 
 
