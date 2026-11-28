@@ -162,6 +162,18 @@ Vendored WordPerfect-family test files. Per-file provenance (upstream path, revi
   it, de, pt) and GT derived from their annotations are held in the private benchmark bucket and pinned by
   `reference_ocr/corpus.lock.json`; see `reference_ocr/PROVENANCE.md`.
 
+## opendatalab/OmniDocBench — reference only
+
+- **Citation:** Ouyang et al., "OmniDocBench: Benchmarking Diverse PDF Document Parsing with Comprehensive
+  Annotations", arXiv:2412.07626.
+- **Source:** <https://huggingface.co/datasets/opendatalab/OmniDocBench> (annotations at
+  `aa1ee96d106dbe53d0ae59474d75c6e6d9b53fec`, PDFs at `f5f559bddf50e36f7f9899d842d0006f13ce8afc`).
+- **License:** none declared. The dataset card restricts use to research, not commercial use; the PDFs are
+  third-party documents (retrieved 2026-11-28).
+- **Used here:** not in this repository or the public bucket. 150 original PDF pages and GT derived from their
+  annotations are held in the private benchmark bucket and pinned by `reference_ocr/corpus.lock.json`; see
+  `reference_ocr/PROVENANCE.md`. Upstream acquisition pins: `BENCHMARK_UPSTREAMS.md`.
+
 ## TextOCR (Meta)
 
 - **Citation:** Singh et al., "TextOCR: Towards large-scale end-to-end reasoning for arbitrary-shaped scene text", CVPR 2021.

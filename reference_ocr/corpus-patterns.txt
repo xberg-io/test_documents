@@ -1,6 +1,13 @@
-# Licence-restricted OCR fixtures materialised in .reference-ocr-cache/ and served from the private
-# gs://xberg-benchmark-corpus bucket. Anchored to that root; the ground truth is derived from
-# CC BY-NC-SA annotations, so it is bucket-managed too, never committed.
+# Licence-restricted fixtures materialised in .reference-ocr-cache/ and served from the private
+# gs://xberg-benchmark-corpus bucket. Anchored to that root; their ground truth is derived from
+# restricted annotations, so it is bucket-managed too, never committed.
+# XFUND: CC BY-NC-SA images and entity annotations.
 images/*.jpg
 ground_truth/jpg/*.txt
 ground_truth/jpg/*.md
+# OmniDocBench: no licence, research use only; third-party PDF pages and their ground truth.
+omnidocbench/pdf/*.pdf
+omnidocbench/ground_truth/pdf/*.md
+omnidocbench/ground_truth/pdf/*.txt
+omnidocbench/ground_truth/pdf/*.html
+omnidocbench/ground_truth/pdf/*.json
