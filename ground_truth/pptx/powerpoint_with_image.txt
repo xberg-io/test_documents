@@ -1,5 +1,2 @@
 Docling
-
 Image test
-
-[]

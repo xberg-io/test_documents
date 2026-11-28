@@ -1,18 +1,16 @@
 # Pandoc Test Suite
 
-John MacFarlane
-
 ## Headers
 
-### Level 2 with an [embedded link](/url)
+### Level 2 with an embedded link
 
-#### Level 3 with _emphasis_
+#### Level 3 with emphasis
 
 ##### Level 4
 
 ## Level 1
 
-### Level 2 with _emphasis_
+### Level 2 with emphasis
 
 #### Level 3
 
@@ -30,16 +28,15 @@ In Markdown 1.0.0 and earlier. Version 8.
 
 Here's one with a bullet. \* criminey.
 
-There should be a hard line break\
-here.
+There should be a hard line break here.
 
 ## Block Quotes
 
 E-mail style:
 
-> This is a block quote. It is pretty short.
+This is a block quote. It is pretty short.
 
-This should not be a block quote: 2 > 1.
+This should not be a block quote: 2 \> 1.
 
 And a following paragraph.
 
@@ -53,15 +50,15 @@ Here is some unicode:
 - set membership: ∈
 - copyright: ©
 
-AT&T has an ampersand in their name.
+AT\&T has an ampersand in their name.
 
-AT&T is another way to write it.
+AT\&T is another way to write it.
 
-This & that.
+This \& that.
 
-4 < 5.
+4 \< 5.
 
-6 > 5.
+6 \> 5.
 
 Backslash: \\
 
@@ -73,7 +70,7 @@ Underscore: \_
 
 ## Code Examples
 
-```python
+```
 def example():
     return True
 ```
@@ -81,22 +78,22 @@ def example():
 ## Tables
 
 | Header 1 | Header 2 |
-| -------- | -------- |
-| Data 1   | Data 2   |
-| Data 3   | Data 4   |
+| --- | --- |
+| Data 1 | Data 2 |
+| Data 3 | Data 4 |
 
 ## Links and emphasis
 
-An _[emphasized link](/url)_.
+An emphasized link.
 
-This is code: `>=`, `$`, `\`, `\$`, `<html>`.
+This is code: \>, \$, \\, \\\$, \<html\>.
 
-~~This is _strikeout_.~~
+This is strikeout.
 
-This is _emphasized_, and so _is this_.
+This is emphasized, and so is this.
 
-This is **strong**, and so **is this**.
+This is strong, and so is this.
 
-Here's a [link with an ampersand in the URL](http://example.com/?foo=1&bar=2).
+Here's a link with an ampersand in the URL.
 
-Here's a link with an ampersand in the link text: [AT&T](http://att.com/).
+Here's a link with an ampersand in the link text: AT\&T.

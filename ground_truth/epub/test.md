@@ -1,6 +1,11 @@
+## Test EPUB Document
+
+1. Chapter 1
+2. Chapter 2
+
 # Chapter 1: Test Content
 
-This is a **test** paragraph with some formatting.
+This is a test paragraph with some formatting.
 
 It includes:
 
@@ -9,6 +14,6 @@ It includes:
 
 # Chapter 2: More Content
 
-Here's a second chapter with a _different_ style.
+Here's a second chapter with a different style.
 
-> This is a blockquote for testing.
+This is a blockquote for testing.

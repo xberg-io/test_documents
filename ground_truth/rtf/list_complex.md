@@ -1,22 +1,19 @@
-One
+1. One
+2. Two
+   1. Three
+   2. Four
+      1. Five
+      2. Six
+         1. Seven
+         2. Eight
+            1. Nine
+            2. Ten
+               - Eleven
+               - Twelve
 
-Two
-
-- - Three
-  - Four
-    - Five
-    - Six
-      - Seven
-      - Eight
-        - Nine
-        - Ten
-          - Eleven
-          - Twelve
-
-Out of list\!
+Out of list!
 
 Start with
 
-Seven Start
-
-Eight Continue
+7. Seven Start
+8. Eight Continue

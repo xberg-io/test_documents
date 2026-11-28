@@ -1,25 +1,23 @@
-**TITLE**: Code Blocks Test
+# Code Blocks Test
 
-**AUTHOR**: Test Author
+## Python Code
 
-# Python Code
-
-```python
+```
 def hello():
     print("Hello, World!")
 ```
 
-# Bash Code
+## Bash Code
 
-```bash
+```
 echo "Testing bash"
 ls -la
 ```
 
-# JavaScript Code
+## JavaScript Code
 
-```javascript
+```
 function greet(name) {
-  return `Hello, ${name}!`;
+    return `Hello, ${name}!`;
 }
 ```

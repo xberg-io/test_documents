@@ -38,11 +38,29 @@ There should be a hard line break here.
 
 E-mail style:
 
-> This is a block quote. It is pretty short.
+This is a block quote. It is pretty short.
 
-> Code in a block quote: sub status { print " working"; } A list: 1. item one 2. item two Nested block quotes: nested nested
+Code in a block quote:
 
-This should not be a block quote: 2\> 1.
+sub status {
+
+print "working";
+
+}
+
+A list:
+
+1\. item one
+
+2\. item two
+
+Nested block quotes:
+
+nested
+
+nested
+
+This should not be a block quote: 2 \> 1.
 
 And a following paragraph.
 
@@ -50,21 +68,21 @@ And a following paragraph.
 
 Code:
 
-`---- (should be four hyphens)`
+\---- (should be four hyphens)
 
-`sub status {`
+sub status {
 
-`print" working" ;`
+print "working";
 
-`}`
+}
 
-`this code block is indented by one tab`
+this code block is indented by one tab
 
 And:
 
-`this code block is indented by two tabs`
+this code block is indented by two tabs
 
-`These should not be escaped: \$ \\ \> \[ \{`
+These should not be escaped: \\\$ \\\\ \\\> \\\[ \\{
 
 ## Lists
 
@@ -72,131 +90,131 @@ And:
 
 Asterisks tight:
 
-• asterisk 1
+• asterisk 1
 
-• asterisk 2
+• asterisk 2
 
-• asterisk 3
+• asterisk 3
 
 Asterisks loose:
 
-• asterisk 1
+• asterisk 1
 
-• asterisk 2
+• asterisk 2
 
-• asterisk 3
+• asterisk 3
 
 Pluses tight:
 
-• Plus 1
+• Plus 1
 
-• Plus 2
+• Plus 2
 
-• Plus 3
+• Plus 3
 
 Pluses loose:
 
-• Plus 1
+• Plus 1
 
-• Plus 2
+• Plus 2
 
-• Plus 3
+• Plus 3
 
 Minuses tight:
 
-• Minus 1
+• Minus 1
 
-• Minus 2
+• Minus 2
 
-• Minus 3
+• Minus 3
 
 Minuses loose:
 
-• Minus 1
+• Minus 1
 
-• Minus 2
+• Minus 2
 
-• Minus 3
+• Minus 3
 
 ### Ordered
 
 Tight:
 
-1. First
+1\. First
 
-2. Second
+2\. Second
 
-3. Third
+3\. Third
 
 and:
 
-1. One
+1\. One
 
-2. Two
+2\. Two
 
-3. Three
+3\. Three
 
 Loose using tabs:
 
-1. First
+1\. First
 
-2. Second
+2\. Second
 
-3. Third
+3\. Third
 
 and using spaces:
 
-1. One
+1\. One
 
-2. Two
+2\. Two
 
-3. Three
+3\. Three
 
 Multiple paragraphs:
 
-1. Item 1, graf one.
+1\. Item 1, graf one.
 
 Item 1. graf two. The quick brown fox jumped over the lazy dog’s back.
 
-2. Item 2.
+2\. Item 2.
 
-3. Item 3.
+3\. Item 3.
 
 ### Nested
 
-• Tab
+• Tab
 
-• • Tab
+• • Tab
 
-• • • Tab
+• • • Tab
 
 Here’s another:
 
-1. First
+1\. First
 
-2. Second:
+2\. Second:
 
-2. • Fee
+2\. • Fee
 
-2. • Fie
+2\. • Fie
 
-2. • Foe
+2\. • Foe
 
-3. Third
+3\. Third
 
 Same thing but with paragraphs:
 
-1. First
+1\. First
 
-2. Second:
+2\. Second:
 
-2. • Fee
+2\. • Fee
 
-2. • Fie
+2\. • Fie
 
-2. • Foe
+2\. • Foe
 
-3. Third
+3\. Third
 
 ### Tabs and spaces
 
@@ -210,41 +228,41 @@ Same thing but with paragraphs:
 
 ### Fancy list markers
 
-(2) begins with 2
+(2) begins with 2
 
-(3) and now 3
+(3) and now 3
 
 with a continuation
 
 (3) iv. sublist with roman numerals, starting with 4
 
-(3) v. more items
+(3) v. more items
 
-(3) v. (A) a subsublist
+(3) v. (A) a subsublist
 
-(3) v. (B) a subsublist
+(3) v. (B) a subsublist
 
 Nesting:
 
-A. Upper Alpha
+A. Upper Alpha
 
-A. I. Upper Roman.
+A. I. Upper Roman.
 
-A. I. (6) Decimal start with 6
+A. I. (6) Decimal start with 6
 
-A. I. (6) c) Lower alpha with paren
+A. I. (6) c) Lower alpha with paren
 
 Autonumbering:
 
-1. Autonumber.
+1\. Autonumber.
 
-2. More.
+2\. More.
 
-2. 1. Nested.
+2\. 1. Nested.
 
 Should not be a list item:
 
-M.A. 2007
+M.A. 2007
 
 B. Williams
 
@@ -252,71 +270,71 @@ B. Williams
 
 Tight using spaces:
 
-**apple**
+apple
 
 red fruit
 
-**orange**
+orange
 
 orange fruit
 
-**banana**
+banana
 
 yellow fruit
 
 Tight using tabs:
 
-**apple**
+apple
 
 red fruit
 
-**orange**
+orange
 
 orange fruit
 
-**banana**
+banana
 
 yellow fruit
 
 Loose:
 
-**apple**
+apple
 
 red fruit
 
-**orange**
+orange
 
 orange fruit
 
-**banana**
+banana
 
 yellow fruit
 
 Multiple blocks with italics:
 
-_apple_
+apple
 
 red fruit
 
 contains seeds, crisp, pleasant to taste
 
-_orange_
+orange
 
 orange fruit
 
-`{ orange code block }`
+{ orange code block }
 
-> orange block quote
+orange block quote
 
 Multiple definitions, tight:
 
-**apple**
+apple
 
 red fruit
 
 computer
 
-**orange**
+orange
 
 orange fruit
 
@@ -324,13 +342,13 @@ bank
 
 Multiple definitions, loose:
 
-**apple**
+apple
 
 red fruit
 
 computer
 
-**orange**
+orange
 
 orange fruit
 
@@ -338,19 +356,19 @@ bank
 
 Blank line after term, indented marker, alternate markers:
 
-**apple**
+apple
 
 red fruit
 
 computer
 
-**orange**
+orange
 
 orange fruit
 
-1. sublist
+1\. sublist
 
-2. sublist
+2\. sublist
 
 ## HTML Blocks
 
@@ -368,15 +386,15 @@ foo
 
 This should be a code block, though:
 
-`< div>`
+\<div\>
 
-`foo`
+foo
 
-`< /div>`
+\</div\>
 
 As should this:
 
-`< div> foo< /div>`
+\<div\>foo\</div\>
 
 Now, nested:
 
@@ -386,41 +404,41 @@ Multiline:
 
 Code block:
 
-`< !-- Comment -->`
+\<!-- Comment --\>
 
 Just plain comment, with trailing spaces on the line:
 
 Code:
 
-`< hr />`
+\<hr /\>
 
 Hr’s:
 
 ## Inline Markup
 
-This is _emphasized_ , and so _is this_ .
+This is emphasized, and so is this.
 
-This is **strong** , and so **is this** .
+This is strong, and so is this.
 
-An _emphasized link_ .
+An emphasized link .
 
-_This is strong and em._
+This is strong and em.
 
-So is _this_ word.
+So is this word.
 
-_This is strong and em._
+This is strong and em.
 
-So is _this_ word.
+So is this word.
 
-This is code: `>` , `$` , `\` , `\$` , `< html>` .
+This is code: \>, \$, \\, \\\$, \<html\>.
 
-~~This is strikeout .~~
+This is strikeout.
 
-Superscripts: a bc d a _hello_ a hello there .
+Superscripts: abcd a hello ahello there.
 
-Subscripts: H 2 O, H 23 O, H many of them O.
+Subscripts: H2O, H23O, Hmany of themO.
 
-These should not be superscripts or subscripts, because of the unescaped spaces: a^b c^d, a~b c~d.
+These should not be superscripts or subscripts, because of the unescaped spaces: a^b c^d, a\~b c\~d.
 
 ## Smart quotes, ellipses, dashes
 
@@ -432,7 +450,7 @@ These should not be superscripts or subscripts, because of the unescaped spaces:
 
 ‘He said, “I want to go.”’ Were you alive in the 70’s?
 
-Here is some quoted ‘` code` ’ and a “ quoted link ”.
+Here is some quoted ‘code’ and a “quoted link”.
 
 Some dashes: one—two — three—four — five.
 
@@ -444,29 +462,29 @@ Ellipses…and…and….
 
 •
 
-• ` 2+2=4`
+• 2+2=4
 
-• ` x \in y`
+• x \\in y
 
-• ` \alpha \wedge \omega`
+• \\alpha \\wedge \\omega
 
-• ` 223`
+• 223
 
-• ` p` -Tree
+• p-Tree
 
-• Here’s some display math:` \frac{d}{dx}f(x)=\lim_{h\to 0}\frac{f(x+h)-f(x)}{h}`
+• Here’s some display math: \\frac{d}{dx}f(x)=\\lim\_{h\\to 0}\\frac{f(x+h)-f(x)}{h}
 
-• Here’s one that has a line break in it: `\alpha + \omega \times x^2` .
+• Here’s one that has a line break in it: \\alpha + \\omega \\times x^2.
 
 These shouldn’t be math:
 
-• To get the famous equation, write `$e = mc^2$` .
+• To get the famous equation, write \$e = mc^2\$.
 
-• $22,000 is a _lot_ of money. So is $34,000. (It worked if “lot” is emphasized.)
+• \$22,000 is a lot of money. So is \$34,000. (It worked if “lot” is emphasized.)
 
-• Shoes ($20) and socks ($5).
+• Shoes (\$20) and socks (\$5).
 
-• Escaped `$` : $73 *this should be emphasized* 23$.
+• Escaped \$: \$73 this should be emphasized 23\$.
 
 Here’s a LaTeX table:
 
@@ -474,21 +492,21 @@ Here’s a LaTeX table:
 
 Here is some unicode:
 
-• I hat: Î
+• I hat: Î
 
-• o umlaut: ö
+• o umlaut: ö
 
-• section: §
+• section: §
 
-• set membership: ∈
+• set membership: ∈
 
-• copyright: ©
+• copyright: ©
 
-AT& T has an ampersand in their name.
+AT\&T has an ampersand in their name.
 
-AT& T is another way to write it.
+AT\&T is another way to write it.
 
-This & that.
+This \& that.
 
 4 \< 5.
 
@@ -520,7 +538,7 @@ Hash: \#
 
 Period: .
 
-Bang: \!
+Bang: !
 
 Plus: +
 
@@ -530,86 +548,118 @@ Minus: -
 
 ### Explicit
 
-Just a URL .
+Just a URL.
 
-URL and title .
+URL and title.
 
-URL and title .
+URL and title.
 
-URL and title .
-
-URL and title
+URL and title.
 
 URL and title
 
-with_underscore
+URL and title
+
+with\_underscore
 
 Email link
 
-Empty .
+Empty.
 
 ### Reference
 
-Foo bar .
+Foo bar.
 
-With embedded \[brackets\] .
+With embedded \[brackets\].
 
 b by itself should be a link.
 
-Indented once .
+Indented once.
 
-Indented twice .
+Indented twice.
 
-Indented thrice .
+Indented thrice.
 
 This should \[not\]\[\] be a link.
 
-`[not]: /url`
+\[not\]: /url
 
-Foo bar .
+Foo bar.
 
-Foo biz .
+Foo biz.
 
 ### With ampersands
 
-Here’s a link with an ampersand in the URL .
+Here’s a link with an ampersand in the URL.
 
-Here’s a link with an amersand in the link text: AT& T .
+Here’s a link with an amersand in the link text: AT\&T.
 
-Here’s an inline link .
+Here’s an inline link.
 
-Here’s an inline link in pointy braces .
+Here’s an inline link in pointy braces.
 
 ### Autolinks
 
-With an ampersand: http://example.com/?foo=1& bar=2
+With an ampersand: http://example.com/?foo=1\&bar=2
 
-• In a list?
+• In a list?
 
-•  http://example.com/
+• http://example.com/
 
-• It should.
+• It should.
 
 An e-mail address: nobody@nowhere.net
 
-> Blockquoted: http://example.com/
+Blockquoted: http://example.com/
 
-Auto-links should not occur here: `< http://example.com/>`
+Auto-links should not occur here: \<http://example.com/\>
 
-`or here: < http://example.com/>`
+or here: \<http://example.com/\>
 
 ## Images
 
 From “Voyage dans la Lune” by Georges Melies (1902):
 
-Here is a movie icon.
+![](image)
+
+Here is a movie
+
+![](image)
+
+icon.
 
 ## Footnotes
 
-Here is a footnote reference, \[1\] and another. \[2\] This should _not_ be a footnote reference, because it contains a space.\[^my note\] Here is an inline note. \[3\]
+Here is a footnote reference,\[1\] and another.\[2\] This should not be a footnote reference, because it contains a space.\[^my note\] Here is an inline note.\[3\]
 
-> Notes can go in quotes.\[4\]
+Notes can go in quotes.\[4\]
 
-1. And in list items. \[5\]
+1\. And in list items.\[5\]
 
 This paragraph should not be part of the note, as it is not indented.
+
+1
+
+Here is the footnote. It can go anywhere after the footnote reference. It need not be placed at the end of the document.
+
+2
+
+Here’s the long note. This one contains multiple blocks.
+
+Subsequent blocks are indented to show that they belong to the footnote (as with list items).
+
+{ \<code\> }
+
+If you want, you can indent every line, but you can also be lazy and just indent the first line of each block.
+
+3
+
+This is easier to type. Inline notes may contain links and \] verbatim characters, as well as \[bracketed text\].
+
+4
+
+In quote.
+
+5
+
+In list.

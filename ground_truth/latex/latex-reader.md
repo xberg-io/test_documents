@@ -1,128 +1,118 @@
-**title**: Pandoc Test Suite
+# Pandoc Test Suite
 
-**author**: John MacFarlane \\and Anonymous
+John MacFarlane, Anonymous
 
-**date**: July 17, 2006
+July 17, 2006
 
-This is a set of tests for pandoc. Most of them are adapted from
+This is a set of tests for pandoc. Most of them are adapted from John Gruber's markdown test suite.
 
-John Gruber’s markdown test suite.
+## Headers
 
-\---
+### Level 2 with an embedded link
 
-# Headers
-
-## Level 2 with an embedded link
-
-### Level 3 with emphasis
+#### Level 3 with emphasis
 
 Level 4
 
 Level 5
 
-# Level 1
+## Level 1
 
-## Level 2 with emphasis
+### Level 2 with emphasis
 
-### Level 3
-
-with no blank line
-
-## Level 2
+#### Level 3
 
 with no blank line
 
-\---
+### Level 2
 
-# Paragraphs
+with no blank line
 
-Here’s a regular paragraph.
+## Paragraphs
 
-In Markdown 1.0.0 and earlier. Version 8. This line turns into a
+Here's a regular paragraph.
 
-list item. Because a hard-wrapped line in the middle of a paragraph
+In Markdown 1.0.0 and earlier. Version 8. This line turns into a list item. Because a hard-wrapped line in the middle of a paragraph looked like a list item.
 
-looked like a list item.
-
-Here’s one with a bullet. \* criminey.
+Here's one with a bullet. \* criminey.
 
 There should be a hard line break here.
 
-\---
-
-# Block Quotes
+## Block Quotes
 
 E-mail style:
 
-> This is a block quote. It is pretty short.
+This is a block quote. It is pretty short.
 
-> Code in a block quote:
->
->     sub status {
->         print "working";
->     }
->
-> A list:
->
-> 1. item one
-> 2. item two
->
-> Nested block quotes:
->
-> > nested
->
-> > nested
+Code in a block quote:
+
+```
+sub status {
+    print "working";
+}
+```
+
+A list:
+
+1. item one
+2. item two
+
+Nested block quotes:
+
+nested
+
+nested
 
 This should not be a block quote: 2 \> 1.
 
 Box-style:
 
-> Example:
->
->     sub status {
->         print "working";
->     }
+Example:
 
-> 1. do laundry
-> 2. take out the trash
+```
+sub status {
+    print "working";
+}
+```
 
-Here’s a nested one:
+1. do laundry
+2. take out the trash
 
-> Joe said:
->
-> > Don’t quote me.
+Here's a nested one:
+
+Joe said:
+
+Don't quote me.
 
 And a following paragraph.
 
-\---
-
-# Code Blocks
+## Code Blocks
 
 Code:
 
-    ---- (should be four hyphens)
+```
+---- (should be four hyphens)
 
-    sub status {
-        print "working";
-    }
+sub status {
+    print "working";
+}
 
-    this code block is indented by one tab
+this code block is indented by one tab
+```
 
 And:
 
+```
     this code block is indented by two tabs
 
-    These should not be escaped:  \$ \\ \> \[ \{
+These should not be escaped:  \$ \\ \> \[ \{
+```
 
-this has {two
+this has two lines
 
-lines}
+## Lists
 
-\---
-
-# Lists
-
-## Unordered
+### Unordered
 
 Asterisks tight:
 
@@ -160,7 +150,7 @@ Minuses loose:
 - Minus 2
 - Minus 3
 
-## Ordered
+### Ordered
 
 Tight:
 
@@ -189,16 +179,19 @@ and using spaces:
 Multiple paragraphs:
 
 1. Item 1, graf one.
+
+   Item 1. graf two. The quick brown fox jumped over the lazy dog's back.
+
 2. Item 2.
 3. Item 3.
 
-## Nested
+### Nested
 
 - Tab
   - Tab
     - Tab
 
-Here’s another:
+Here's another:
 
 1. First
 2. Second:
@@ -216,17 +209,20 @@ Same thing but with paragraphs:
    - Foe
 3. Third
 
-## Tabs and spaces
+### Tabs and spaces
 
 - this is a list item indented with tabs
 - this is a list item indented with spaces
   - this is an example list item indented with tabs
   - this is an example list item indented with spaces
 
-## Fancy list markers
+### Fancy list markers
 
 1. begins with 2
 2. and now 3
+
+   with a continuation
+
    1. sublist with roman numerals, starting with 4
    2. more items
       1. a subsublist
@@ -251,138 +247,119 @@ M.A. 2007
 
 B. Williams
 
-\---
-
-# Definition Lists
+## Definition Lists
 
 Tight using spaces:
 
-- apple: red fruit
-- orange: orange fruit
-- banana: yellow fruit
+- apple red fruit
+- orange orange fruit
+- banana yellow fruit
 
 Tight using tabs:
 
-- apple: red fruit
-- orange: orange fruit
-- banana: yellow fruit
+- apple red fruit
+- orange orange fruit
+- banana yellow fruit
 
 Loose:
 
-- apple: red fruit
-- orange: orange fruit
-- banana: yellow fruit
+- apple red fruit
+- orange orange fruit
+- banana yellow fruit
 
 Multiple blocks with italics:
 
-- _apple_: red fruit
-- _orange_: orange fruit
+- apple red fruit
 
-# HTML Blocks
+  contains seeds, crisp, pleasant to taste
+
+- orange orange fruit
+
+  orange block quote
+
+## HTML Blocks
 
 Simple block on one line:
 
-foo
+foo And nested without indentation:
 
-And nested without indentation:
+foo bar Interpreted markdown in a table:
 
-foo
+This is emphasized And this is strong Here's a simple block:
 
-bar
+foo This should be a code block, though:
 
-Interpreted markdown in a table:
-
-This is _emphasized_
-
-And this is **strong**
-
-Here’s a simple block:
-
-foo
-
-This should be a code block, though:
-
-    <div>
-        foo
-    </div>
+```
+<div>
+    foo
+</div>
+```
 
 As should this:
 
-    <div>foo</div>
+```
+<div>foo</div>
+```
 
 Now, nested:
 
-foo
-
-This should just be an HTML comment:
+foo This should just be an HTML comment:
 
 Multiline:
 
 Code block:
 
-    <!-- Comment -->
+```
+<!-- Comment -->
+```
 
 Just plain comment, with trailing spaces on the line:
 
 Code:
 
-    <hr />
+```
+<hr />
+```
 
-Hr’s:
+Hr's:
 
-\---
+## Inline Markup
 
-# Inline Markup
+This is emphasized, and so is this.
 
-This is _emphasized_, and so _is this_.
+This is strong, and so is this.
 
-This is **strong**, and so **is this**.
+An emphasized link.
 
-An [emphasized link](/url).
+This is strong and em.
 
-_This is strong and em._
+So is this word.
 
-So is _this_ word.
+This is strong and em.
 
-_This is strong and em._
+So is this word.
 
-So is _this_ word.
+This is code: \>, \$, \\, \\\$, \<html\>.
 
-This is code: `>`, `$`, `\`, `$`,
+This is strikeout.
 
-`<html>`.
+Superscripts: abcd ahello ahello there.
 
-This is _strikeout_.
+Subscripts: H2O, H23O, Hmany of themO.
 
-Superscripts: abcd
+These should not be superscripts or subscripts, because of the unescaped spaces: ab cd, a∼b c∼d.
 
-a*hello* ahello there.
+## Smart quotes, ellipses, dashes
 
-Subscripts: H2O, H23O,
+“Hello,” said the spider. “ \`Shelob' is my name.”
 
-Hmany of themO.
+\`A', \`B', and \`C' are letters.
 
-These should not be superscripts or subscripts, because of the
+\`Oak,' \`elm,' and \`beech' are names of trees. So is \`pine.'
 
-unescaped spaces: a^b c^d, a\\simb
+\`He said, “I want to go.” ' Were you alive in the 70's?
 
-c\\simd.
-
-\---
-
-# Smart quotes, ellipses, dashes
-
-“Hello,” said the spider. “ ‘Shelob’ is my name.”
-
-‘A’, ‘B’, and ‘C’ are letters.
-
-‘Oak,’ ‘elm,’ and ‘beech’ are names of trees. So is ‘pine.’
-
-‘He said, “I want to go.” ’ Were you alive in the 70’s?
-
-Here is some quoted ‘`code`’ and a
-
-“[quoted link](http://example.com/?foo=1&bar=2)”.
+Here is some quoted \`code' and a “quoted link”.
 
 Some dashes: one—two—three—four—five.
 
@@ -390,41 +367,38 @@ Dashes between numbers: 5–7, 255–66, 1987–1999.
 
 Ellipses…and…and….
 
-\---
+## LaTeX
 
-# LaTeX
-
-- smith.1899
+-
+-
 - $2+2=4$
-- $x \\in y$
-- $\\alpha \\wedge \\omega$
+- $x \in y$
+- $\alpha \wedge \omega$
 - $223$
 - $p$-Tree
-- $\\frac{d}{dx}f(x)=\\lim_{h\\to 0}\\frac{f(x+h)-f(x)}{h}$
-- Here’s one that has a line break in it: $\\alpha + \\omega \\times x^2$.
+- $\frac{d}{dx}f(x)=\lim_{h\to 0}\frac{f(x+h)-f(x)}{h}$
+- Here's one that has a line break in it: $\alpha + \omega \times x^2$.
 
-These shouldn’t be math:
+These shouldn't be math:
 
-- To get the famous equation, write `$e = mc^2$`.
-- $22,000 is a _lot_ of money. So is $34,000. (It worked if “lot” is emphasized.)
-- Escaped `$`: $73 *this should be emphasized* 23$.
+- To get the famous equation, write \$e = mc^2\$.
+- \$22,000 is a lot of money. So is \$34,000. (It worked if “lot” is emphasized.)
+- Escaped \$: \$73 this should be emphasized 23\$.
 
-Here’s a LaTeX table:
+Here's a LaTeX table:
 
 | Animal | Number |
-| ------ | ------ |
-| Dog    | 2      |
-| Cat    | 1      |
+| --- | --- |
+| Dog | 2 |
+| Cat | 1 |
 
 A table with one column:
 
-| Animal    |
-| --------- |
+| Animal |
+| --- |
 | Vegetable |
 
-\---
-
-# Special Characters
+## Special Characters
 
 Here is some unicode:
 
@@ -438,7 +412,7 @@ AT\&T has an ampersand in their name.
 
 AT\&T is another way to write it.
 
-This & that.
+This \& that.
 
 4 \< 5.
 
@@ -446,7 +420,7 @@ This & that.
 
 Backslash: \\
 
-Backtick: ‘
+Backtick: \`
 
 Asterisk: \*
 
@@ -470,156 +444,124 @@ Hash: \#
 
 Period: .
 
-Bang: \!
+Bang: !
 
 Plus: +
 
 Minus: -
 
-\---
+## Links
 
-# Links
+### Explicit
 
-## Explicit
+Just a URL.
 
-Just a [URL](/url/).
+URL and title.
 
-[URL and title](/url/).
+URL and title.
 
-[URL and title](/url/).
+URL and title.
 
-[URL and title](/url/).
+URL and title
 
-[URL and title](/url/)
+URL and title
 
-[URL and title](/url/)
+with\_underscore
 
-[with_underscore](/url/with_underscore)
+Email link
 
-[Email link](mailto:nobody@nowhere.net)
+Empty.
 
-[Empty]().
+### Reference
 
-## Reference
+Foo bar.
 
-Foo [bar](/url/).
+Foo bar.
 
-Foo [bar](/url/).
+Foo bar.
 
-Foo [bar](/url/).
+With embedded \[brackets\].
 
-With [embedded \[brackets\]](/url/).
+b by itself should be a link.
 
-[b](/url/) by itself should be a link.
+Indented once.
 
-Indented [once](/url).
+Indented twice.
 
-Indented [twice](/url).
-
-Indented [thrice](/url).
+Indented thrice.
 
 This should \[not\]\[\] be a link.
 
-    [not]: /url
+```
+: /url
+```
 
-Foo [bar](/url/).
+Foo bar.
 
-Foo [biz](/url/).
+Foo biz.
 
-## With ampersands
+### With ampersands
 
-Here’s a
+Here's a link with an ampersand in the URL.
 
-[link with an ampersand in the URL](http://example.com/?foo=1&bar=2).
+Here's a link with an amersand in the link text: AT\&T.
 
-Here’s a link with an amersand in the link text:
+Here's an inline link.
 
-[AT\&T](http://att.com/).
+Here's an inline link in pointy braces.
 
-Here’s an [inline link](/script?foo=1&bar=2).
+### Autolinks
 
-Here’s an
-
-[inline link in pointy braces](/script?foo=1&bar=2).
-
-## Autolinks
-
-With an ampersand: <http://example.com/?foo=1&bar=2>
+With an ampersand: \<http://example.com/?foo=1 bar=2\>
 
 - In a list?
-- <http://example.com/>
+- \<http://example.com/\>
 - It should.
 
-An e-mail address:
+An e-mail address: nobody@nowhere.net
 
-<nobody@nowhere.net>
+Blockquoted: \<http://example.com/\>
 
-> Blockquoted: <http://example.com/>
+Auto-links should not occur here: \<http://example.com/\>
 
-Auto-links should not occur here: `<http://example.com/>`
+```
+or here: <http://example.com/>
+```
 
-    or here: <http://example.com/>
-
-\---
-
-# Images
+## Images
 
 From “Voyage dans la Lune” by Georges Melies (1902):
 
-\[image: lalune.jpg\]
+![](image)
 
-\[image: movie.jpg\]
+Here is a movie icon.
 
-\---
+![](image)
 
-# Footnotes
+## Footnotes
 
-Here is a footnote
+Here is a footnote reference, and another. This should not be a footnote reference, because it contains a space.\[my note\] Here is an inline note.
 
-reference,{ Here is the footnote. It can go anywhere after the footnote
+Notes can go in quotes.
 
-reference. It need not be placed at the end of the document.
+1. And in list items.
 
-}
+This paragraph should not be part of the note, as it is not indented.
 
-and
+## Escaped characters
 
-another.{ Here’s the long note. This one contains multiple blocks.
+\$ % \& \# \_ { }
 
-Subsequent blocks are indented to show that they belong to the
+Here is the footnote. It can go anywhere after the footnote reference. It need not be placed at the end of the document.
 
-footnote (as with list items).
+Here's the long note. This one contains multiple blocks.
 
-    { <code> }
+Subsequent blocks are indented to show that they belong to the footnote (as with list items).
 
-If you want, you can indent every line, but you can also be lazy
+If you want, you can indent every line, but you can also be lazy and just indent the first line of each block.
 
-and just indent the first line of each block.
+This is easier to type. Inline notes may contain links and \] verbatim characters, as well as \[bracketed text\].
 
-}
+In quote.
 
-This should _not_ be a footnote reference, because it contains
-
-a space.\[^my note\] Here is an inline
-
-note.{ This is _easier_ to type. Inline notes may contain
-
-[links](http://google.com) and `]` verbatim characters,
-
-as well as \[bracketed text\].
-
-}
-
-> Notes can go in quotes.{ In quote.
->
-> }
-
-1. And in list items. In list.
-
-This paragraph should not be part of the note, as it is not
-
-indented.
-
-# Escaped characters
-
-$ % & \# \_ { }
+In list.

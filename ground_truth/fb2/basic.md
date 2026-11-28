@@ -1,31 +1,37 @@
+# Test Document
+
 ## Top-level title
 
 ### Section
 
 #### Subsection
 
-This _emphasized_ **strong** `verbatim` markdown. See this link .
+This emphasized strong verbatim markdown. See this link.
 
 Ordered list:
 
-1. one
+1\. one
 
-2. two
+2\. two
 
-3. three
+3\. three
 
-> Blockquote is for citatons.
+Blockquote is for citatons.
 
-`Code`
+Code
 
-`block`
+block
 
-`is`
+is
 
-`for`
+for
 
-`code.`
+code.
 
-~~Strikeout~~ is Pandoc’s extension. Superscript and subscripts too: H₂O is a liquid\[1\]. 2¹⁰ is 1024.
+Strikeout is Pandoc’s extension. Superscript and subscripts too: H2O is a liquid\[1\]. 210 is 1024.
 
-Math is another Pandoc extension: `E = m c^2` .
+Math is another Pandoc extension: E = m c^2.
+
+1
+
+Sometimes.

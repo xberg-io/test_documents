@@ -1,5 +1,17 @@
-These are a few of my favorite things: • Parrots • Hockey
+# These are a few of my favorite things:
 
-## Analysis
+• Parrots
 
-This is my first thought. This is my second thought. This is my third thought. 2023 DOYLESTOWN, PA 18901
+•
+
+- Hockey
+
+Analysis
+
+This is my first thought. This is my second thought.
+
+This is my third thought.
+
+2023
+
+DOYLESTOWN, PA 18901

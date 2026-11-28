@@ -1,3 +1,3 @@
-![](image_0.jpeg)
+Abbildung 1: Image caption
 
-![](image_1.jpeg)
+![](image)

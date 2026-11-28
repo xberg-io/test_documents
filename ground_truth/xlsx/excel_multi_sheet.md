@@ -1,15 +1,15 @@
-## first_sheet
+## first\_sheet
 
 | Column 1 | Column 2 |
-| -------- | -------- |
-| a        | 1.0      |
-| b        | 2.0      |
-| c        | 3.0      |
+| --- | --- |
+| a | 1 |
+| b | 2 |
+| c | 3 |
 
-## second_sheet
+## second\_sheet
 
-| Product  | Value |
-| -------- | ----- |
-| Tomato   | 1.0   |
-| Potato   | 1.0   |
-| Beetroot | 2.0   |
+| Product | Value |
+| --- | --- |
+| Tomato | 1 |
+| Potato | 1 |
+| Beetroot | 2 |

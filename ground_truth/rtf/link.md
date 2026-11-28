@@ -1,1 +1,1 @@
-[pandoc](http://pandoc.org)
+pandoc

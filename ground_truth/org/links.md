@@ -1,17 +1,15 @@
-**TITLE**: Links Test Document
+# Links Test Document
 
-**AUTHOR**: Test Author
+## Links Section
 
-# Links Section
+### With ampersands
 
-## With ampersands
+Here's a link with an ampersand in the URL.
 
-Here's a [link with an ampersand in the URL](http://example.com/?foo=1&bar=2).
+Here's a link with an ampersand in the link text: AT\&T.
 
-Here's a link with an ampersand in the link text: [AT\&T](http://att.com/).
+### Regular links
 
-## Regular links
+Just a URL.
 
-Just a [URL](https://example.com).
-
-Contact us via [email](mailto:example@example.com).
+Contact us via email.

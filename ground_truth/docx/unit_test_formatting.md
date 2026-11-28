@@ -1,20 +1,20 @@
-_italic_
+italic
 
-**bold**
+bold
 
-**underline**
+underline
 
-[hyperlink](https://github.com/DS4SD/docling)
+hyperlink
 
-**italic and bold hyperlink**
+italic and bold hyperlink
 
-Normal _italic_ **bold** **underline** and [hyperlink](https://github.com/DS4SD/docling) on the same line
+Normal italic bold underline and hyperlink on the same line
 
-- _Italic bullet 1_
-- **Bold bullet 2**
-- **Underline bullet 3**
-- Some _italic_ **bold** **underline**
-- Nested _italic_ **bold**
+- Italic bullet 1
+- Bold bullet 2
+- Underline bullet 3
+- Some italic bold underline
+  - Nested italic bold
 
 The second page of the document with same header and footer
 

@@ -1,15 +1,11 @@
+Code Blocks Test
 Python Code
-
-    def hello():
-        print("Hello, World!")
-
+def hello():
+    print("Hello, World!")
 Bash Code
-
-    echo "Testing bash"
-    ls -la
-
+echo "Testing bash"
+ls -la
 JavaScript Code
-
-    function greet(name) {
-        return `Hello, ${name}!`;
-    }
+function greet(name) {
+    return `Hello, ${name}!`;
+}

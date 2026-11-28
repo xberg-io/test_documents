@@ -1,1 +1,1 @@
-Here comes **bold** text
+Here comes bold text

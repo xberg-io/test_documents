@@ -4,41 +4,61 @@ Mirjam Nilsson
 
 ## About us
 
+![](image)
+
+![](image)
+
 At Contoso, we empower organizations to foster collaborative thinking to further drive workplace innovation. By closing the loop and leveraging agile frameworks, we help business grow organically and foster a consumer first mindset.
 
 ## Problem
 
-Market gap
+![](image)
 
-Few, if any, products on the market help customers like we do
+![](image)
+
+![](image)
+
+Market gap
 
 Financials
 
-Millennials account for about a quarter of the $48 billion spent on other products in 2018
-
 Customers
 
-66% of US consumers spend money on multiple products that only partially resolves their issue
+Few, if any, products on the market help customers like we do
+
+Millennials account for about a quarter of the \$48 billion spent on other products in 2018​
+
+66% of US consumers spend money on multiple products that only partially resolves their issue​
 
 ## Solution
 
-Close the gap
+![](image)
 
-Our product makes consumer lives easier, and no other product on the market offers the same features
+![](image)
+
+![](image)
+
+![](image)
+
+Close the gap
 
 Target audience
 
-Gen Z (18-25 years old)
-
 Cost savings
 
-Reduce expenses for replacement products
-
 Easy to use
+
+Our product makes consumer lives easier, and no other product on the market offers the same features
+
+Gen Z (18-25 years old)
+
+Reduce expenses for replacement products
 
 Simple design that gives customers the targeted information they need
 
 ## Product overview
+
+![](image)
 
 Unique
 
@@ -47,6 +67,8 @@ First to market
 Only product specifically dedicated to this niche market
 
 First beautifully designed product that's both stylish and functional
+
+![](image)
 
 Tested
 
@@ -58,15 +80,17 @@ Designed with the help and input of experts in the field
 
 ## Product benefits
 
-Cool and stylish product
+![](image)
 
-Areas for community connections
-
-Online store and market swap
+- Cool and stylish product
+- Areas for community connections
+- Online store and market swap
 
 ## Company overview
 
 ## Business model
+
+![](image)
 
 Research
 
@@ -82,53 +106,58 @@ Minimalist and easy to use
 
 ## Market overview
 
-$1 Billion
+\$1
+
+\$2
+
+\$3
+
+Billion
+
+Billion
+
+Billion
 
 Few competitors
 
-Specifically targeted market
+​Specifically targeted market​
 
-Serviceable obtainable market
-
-$2 Billion
+Serviceable obtainable market​
 
 Freedom to invent
 
-Selectively inclusive market
+​Selectively inclusive market​
 
-Serviceable available market
+Serviceable available market​
 
-$3 Billion
-
-Opportunity to build
+Opportunity to build​
 
 Fully inclusive market
 
-Total addressable market
+​Total addressable market​
 
 ## Market comparison
 
-$1 Billion
+![](image)
 
-Little competition
+\$1 Billion
 
-Obtainable market
+\$2 Billion
 
-$2 Billion
+\$3 Billion
 
-Freedom to invent
-
-Market share
-
-$3 Billion
-
-Opportunity to build
-
-Revenue over 12 months
+- Little competition
+- Obtainable market​
+- Freedom to invent
+- Market share​
+- Opportunity to build
+- Revenue over 12 months​
 
 ## Our competition
 
 Contoso
+
+Competitors
 
 Our product is priced below that of other companies on the market
 
@@ -136,118 +165,238 @@ Design is simple and easy to use, compared to the complex designs of the competi
 
 Affordability is the main draw for our consumers to our product
 
-Competitors
+Company A Product is more expensive
 
-Company A
+Companies B \& C Product is expensive and inconvenient to use
 
-Product is more expensive
-
-Companies B & C
-
-Product is expensive and inconvenient to use
-
-Companies D & E
-
-Product is affordable, but inconvenient to use
+Companies D \& E Product is affordable, but inconvenient to use
 
 ## Our competition graphic
 
 Convenient
 
-Company A
-
 Contoso
+
+Company A
 
 Expensive
 
 Affordable
 
-Company C
+Company D
 
 Company B
 
-Company D
-
-Inconvenient
+Company C
 
 Company E
 
+Inconvenient
+
 ## Growth strategy
 
-February 20XX
+![](image)
+
+February
+
+May
+
+October
+
+20XX
+
+20XX
+
+20XX
 
 Roll out product to high profile or top-level participants to help establish the product
 
-May 20XX
-
 Release the product to the general public and monitor press release and social media accounts
-
-October 20XX
 
 Gather feedback and adjust product design as necessary
 
 ## Two-year action plan
 
-Draft blueprints
+Draft
 
-Run focus groups
+blueprints
 
-Gather feedback
+Run focus
 
-Test design
+groups
 
-Launch design
+Gather
 
-Deliver to client
+feedback
+
+20XX
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sept
+
+Oct
+
+Nov
+
+Dec
+
+Test
+
+design
+
+Launch
+
+design
+
+Deliver to
+
+client
+
+20XX
+
+Jan
+
+Feb
+
+Mar
+
+Apr
+
+May
+
+Jun
+
+Jul
+
+Aug
+
+Sept
+
+Oct
+
+Nov
+
+Dec
 
 ## Financials
 
-|                        | Year 1     | Year 2     | Year 3      |
-| ---------------------- | ---------- | ---------- | ----------- |
-| Detailers              | 5,000      | 40,000     | 160,000     |
-| Users                  | 50,000     | 400,000    | 1,600,000   |
-| Sales                  | 500,000    | 4,000,000  | 16,000,000  |
-| Average Price per Sale | 75         | 80         | 90          |
-| Revenue @ 15%          | 5,625,000  | 48,000,000 | 216,000,000 |
-| Gross Profit           | 5,625,000  | 48,000,000 | 216,000,000 |
-| Sales & Marketing      | 5,062,500  | 38,400,000 | 151,200,000 |
-| Customer Service       | 1,687,500  | 9,600,000  | 21,600,000  |
-| Product Development    | 562,500    | 2,400,000  | 10,800,000  |
-| Research               | 281,250    | 2,400,000  | 4,320,000   |
-| Total Expenses         | 7,593,750  | 52,800,000 | 187,920,000 |
-| EBIT                   | -1,968,750 | -4,800,000 | 28,080,000  |
+|  | Year 1 | Year 2 | Year 3 |  |
+| --- | --- | --- | --- | --- |
+| Income |  |  |  |  |
+| Detailers | 5,000​ | 40,000​ | 160,000​ |  |
+| Users | 50,000​ | 400,000​ | 1,600,000​ |  |
+| Sales | 500,000​ | 4,000,000​ | 16,000,000​ |  |
+| Average Price per Sale | 75​ | 80​ | 90​ |  |
+| Revenue @ 15% | 5,625,000​ | 48,000,000​ | 216,000,000​ |  |
+| Gross Profit | 5,625,000​ | 48,000,000​ | 216,000,000​ |  |
+| Expenses |  |  |  |  |
+| Sales \& Marketing | 5,062,500​ | 38,400,000​ | 151,200,000​ | 70% |
+| Customer Service | 1,687,500​ | 9,600,000​ | 21,600,000​ | 10% |
+| Product Development | 562,500​ | 2,400,000​ | 10,800,000​ | 5% |
+| Research | 281,250​ | 2,400,000​ | 4,320,000​ | 2% |
+| Total Expenses | 7,593,750​ | 52,800,000​ | 187,920,000​ |  |
+| EBIT | -1,968,750 | -4,800,000 | 28,080,000 | 13% |
 
 ## Meet the team
 
-Takuma Hayashi - President
+![](image)
 
-Mirjam Nilsson - Chief Executive Officer
+![](image)
 
-Flora Berggren - Chief Operations Officer
+![](image)
 
-Rajesh Santoshi - VP Marketing
+![](image)
+
+Takuma Hayashi
+
+Rajesh Santoshi
+
+Mirjam Nilsson
+
+Flora Berggren
+
+President
+
+VP Marketing
+
+Chief Executive Officer
+
+Chief Operations Officer
 
 ## Meet the extended team
 
-Takuma Hayashi - President
+![](image)
 
-Mirjam Nilsson - Chief Executive Officer
+![](image)
 
-Flora Berggren - Chief Operations Officer
+![](image)
 
-Rajesh Santoshi - VP Marketing
+![](image)
 
-Graham Barnes - VP Product
+Takuma Hayashi
 
-Rowan Murphy - SEO Strategist
+Rajesh Santoshi
 
-Elizabeth Moore - Product Designer
+Mirjam Nilsson
 
-Robin Kline - Content Developer
+Flora Berggren
+
+President
+
+VP Marketing
+
+Chief Executive Officer
+
+Chief Operations Officer
+
+![](image)
+
+![](image)
+
+![](image)
+
+![](image)
+
+Graham Barnes
+
+Robin Kline
+
+Rowan Murphy
+
+Elizabeth Moore
+
+VP Product
+
+Content Developer
+
+SEO Strategist
+
+Product Designer
 
 ## Summary
 
+![](image)
+
 At Contoso, we believe in giving 110%. By using our next-generation data architecture, we help organizations virtually manage agile workflows. We thrive because of our market knowledge and great team behind our product. As our CEO says, "Efficiencies will come from proactively transforming how we do business."
+
+![](image)
+
+![](image)
 
 ## Thank you
 

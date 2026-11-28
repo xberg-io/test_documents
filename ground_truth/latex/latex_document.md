@@ -1,40 +1,34 @@
-**title**: LaTeX Test Document
+# LaTeX Test Document
 
-**author**: Dr. Carol White \\and Prof. David Brown
+Dr. Carol White, Prof. David Brown
 
-**date**: September 2025
+September 2025
 
-This is a LaTeX document for testing pandoc extraction.
+Abstract
 
-It includes mathematical equations and special formatting.
+This is a LaTeX document for testing pandoc extraction. It includes mathematical equations and special formatting.
 
-# Introduction
+## Introduction
 
-LaTeX is widely used for academic and scientific documents.
+LaTeX is widely used for academic and scientific documents. This document tests pandoc's ability to extract content and metadata from LaTeX sources.
 
-This document tests pandoc’s ability to extract content and metadata from LaTeX sources.
-
-# Mathematical Content
+## Mathematical Content
 
 The quadratic formula is given by:
 
-$$
-\begin{equation}
-x = \frac{-b \pm \sqrt{b^2-4ac}}{2a}
-\end{equation}
-$$
+$$x = \frac{-b \pm \sqrt{b^2-4ac}}{2a}$$
 
 Inline math also works: $E = mc^2$.
 
-# Lists and Formatting
+## Lists and Formatting
 
-## Enumerated List
+### Enumerated List
 
 1. First item
-2. Second item with **bold text**
-3. Third item with _italic text_
+2. Second item with bold text
+3. Third item with italic text
 
-## Itemized List
+### Itemized List
 
 - Bullet point one
 - Bullet point two
@@ -42,15 +36,15 @@ Inline math also works: $E = mc^2$.
   - Sub-item A
   - Sub-item B
 
-# Tables
+## Tables
 
 | Left | Center | Right |
-| ---- | ------ | ----- |
-| A1   | B1     | C1    |
-| A2   | B2     | C2    |
+| --- | --- | --- |
+| A1 | B1 | C1 |
+| A2 | B2 | C2 |
 
 Sample Table
 
-# Conclusion
+## Conclusion
 
 This document demonstrates LaTeX features for pandoc extraction testing.

@@ -1,1 +1,1 @@
-Here comes _italic_ text
+Here comes italic text

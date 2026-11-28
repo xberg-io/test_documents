@@ -1,57 +1,51 @@
-$$A=\pi r^{2} $$
+This is a word document and this is an inline equation: $A=\pi r^{2}$. If instead, I want an equation by line, I can do this:
 
-This is a word document and this is an inline equation: . If instead, I want an equation by line, I can do this:
+$$\begin{aligned} a^{2}+b^{2}=c^{2} \times 23 \end{aligned}$$
 
-$$\begin{aligned}a^{2}+b^{2}=c^{2} \times  23\end{aligned}$$
-
-And that is an equation by itself. Cheers\!
+And that is an equation by itself. Cheers!
 
 This is another equation:
 
-$$\begin{aligned}f\left(x\right)=a_{0}+\sum_{n=1}^{\infty }{\left(a_{n}\cos{\frac{n\pi x}{L}}+b_{n}\sin{\frac{n\pi x}{L}}\right)}\end{aligned}$$
+$$\begin{aligned} f\left( x \right)=a_{0}+\sum_{n=1}^{\infty} \left( a_{n}\cos \frac{n\pi x}{L}+b_{n}\sin \frac{n\pi x}{L} \right) \end{aligned}$$
 
 This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text.
 
-$$A=\pi r^{2} $$
+This is a word document and this is an inline equation: $A=\pi r^{2}$. If instead, I want an equation by line, I can do this:
 
-This is a word document and this is an inline equation: . If instead, I want an equation by line, I can do this:
+$${\left( x+a \right)}^{n}=\sum_{k=0}^{n} \binom{n}{k}x^{k}a^{n-k}$$
 
-$$\left(x+a\right)^{n}=\sum_{k=0}^{n}{\left(\binom{n}{k}\right)x^{k}a^{n-k}}$$
-
-And that is an equation by itself. Cheers\!
+And that is an equation by itself. Cheers!
 
 This is another equation:
 
-$$\left(1+x\right)^{n}=1+\frac{nx}{1!}+\frac{n\left(n-1\right)x^{2}}{2!}+\ldots $$
+$${\left( 1+x \right)}^{n}=1+\frac{nx}{1!}+\frac{n\left( n-1 \right)x^{2}}{2!}+\ldots$$
 
 This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text.
 
-$$A=\pi r^{2} $$
+This is a word document and this is an inline equation: $A=\pi r^{2}$. If instead, I want an equation by line, I can do this:
 
-This is a word document and this is an inline equation: . If instead, I want an equation by line, I can do this:
+$$e^{x}=1+\frac{x}{1!}+\frac{x^{2}}{2!}+\frac{x^{3}}{3!}+\ldots , -\infty <x<\infty$$
 
-$$e^{x}=1+\frac{x}{1!}+\frac{x^{2}}{2!}+\frac{x^{3}}{3!}+\ldots ,  -\infty x\infty $$
-
-And that is an equation by itself. Cheers\!
+And that is an equation by itself. Cheers!
 
 Large operators and integrals are represented with n-ary objects in OMML XML:
 
-$$\sum_{0}^{2}{x}$$
+$$\sum_{0}^{2} x$$
 
-$$\bigcup_{n=1}^{m}{\left(X_{n}\cap Y_{n}\right)}$$
+$$\bigcup_{n=1}^{m} \left( X_{n}\cap Y_{n} \right)$$
 
-$$\prod_{k=1}^{n}{A_{k}}$$
+$$\prod_{k=1}^{n} A_{k}$$
 
-$$\bigwedge{x}$$
+$$\bigwedge x$$
 
-$$\int{(2x+1)dx}$$
+$$\int (2x+1)dx$$
 
-$$\iint_{0}^{1}{xdx}$$
+$$\iint_{0}^{1} xdx$$
 
-$$\iiint{ydy}$$
+$$\iiint ydy$$
 
-$$\oint{\frac{dy}{dx}}$$
+$$\oint \frac{dy}{dx}$$
 
-$$∯_{0}^{2\pi }{idt}$$
+$$∯_{0}^{2\pi} idt$$
 
-$$∰_{C}{\frac{1}{z}dz}$$
+$$∰_{C} \frac{1}{z}dz$$
