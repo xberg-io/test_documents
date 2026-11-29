@@ -2,15 +2,15 @@ This is a test of FORMATTING. This is hidden: .
 
 Small Caps
 
-**bold**
+bold
 
-_italics_
+italics
 
-**bold _and italics_**
+bold and italics
 
 underlined
 
-~~strikeout~~
+strikeout
 
 xsuperscript
 

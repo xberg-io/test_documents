@@ -1,25 +1,25 @@
-Test Document
+# Test Document
 
 John Doe
 
 2025-12-07
 
-# Introduction
+## Introduction
 
 This is the introduction paragraph with some basic text.
 
-## Background
+### Background
 
 This subsection provides background information.
 
-### Historical Context
+#### Historical Context
 
 This is a deeper level of organization.
 
-# Methods
+## Methods
 
 This section describes the methods used.
 
-# Results
+## Results
 
 The results are presented here.

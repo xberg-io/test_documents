@@ -1,5 +1,9 @@
-\!\[Clickable Example\](https://via.placeholder.com/200x100.png?text=Clickable+Image)
+![](image)
 
-\!\[Image with Caption\](https://via.placeholder.com/250x150.png?text=Captioned+Image)
+![](image)
 
-\!\[Image with Caption\](https://via.placeholder.com/250x150.png?text=Captioned+Image)
+This is an example caption for the image.
+
+![](image)
+
+This is an example caption for the image.

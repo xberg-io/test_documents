@@ -1,5 +1,7 @@
 # Effects of Caffeine on Human Health
 
+A Systematic Review and Meta-Analysis
+
 ## Abstract
 
 ### Background
@@ -34,20 +36,20 @@ We included randomized controlled trials and observational studies examining caf
 
 We identified 47 studies meeting inclusion criteria.
 
-## Characteristics of Included Studies
+Table 1 Characteristics of Included Studies
 
 Summary of study design and population characteristics.
 
-| Study   | Year | Population  | Outcome             |
-| ------- | ---- | ----------- | ------------------- |
-| Study A | 2003 | 100 adults  | Increased alertness |
-| Study B | 2004 | 50 subjects | Sleep disruption    |
+| Study | Year | Population | Outcome |
+| --- | --- | --- | --- |
+| Study A | 2003 | 100 adults | Increased alertness |
+| Study B | 2004 | 50 subjects | Sleep disruption |
 
 ## Discussion
 
 Our findings suggest that caffeine has complex effects on human health.
 
-Low to moderate consumption may provide cognitive benefits 1 , while high doses may lead to adverse effects 2 .
+Low to moderate consumption may provide cognitive benefits 1, while high doses may lead to adverse effects 2.
 
 ## Conclusions
 
@@ -59,5 +61,9 @@ We thank all participants who contributed to this research.
 
 ## References
 
-1. Brown T, Davis K. Cognitive effects of caffeine. J Neurosci. 2002;15:234-241.
-2. Green M. Adverse effects of high caffeine consumption. Am J Health. 2003;8:112-120.
+1. Brown T Davis K Cognitive effects of caffeine J Neurosci 2002 15 234 241
+2. Green M Adverse effects of high caffeine consumption Am J Health 2003 8 112 120
+
+Supplementary Material 1
+
+Additional data and statistical analyses

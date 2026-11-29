@@ -2,8 +2,10 @@
 
 Before the table
 
-| A\<br\>text | B    |
-| ----------- | ---- |
-| 1...        | 2... |
+| A text | B |
+| --- | --- |
+| 1... | 2... |
 
 ## Section After
+
+After the table

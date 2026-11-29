@@ -1,3 +1,13 @@
-This document contains duplicates some text some text some text
+# This document contains duplicates
 
-some text some text some text
+some text
+
+some text
+
+some text
+
+some text
+
+some text
+
+some text

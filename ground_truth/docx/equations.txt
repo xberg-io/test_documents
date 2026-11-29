@@ -1,9 +1,26 @@
-For m = 1,
-
-$$sin\theta = \frac{m\lambda}{a} = \frac{(1)\left( 550 \times 10^{- 6}\text{ }mm \right)}{2.5\text{ }mm} = 2.2 \times 10^{- 4}$$
-
-The angle is θ = sin⁻¹(2.2 × 10⁻⁴) = 2.2 × 10⁻⁴rad.
-
-From Eq. 36.1.3,
-
-$$\frac{a}{\lambda} = \frac{m}{sin\theta} = \frac{1}{sin{45.0}^{\circ}} = 1.41.$$
+This is a word document and this is an inline equation: A=π r 2 . If instead, I want an equation by line, I can do this:
+a 2 + b 2 = c 2 × 23
+And that is an equation by itself. Cheers!
+This is another equation:
+f x = a 0 + n=1 ∞ a n cos nπx L + b n sin nπx L
+This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text.
+This is a word document and this is an inline equation: A=π r 2 . If instead, I want an equation by line, I can do this:
+x+a n = k=0 n n k x k a n-k
+And that is an equation by itself. Cheers!
+This is another equation:
+1+x n =1+ nx 1! + n n-1 x 2 2! +…
+This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text. This is text.
+This is a word document and this is an inline equation: A=π r 2 . If instead, I want an equation by line, I can do this:
+e x =1+ x 1! + x 2 2! + x 3 3! +…, -∞<x<∞
+And that is an equation by itself. Cheers!
+Large operators and integrals are represented with n-ary objects in OMML XML:
+0 2 x
+n=1 m X n ∩ Y n
+k=1 n A k
+x
+(2x+1) dx
+0 1 x dx
+y dy
+dy dx
+0 2π idt
+C 1 z dz

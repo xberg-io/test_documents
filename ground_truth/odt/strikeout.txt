@@ -1,1 +1,1 @@
-Here comes text that was ~~striken out~~.
+Here comes text that was striken out.

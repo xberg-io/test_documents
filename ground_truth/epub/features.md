@@ -6,29 +6,32 @@ This publication is currently considered \[UNDER DEVELOPMENT\] by the IDPF.
 
 This publication is part of version X.X of the EPUB 3.0 Compliance Test Suite released on TBD.
 
-Before using this publication to evaluate reading systems, testers are strongly encouraged to verify that they have the latest release by checking the current release version and date of the test suite at [TBD](http://idpf.org/)
+Before using this publication to evaluate reading systems, testers are strongly encouraged to verify that they have the latest release by checking the current release version and date of the test suite at TBD
 
 This publication is one of several that currently comprise the EPUB 3 conformance test suite for reflowable content. The complete test suite includes all of the following publications:
 
-1.  .
+1. .
 
 ## About this Document
 
-This document focuses on human-evaluated binary (pass/fail) tests in a reflowable context. Tests for fixed-layout content and other individual tests that require a dedicated epub file are available in additional sibling documents; refer to the [test suite wiki](https://github.com/mgylling/epub-testsuite/wiki/Overview) (`https://github.com/mgylling/epub-testsuite/wiki/Overview`) for additional information.
+This document focuses on human-evaluated binary (pass/fail) tests in a reflowable context. Tests for fixed-layout content and other individual tests that require a dedicated epub file are available in additional sibling documents; refer to the test suite wiki (https://github.com/mgylling/epub-testsuite/wiki/Overview) for additional information.
 
 ## Conventions
 
 The following conventions are used throughout the document:
 
-1\. Locating a test  
-Tests for *required* Reading System functionality are preceded by the label: \[REQUIRED\]
+1\. Locating a test
 
-Tests for *optional* Reading System functionality are preceded by the label: \[OPTIONAL\]
+Tests for required Reading System functionality are preceded by the label: \[REQUIRED\]
 
-2\. Performing the test  
-Each test includes a description of its purpose followed by the actual **test statement, which can always be evaluated to true or false**. These statements typically have the form: "If \[some condition\], the test passes".
+Tests for optional Reading System functionality are preceded by the label: \[OPTIONAL\]
 
-3\. Scoring in the results form  
+2\. Performing the test
+
+Each test includes a description of its purpose followed by the actual test statement, which can always be evaluated to true or false. These statements typically have the form: "If \[some condition\], the test passes".
+
+3\. Scoring in the results form
+
 The results form is not included in this fixture.
 
 ## MathML
@@ -37,111 +40,93 @@ The results form is not included in this fixture.
 
 Tests whether MathML equation rendering is supported.
 
-``` math
-\int_{- \infty}^{\infty}e^{- x^{2}}\, dx = \sqrt{\pi}
-```
-``` math
-\sum\limits_{n = 1}^{\infty}\frac{1}{n^{2}} = \frac{\pi^{2}}{6}
-```
-``` math
-x = \frac{- b \pm \sqrt{b^{2} - 4ac}}{2a}
-```
+$$\int_{- \infty}^{\infty} e^{- x^{2}} \ d x = \sqrt{\pi}$$
+
+$$\sum _{n = 1}^{\infty} \frac{1}{n^{2}} = \frac{\pi^{2}}{6}$$
+
+$$x = \frac{- b \pm \sqrt{b^{2} - 4 a c}}{2 a}$$
 
 If the preceding equations are not presented as linear text (e.g., x=-b±b2-4ac2a), the test passes.
 
-## \[OPTIONAL\] mathml-020 CSS Styling of the `math` element
+## \[OPTIONAL\] mathml-020 CSS Styling of the math element
 
-Tests whether basic CSS styling of MathML is supported on the `math` element.
+Tests whether basic CSS styling of MathML is supported on the math element.
 
-$`{2x}{+ y - z}`$
+$$2 x + y - z$$
 
 The test passes if the equation has a yellow background and a dashed border.
 
-If the reading system does not have a viewport, or does not support CSS styles, this test should be marked `Not Supported`.
+If the reading system does not have a viewport, or does not support CSS styles, this test should be marked Not Supported.
 
-## \[OPTIONAL\] mathml-021 CSS Styling of the `mo` element
+## \[OPTIONAL\] mathml-021 CSS Styling of the mo element
 
-Tests whether basic CSS styling of MathML is supported on the `mo` element.
+Tests whether basic CSS styling of MathML is supported on the mo element.
 
-$`{2x}{+ y - z}`$
+$$2 x + y - z$$
 
 The test passes if the operators are enlarged relative to the other symbols and numbers.
 
-If the reading system does not have a viewport, or does not support CSS styles, this test should be marked `Not Supported`.
+If the reading system does not have a viewport, or does not support CSS styles, this test should be marked Not Supported.
 
-## \[OPTIONAL\] mathml-022 CSS Styling of the `mi` element
+## \[OPTIONAL\] mathml-022 CSS Styling of the mi element
 
-Tests whether basic CSS styling of MathML is supported on the `mi` element.
+Tests whether basic CSS styling of MathML is supported on the mi element.
 
-$`{2x}{+ y - z}`$
+$$2 x + y - z$$
 
 The test passes if the identifiers are bolded and blue.
 
-If the reading system does not have a viewport, or does not support CSS styles, this test should be marked `Not Supported`.
+If the reading system does not have a viewport, or does not support CSS styles, this test should be marked Not Supported.
 
-## \[OPTIONAL\] mathml-023 CSS Styling of the `mn` element
+## \[OPTIONAL\] mathml-023 CSS Styling of the mn element
 
-Tests whether basic CSS styling of MathML is supported on the `mn` element.
+Tests whether basic CSS styling of MathML is supported on the mn element.
 
-$`{2x}{+ y - z}`$
+$$2 x + y - z$$
 
 The test passes if the number 2 is italicized and blue.
 
-If the reading system does not have a viewport, or does not support CSS styles, this test should be marked `Not Supported`.
+If the reading system does not have a viewport, or does not support CSS styles, this test should be marked Not Supported.
 
-## \[REQUIRED\] mathml-024 Horizontal stretch, `mover`, `munder`, and `mspace` elements
+## \[REQUIRED\] mathml-024Horizontal stretch, mover, munder, and mspace elements
 
-Tests whether horizontal stretch, `mover`, `munder`, `mspace` elements are supported.
+Tests whether horizontal stretch, mover, munder, mspace elements are supported.
 
-``` math
-c = \overset{\text{complex number}}{\overbrace{\underset{\text{real}}{\underbrace{\mspace{20mu} a\mspace{20mu}}} + \underset{\text{imaginary}}{\underbrace{\quad b{\mathbb{i}}\quad}}}}
-```
+$$c = \overset{\text{complex number}}{\overset{⏞}{\underset{\text{real}}{\underset{⏟}{\ a \}} + \underset{\text{imaginary}}{\underset{⏟}{\ b ⅈ \}}}}$$
 
 The test passes if the rendering looks like .
 
-## \[REQUIRED\] mathml-025 Testing `mtable` with `colspan` and `rowspan` attributes, Hebrew and Script fonts
+## \[REQUIRED\] mathml-025Testing mtable with colspan and rowspan attributes, Hebrew and Script fonts
 
-Tests whether `mtable` with `colspan` and `mspace` attributes (column and row spanning) are supported; uses Hebrew and Script alphabets.
+Tests whether mtable with colspan and mspace attributes (column and row spanning) are supported; uses Hebrew and Script alphabets.
 
-``` math
-\begin{matrix}
- & {\operatorname{cov}(\mathcal{L})} & \longrightarrow & {\operatorname{non}(\mathcal{K})} & \longrightarrow & {\operatorname{cof}(\mathcal{K})} & \longrightarrow & {\operatorname{cof}(\mathcal{L})} & \longrightarrow & 2^{\aleph_{0}} \\
- & \uparrow & & \uparrow & & \uparrow & & \uparrow & & \\
- & {\mathfrak{b}} & \longrightarrow & {\mathfrak{d}} & & & & & & \\
- & \uparrow & & \uparrow & & & & & & \\
-\aleph_{1} & \longrightarrow & {\operatorname{add}(\mathcal{L})} & \longrightarrow & {\operatorname{add}(\mathcal{K})} & \longrightarrow & {\operatorname{cov}(\mathcal{K})} & \longrightarrow & {\operatorname{non}(\mathcal{L})} & 
-\end{matrix}
-```
+$$\begin{matrix} & cov \left( ℒ \right) & ⟶ & non \left( 𝒦 \right) & ⟶ & cof \left( 𝒦 \right) & ⟶ & cof \left( ℒ \right) & ⟶ & 2^{ℵ_{0}} \\ & \uparrow & & \uparrow & & \uparrow & & \uparrow & \\ & 𝔟 & ⟶ & 𝔡 & \\ & \uparrow & & \uparrow & \\ ℵ_{1} & ⟶ & add \left( ℒ \right) & ⟶ & add \left( 𝒦 \right) & ⟶ & cov \left( 𝒦 \right) & ⟶ & non \left( ℒ \right) & \end{matrix}$$
 
-The test passes if the rendering looks like [Cichoń's Diagram](http://en.wikipedia.org/wiki/Cicho%C5%84's_diagram): .
+The test passes if the rendering looks like Cichoń's Diagram: .
 
-## \[REQUIRED\] mathml-026 BiDi, RTL and Arabic alphabets
+## \[REQUIRED\] mathml-026BiDi, RTL and Arabic alphabets
 
 Tests whether right-to-left and Arabic alphabets are supported.
 
-``` math
-{د(س)} = \left\{ \begin{matrix}
-{\sum\limits_{ٮ = 1}^{ص}س^{ٮ}} & {\text{إذاكان}س > 0} \\
-{\int_{1}^{ص}{س^{ٮ}ءس}} & {\text{إذاكان}س \in م} \\
-{{طا}\pi} & {\text{غيرذلك}\left( \text{مع}\pi \simeq 3,141 \right)}
-\end{matrix} \right.
-```
+$$د ( س ) = \{\begin{matrix} \sum _{ٮ = 1}^{ص} س^{ٮ} & \text{إذاكان} س > 0 \\ \int_{1}^{ص} س^{ٮ} ء س & \text{إذاكان} س \in م \\ \mathrm{طا} \pi & \text{غيرذلك} ( \text{مع} \pi \simeq 3,141 ) \end{matrix}$$
 
 The test passes if the rendering looks like the following image:
 
-## \[REQUIRED\] mathml-027 Elementary math: long division notation
+## \[REQUIRED\] mathml-027Elementary math: long division notation
 
-Tests whether `mlongdiv` elements (from elementary math) are supported.
+Tests whether mlongdiv elements (from elementary math) are supported.
 
-3 435.3 1306 12 10 9 16 15 1.0 9 1
+$$3 435.3 1306 12 10 9 16 15 1.0 9 1$$
 
 The test passes if the rendering looks like the following image: .
 
-### `epub:switch`
+### epub:switch
 
 #### \[REQUIRED\] switch-010 Support
 
-Tests whether the [`epub:switch`](http://idpf.org/epub/30/spec/epub30-contentdocs.html#sec-xhtml-content-switch) element is supported.
+Tests whether the epub:switch element is supported.
+
+FAIL
 
 PASS
 
@@ -149,10 +134,12 @@ If only the word "PASS" is rendered before this paragraph, the test passes. If b
 
 #### \[OPTIONAL\] switch-020 MathML Embedding
 
-Tests whether the MathML namespace is recognized when used in an [`epub:case`](http://idpf.org/epub/30/spec/epub30-contentdocs.html#sec-xhtml-epub-case) element.
+Tests whether the MathML namespace is recognized when used in an epub:case element.
 
-$`{2x}{+ y - z}`$
+$$2 x + y - z$$
+
+FAIL
 
 If a MathML equation is rendered before this paragraph, the test passes.
 
-If test `switch-010` did not pass, this test should be marked `Not Supported`.
+If test switch-010 did not pass, this test should be marked Not Supported.

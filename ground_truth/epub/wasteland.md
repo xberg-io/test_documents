@@ -1,5 +1,3 @@
-![Cover](image_0.jpeg)
-
 # The Waste Land
 
 T.S. Eliot
@@ -48,13 +46,13 @@ I read, much of the night, and go south in the winter.
 
 What are the roots that clutch, what branches grow
 
-Out of this stony rubbish? Son of man,[\*](#note-1)20
+Out of this stony rubbish? Son of man,\*20
 
 You cannot say, or guess, for you know only
 
 A heap of broken images, where the sun beats,
 
-And the dead tree gives no shelter, the cricket no relief,[\*](#note-2)
+And the dead tree gives no shelter, the cricket no relief,\*
 
 And the dry stone no sound of water. Only
 
@@ -70,7 +68,7 @@ Or your shadow at evening rising to meet you;
 
 I will show you fear in a handful of dust.30
 
-Frisch weht der Wind[\*](#note-3)
+Frisch weht der Wind\*
 
 Der Heimat zu
 
@@ -92,7 +90,7 @@ Living nor dead, and I knew nothing,40
 
 Looking into the heart of light, the silence.
 
-Od' und \*leer das Meer.\*\*[](#note-4)
+Od' und leer das Meer.\*
 
 Madame Sosostris, famous clairvoyante,
 
@@ -100,11 +98,11 @@ Had a bad cold, nevertheless
 
 Is known to be the wisest woman in Europe,
 
-With a wicked pack of cards. Here, said she,[\*](#note-5)
+With a wicked pack of cards. Here, said she,\*
 
 Is your card, the drowned Phoenician Sailor,
 
-(Those are pearls that were his eyes. Look\!)
+(Those are pearls that were his eyes. Look!)
 
 Here is Belladonna, the Lady of the Rocks,
 
@@ -128,15 +126,15 @@ Tell her I bring the horoscope myself:
 
 One must be so careful these days.
 
-Unreal City,[\*](#note-6)60
+Unreal City,\*60
 
 Under the brown fog of a winter dawn,
 
 A crowd flowed over London Bridge, so many,
 
-I had not thought death had undone so many.[\*](#note-7)
+I had not thought death had undone so many.\*
 
-Sighs, short and infrequent, were exhaled,[\*](#note-8)
+Sighs, short and infrequent, were exhaled,\*
 
 And each man fixed his eyes before his feet.
 
@@ -144,11 +142,11 @@ Flowed up the hill and down King William Street,
 
 To where Saint Mary Woolnoth kept the hours
 
-With a dead sound on the final stroke of nine.[\*](#note-9)
+With a dead sound on the final stroke of nine.\*
 
-There I saw one I knew, and stopped him, crying "Stetson\!
+There I saw one I knew, and stopped him, crying "Stetson!
 
-"You who were with me in the ships at Mylae\!70
+"You who were with me in the ships at Mylae!70
 
 "That corpse you planted last year in your garden,
 
@@ -156,15 +154,15 @@ There I saw one I knew, and stopped him, crying "Stetson\!
 
 "Or has the sudden frost disturbed its bed?
 
-"Oh keep the Dog far hence, that's friend to men,[\*](#note-10)
+"Oh keep the Dog far hence, that's friend to men,\*
 
-"Or with his nails he'll dig it up again\!
+"Or with his nails he'll dig it up again!
 
-"You\! hypocrite lecteur\! - mon semblable, - mon frere \!"\*[](#note-11)
+"You! hypocrite lecteur! - mon semblable, - mon frere !"\*
 
 ## II. A GAME OF CHESS
 
-The Chair she sat in, like a burnished throne,[\*](#note-12)
+The Chair she sat in, like a burnished throne,\*
 
 Glowed on the marble, where the glass
 
@@ -194,7 +192,7 @@ That freshened from the window, these ascended90
 
 In fattening the prolonged candle-flames,
 
-Flung their smoke into the laquearia,[\*](#note-13)
+Flung their smoke into the laquearia,\*
 
 Stirring the pattern on the coffered ceiling.
 
@@ -206,11 +204,11 @@ In which sad light a carved dolphin swam.
 
 Above the antique mantel was displayed
 
-As though a window gave upon the sylvan scene[\*](#note-14)
+As though a window gave upon the sylvan scene\*
 
-The change of Philomel, by the barbarous king[\*](#note-15)
+The change of Philomel, by the barbarous king\*
 
-So rudely forced; yet there the nightingale[\*](#note-16) 100
+So rudely forced; yet there the nightingale\* 100
 
 Filled all the desert with inviolable voice
 
@@ -240,13 +238,13 @@ Glowed into words, then would be savagely still.110
 
 "I never know what you are thinking. Think."
 
-I think we are in rats' alley[\*](#note-17)
+I think we are in rats' alley\*
 
 Where the dead men lost their bones.
 
 "What is that noise?"
 
-The wind under the door.[\*](#note-18)
+The wind under the door.\*
 
 "What is that noise now? What is the wind doing?"
 
@@ -262,7 +260,7 @@ I remember
 
 Those are pearls that were his eyes.
 
-"Are you alive, or not? Is there nothing in your head?"[\*](#note-19)
+"Are you alive, or not? Is there nothing in your head?"\*
 
 But
 
@@ -286,7 +284,7 @@ And if it rains, a closed car at four.
 
 And we shall play a game of chess,
 
-Pressing lidless eyes and waiting for a knock upon the door.[\*](#note-20)
+Pressing lidless eyes and waiting for a knock upon the door.\*
 
 When Lil's husband got demobbed, I said -
 
@@ -334,7 +332,7 @@ It's them pills I took, to bring it off, she said.
 
 The chemist said it would be all right, but I've never been the same.
 
-You _are_ a proper fool, I said.
+You are a proper fool, I said.
 
 Well, if Albert won't leave you alone, there it is, I said,
 
@@ -364,54 +362,54 @@ Indeed, so deeply am I indebted, Miss Weston's book will elucidate the difficult
 
 ### I. THE BURIAL OF THE DEAD
 
-[Line 20.](#ln20) Cf. Ezekiel 2:1.
+Line 20. Cf. Ezekiel 2:1.
 
-[23.](#ln23) Cf. Ecclesiastes 12:5.
+23\. Cf. Ecclesiastes 12:5.
 
-[31.](#ln31) V. Tristan und Isolde, i, verses 5-8.
+31\. V. Tristan und Isolde, i, verses 5-8.
 
-[42.](#ln42) Id. iii, verse 24.
+42\. Id. iii, verse 24.
 
-[46.](#ln46) I am not familiar with the exact constitution of the Tarot pack of cards, from which I have obviously departed to suit my own convenience. The Hanged Man, a member of the traditional pack, fits my purpose in two ways: because he is associated in my mind with the Hanged God of Frazer, and because I associate him with the hooded figure in the passage of the disciples to Emmaus in Part V. The Phoenician Sailor and the Merchant appear later; also the "crowds of people," and Death by Water is executed in Part IV. The Man with Three Staves (an authentic member of the Tarot pack) I associate, quite arbitrarily, with the Fisher King himself.
+46\. I am not familiar with the exact constitution of the Tarot pack of cards, from which I have obviously departed to suit my own convenience. The Hanged Man, a member of the traditional pack, fits my purpose in two ways: because he is associated in my mind with the Hanged God of Frazer, and because I associate him with the hooded figure in the passage of the disciples to Emmaus in Part V. The Phoenician Sailor and the Merchant appear later; also the "crowds of people," and Death by Water is executed in Part IV. The Man with Three Staves (an authentic member of the Tarot pack) I associate, quite arbitrarily, with the Fisher King himself.
 
-[60.](#ln60) Cf. Baudelaire:
+60\. Cf. Baudelaire:
 
 "Fourmillante cite;, cite; pleine de reves, Ou le spectre en plein jour raccroche le passant."
 
-[63.](#ln63) Cf. Inferno, iii. 55-7.
+63\. Cf. Inferno, iii. 55-7.
 
 "si lunga tratta di gente, ch'io non avrei mai creduto che morte tanta n'avesse disfatta."
 
-[64.](#ln64) Cf. Inferno, iv. 25-7:
+64\. Cf. Inferno, iv. 25-7:
 
 "Quivi, secondo che per ascoltahre, "non avea pianto, ma' che di sospiri, "che l'aura eterna facevan tremare."
 
-[68.](#ln68) A phenomenon which I have often noticed.
+68\. A phenomenon which I have often noticed.
 
-[74.](#ln74) Cf. the Dirge in Webster's White Devil .
+74\. Cf. the Dirge in Webster's White Devil .
 
-[76.](#ln76) V. Baudelaire, Preface to Fleurs du Mal.
+76\. V. Baudelaire, Preface to Fleurs du Mal.
 
 ### II. A GAME OF CHESS
 
-[77.](#ln77) Cf. Antony and Cleopatra, II. ii., l. 190.
+77\. Cf. Antony and Cleopatra, II. ii., l. 190.
 
-[92.](#ln92) Laquearia. V. Aeneid, I. 726:
+92\. Laquearia. V. Aeneid, I. 726:
 
 dependent lychni laquearibus aureis incensi, et noctem flammis funalia vincunt.
 
-[98.](#ln98) Sylvan scene. V. Milton, Paradise Lost, iv. 140.
+98\. Sylvan scene. V. Milton, Paradise Lost, iv. 140.
 
-[99.](#ln99) V. Ovid, Metamorphoses, vi, Philomela.
+99\. V. Ovid, Metamorphoses, vi, Philomela.
 
-[100.](#ln100) Cf. Part III, l. 204.
+100\. Cf. Part III, l. 204.
 
-[115.](#ln115) Cf. Part III, l. 195.
+115\. Cf. Part III, l. 195.
 
-[118.](#ln118) Cf. Webster:
+118\. Cf. Webster:
 
 "Is the wind in that door still?"
 
-[126.](#ln126) Cf. Part I, l. 37, 48.
+126\. Cf. Part I, l. 37, 48.
 
-[138.](#ln138) Cf. the game of chess in Middleton's Women beware Women.
+138\. Cf. the game of chess in Middleton's Women beware Women.

@@ -1,7 +1,9 @@
-Plain, **strong**, _emphasis_, **_strong emphasis_**, **_emphasized strong_**.
+# Test Document
 
-Strikethrough: ~~deleted~~
+Plain, strong, emphasis, strong emphasis, emphasized strong.
 
-~Subscript~ and ^superscript^
+Strikethrough: deleted
 
-Some `code`
+Subscript and superscript
+
+Some code

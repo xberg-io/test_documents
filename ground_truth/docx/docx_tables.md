@@ -1,19 +1,19 @@
 Simple uniform table
 
-| Header Col 1 | Header Col 2                           |
-| ------------ | -------------------------------------- |
-| Lorem ipsum  | \[A link example\](https://tabul.com/) |
+| Header Col 1 | Header Col 2 |
+| --- | --- |
+| Lorem ipsum | A link example |
 
 Nested Table
 
-| a   | \>b\<    | c   |
-| --- | -------- | --- |
-| d   | e f g&t h | i   |
-| j   | k        | l   |
+| a | \>b\< | c |
+| --- | --- | --- |
+| d | e f g\&t h | i |
+| j | k | l |
 
 Table with merged cells
 
-| a   | b   |     |
+| a | b |  |
 | --- | --- | --- |
-|     | c   | d   |
-| e   |     |     |
+|  | c | d |
+| e |  |  |

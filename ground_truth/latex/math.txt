@@ -1,18 +1,9 @@
 Math Formulas
-
 Inline Math
-
-The equation E = mc^2 is famous. Another inline formula: alpha + beta = gamma.
-
+The equation E = mc^2 is famous. Another inline formula: α+ β= γ .
 Display Math
-
-int_0^infinity e^{-x^2} dx = sqrt(pi)/2
-
+∫_0^∞e^-x^2 dx = √(π)/2
 Equation Environment
-
-f(x) = sum_{n=0}^{infinity} x^n/n!
-
+f(x) = ∑_n=0^∞ x^n/n!
 Align Environment
-
-a + b = c
-d + e = f
+a + b = c d + e = f

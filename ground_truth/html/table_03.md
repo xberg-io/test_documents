@@ -2,6 +2,8 @@
 
 This is the first paragraph.
 
-| A                               | B    |
-| ------------------------------- | ---- |
-| First itemSecond itemThird item | 2... |
+| A | B |
+| --- | --- |
+| First item Second item Third item | 2... |
+
+After table

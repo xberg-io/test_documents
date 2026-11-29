@@ -2,14 +2,14 @@
 
 This is normal text.
 
-**This is bold text.**
+This is bold text.
 
-_This is italic text._
+This is italic text.
 
-**This is underlined text.**
+This is underlined text.
 
-_This is emphasized text._
+This is emphasized text.
 
-`This is monospace text.`
+This is monospace text.
 
-You can also combine formatting: _bold and italic_.
+You can also combine formatting: bold and italic.

@@ -1,13 +1,5 @@
 Header
-
 This is the first paragraph.
-
-  ----------------------------------- -----------------------------------
-  A                                   B
-
-  First Paragraph                     2...
-  Second Paragraph                    
-  Third Paragraph                     
-  ----------------------------------- -----------------------------------
-
+A B
+First Paragraph Second Paragraph Third Paragraph 2...
 After table

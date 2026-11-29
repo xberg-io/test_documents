@@ -2,36 +2,42 @@
 
 ## XRef Samples
 
-This paragraph demonstrates several features of XRef .
+This paragraph demonstrates several features of XRef.
 
-- A straight link generates the cross-reference text: .
-- A link to an element with an XRefLabel : .
-- A link with an EndTerm : .
+- A straight link generates the cross-reference text: The Second Chapter.
+- A link to an element with an XRefLabel: Chapter the Third.
+- A link with an EndTerm: Chapter 4.
 - A link to an cmdsynopsis element: .
 - A link to an funcsynopsis element: .
-- A link to a figure element: .
-- A link to a table element: .
-- A link to a part element: .
-- A link to a book element: .
+- A link to a figure element: The Pythagorean Theorem Illustrated.
+- A link to a table element: Supported features by version.
+- A link to a part element: Later Part.
+- A link to a book element: An Example Book.
 
 ## The Second Chapter
 
 Some content here
 
-# Later Part
+## Later Part
 
-## The Third Chapter
-
-Some content here
-
-## The Fourth Chapter
+### The Third Chapter
 
 Some content here
 
-\[Figure: The Pythagorean Theorem Illustrated\]
+### The Fourth Chapter
 
-## Supported features by version
+Some content here
+
+chgrp -R -H -L -P -f group file
+
+int max int int1 int int2
+
+The Pythagorean Theorem Illustrated
+
+![](image)
+
+Supported features by version
 
 | Version | Feat |
-| ------- | ---- |
-| Free    | no   |
+| --- | --- |
+| Free | no |

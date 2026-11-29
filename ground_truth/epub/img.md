@@ -6,7 +6,7 @@
 
 Tests whether the GIF image format is supported.
 
-![gif test](image_0.gif)
+![](image)
 
 If a checkmark precedes this paragaph, the test passes.
 
@@ -14,7 +14,7 @@ If a checkmark precedes this paragaph, the test passes.
 
 Tests whether the PNG image format is supported.
 
-![png test](image_1.png)
+![](image)
 
 If a checkmark precedes this paragaph, the test passes.
 
@@ -22,6 +22,6 @@ If a checkmark precedes this paragaph, the test passes.
 
 Tests whether the JPEG image format is supported.
 
-![jpeg test](image_2.jpeg)
+![](image)
 
 If a checkmark precedes this paragaph, the test passes.
