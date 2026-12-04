@@ -3317,6 +3317,10 @@
       "sha256": "6aeefa34d296cfe51cda9500d1dd9e42090fb23986fbf234a5c19db695ee1d96",
       "size": 105547
     },
+    "pdf/regression_pages/synthetic-3697-cm-wrapped-before-marked-content.pdf": {
+      "sha256": "20d44db08659040010c1f0c38558f559370c69d967536f2808640f7beb6636c9",
+      "size": 280710
+    },
     "pdf/regression_pages/treasury-frusg-fy2025-p111.pdf": {
       "sha256": "0bc8876904ee9f37fb35de0c65a83dcf3265a92643d0fe25e1676db50e126cf4",
       "size": 197976
