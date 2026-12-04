@@ -3317,6 +3317,38 @@
       "sha256": "6aeefa34d296cfe51cda9500d1dd9e42090fb23986fbf234a5c19db695ee1d96",
       "size": 105547
     },
+    "pdf/regression_pages/synthetic-section-sign-3692-page-number.pdf": {
+      "sha256": "18262f6bbad12d1865dc53555b14f6e0da29620614670ff174dd1bec1dc5a9e3",
+      "size": 2140
+    },
+    "pdf/regression_pages/synthetic-section-sign-3692-running-head.pdf": {
+      "sha256": "9e36628bfe31855a86b3ab2d85ee3b5aa86cedb69c89e0f4229e8d66cdb396a2",
+      "size": 2140
+    },
+    "pdf/regression_pages/synthetic-section-sign-3693-table-cells.pdf": {
+      "sha256": "58d86052c7391d90f7a5394109a9595d837065e32165bd008460e44c111690d6",
+      "size": 1181
+    },
+    "pdf/regression_pages/synthetic-section-sign-3693-values-row.pdf": {
+      "sha256": "f91df3b613103059335c1bb1ccfe159e219a886a5e3f5af7150f9154020483e9",
+      "size": 1099
+    },
+    "pdf/regression_pages/synthetic-section-sign-3694-colon.pdf": {
+      "sha256": "aff25862e74c9657cb6629554550523fba8488c5815414ba39439bb208b80a7c",
+      "size": 1096
+    },
+    "pdf/regression_pages/synthetic-section-sign-3694-emdash.pdf": {
+      "sha256": "6b5039540bb6ecc25ce628dfdc697c59e3aa40469802b942177b174a5ff2d72a",
+      "size": 1100
+    },
+    "pdf/regression_pages/synthetic-section-sign-3694-paren.pdf": {
+      "sha256": "a6ff3f162189724a3598c03b71f0b094933e7df8143ba4e43a54163113fb1c7a",
+      "size": 1098
+    },
+    "pdf/regression_pages/synthetic-section-sign-3694-slash.pdf": {
+      "sha256": "c91ec73eda764b09503d08136f047cc90508121e6a351baab492bd560d519918",
+      "size": 1097
+    },
     "pdf/regression_pages/treasury-frusg-fy2025-p111.pdf": {
       "sha256": "0bc8876904ee9f37fb35de0c65a83dcf3265a92643d0fe25e1676db50e126cf4",
       "size": 197976
