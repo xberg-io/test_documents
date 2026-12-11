@@ -431,7 +431,7 @@ Per-file provenance, licence evidence and the measured before and after for each
 
 ## PDF regression pages (CC BY 4.0 sources)
 
-Single pages cut from the documents below are in `pdf/regression_pages/` (per-page provenance in `REGRESSION_PAGES_PROVENANCE.md`). Each page is unmodified apart from being saved on its own. The other pages in that set are US federal public domain, CC0 or Project Gutenberg public domain.
+Single pages cut from the documents below are in `pdf/regression_pages/` (per-page provenance in `REGRESSION_PAGES_PROVENANCE.md`). Each page is unmodified apart from being saved on its own. The other cut pages in that set are US federal public domain, CC0 or Project Gutenberg public domain. The eight `synthetic-section-sign-*` pages are not cut from any document: `scripts/build_section_sign_pages.py` generates them, and they are CC0.
 
 - **A novel central compact finite-difference scheme for third derivatives with high spectral resolution**, arXiv (Cornell University), authors: Lavanya V Salian, Samala Rathan, Debojyoti Ghosh. <https://arxiv.org/pdf/2405.00569v2>. License: CC-BY-4.0. Pages used: 4, 9, 11, 12, 19, 21.
 - **DISYRE: Diffusion-Inspired SYnthetic REstoration for Unsupervised Anomaly Detection**, arXiv (Cornell University), authors: Sergio Naval Marimont, Matthew Baugh, Vasilis Siomos, Christos Tzelepis, Bernhard Kainz, Giacomo Tarroni. <https://arxiv.org/pdf/2311.15453v2>. License: CC-BY-4.0. Pages used: 4, 5.
