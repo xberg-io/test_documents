@@ -3317,6 +3317,10 @@
       "sha256": "6aeefa34d296cfe51cda9500d1dd9e42090fb23986fbf234a5c19db695ee1d96",
       "size": 105547
     },
+    "pdf/regression_pages/synthetic-3697-cm-wrapped-before-marked-content.pdf": {
+      "sha256": "20d44db08659040010c1f0c38558f559370c69d967536f2808640f7beb6636c9",
+      "size": 280710
+    },
     "pdf/regression_pages/synthetic-section-sign-3692-page-number.pdf": {
       "sha256": "18262f6bbad12d1865dc53555b14f6e0da29620614670ff174dd1bec1dc5a9e3",
       "size": 2140
