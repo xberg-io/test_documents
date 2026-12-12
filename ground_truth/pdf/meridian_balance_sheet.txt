@@ -1,0 +1,27 @@
+MERIDIAN INDUSTRIAL LOGISTICS INC.
+Consolidated Balance Sheet (Unaudited)
+|
+As of Q3 2026 (USD)
+-----------------------------------------------------------------ASSETS
+LIABILITIES & EQUITY
+Cash & Equivalents:
+312,400.00
+Accounts Payable: 148,250.00
+Accounts Receivable:
+428,950.00
+Accrued Payroll:
+94,100.00
+Fleet & Equipment (Net):
+940,000.00
+Long-Term Debt:
+615,000.00
+TOTAL LIABILITIES: 857,350.00
+Retained Earnings: 824,000.00
+TOTAL EQUITY:
+824,000.00
+-----------------------------------------------------------------TOTAL ASSETS:
+1,681,350.00
+LIAB + EQUITY:
+1,681,350.00
+
+

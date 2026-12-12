@@ -1,0 +1,3780 @@
+{
+ "opening_balance": "383,033.00",
+ "closing_balance": "6,711,327.16",
+ "transactions": [
+  {
+   "narration": "NIP CR/KEMI AJALA/PAYMENT/1082988018",
+   "amount": "191,199.00",
+   "balance": "574,232.00",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER FUNMI DANJUMA SESSION 8528570633",
+   "amount": "182,399.51",
+   "balance": "756,631.51",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/ORBIT ELECTRONICS/95503056/3354621910",
+   "amount": "41,934.65",
+   "balance": "714,696.86",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WDL 62144121",
+   "amount": "35,789.00",
+   "balance": "678,907.86",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WITHDRAWAL FEE 43313143",
+   "amount": "35.00",
+   "balance": "678,872.86",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/KEMI MBA/PAYMENT/2040572773",
+   "amount": "61,008.00",
+   "balance": "739,880.86",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM SEGUN DANJUMA 4234136364",
+   "amount": "115,564.00",
+   "balance": "855,444.86",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM KEMI LAWAL 8513597845",
+   "amount": "178,692.00",
+   "balance": "1,034,136.86",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER TUNDE PETERS SESSION 2700832576",
+   "amount": "51,640.00",
+   "balance": "1,085,776.86",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM BOLA LAWAL /0364824680",
+   "amount": "105,329.82",
+   "balance": "1,191,106.68",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/KITE SUPERSTORE/00817783/4136247475",
+   "amount": "11,254.00",
+   "balance": "1,179,852.68",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE PALM MART 1255957596",
+   "amount": "74,864.00",
+   "balance": "1,104,988.68",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER AMARA EZE SESSION 2213508334",
+   "amount": "97,391.00",
+   "balance": "1,007,597.68",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 1542122492",
+   "amount": "25.00",
+   "balance": "1,007,572.68",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE KITE SUPERSTORE 6987713292",
+   "amount": "25,385.00",
+   "balance": "982,187.68",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT SUNRISE PHARMACY LAGOS NG",
+   "amount": "60,081.93",
+   "balance": "922,105.75",
+   "column": "Debit"
+  },
+  {
+   "narration": "UTILITY NETLINE INTERNET METER 8589316230",
+   "amount": "13,845.00",
+   "balance": "908,260.75",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM AMARA EZE /7139547248 N",
+   "amount": "88,998.06",
+   "balance": "997,258.81",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM ZAINAB AJALA 1914354122",
+   "amount": "15,239.00",
+   "balance": "1,012,497.81",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF TO AMARA LAWAL 6451452515",
+   "amount": "13,917.00",
+   "balance": "998,580.81",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /5867355560",
+   "amount": "25.00",
+   "balance": "998,555.81",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE GINGER KITCHEN TERM 11249440",
+   "amount": "63,384.82",
+   "balance": "935,170.99",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE SUNRISE PHARMACY TERM 67160042",
+   "amount": "6,488.00",
+   "balance": "928,682.99",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM CASH WITHDRAWAL TERM 55180836",
+   "amount": "26,261.81",
+   "balance": "902,421.18",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM SY WITHDRAWAL FEE 37520775",
+   "amount": "35.00",
+   "balance": "902,386.18",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER FUNMI KALU SESSION 3849884397",
+   "amount": "91,332.97",
+   "balance": "993,719.15",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM IBRAHIM FASHOLA FOR GOODS",
+   "amount": "84,174.00",
+   "balance": "1,077,893.15",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE ORBIT ELECTRONICS 0048018951",
+   "amount": "76,550.00",
+   "balance": "1,001,343.15",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE BAOBAB FUELS TERM 17143019",
+   "amount": "70,436.00",
+   "balance": "930,907.15",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM BOLA KALU FOR GOODS",
+   "amount": "139,471.31",
+   "balance": "1,070,378.46",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM ZAINAB OLAWALE FOR GOODS",
+   "amount": "21,421.00",
+   "balance": "1,091,799.46",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM BOLA LAWAL /7761413658",
+   "amount": "99,614.00",
+   "balance": "1,191,413.46",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM ADAEZE KALU /1475260178",
+   "amount": "60,896.00",
+   "balance": "1,252,309.46",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM CHIDI OLAWALE /4221252029",
+   "amount": "179,815.00",
+   "balance": "1,432,124.46",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE SUNRISE PHARMACY 6496095226",
+   "amount": "20,848.10",
+   "balance": "1,411,276.36",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WDL 94823759",
+   "amount": "35,574.00",
+   "balance": "1,375,702.36",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WITHDRAWAL FEE 11209691",
+   "amount": "35.00",
+   "balance": "1,375,667.36",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT BAOBAB FUELS LAGOS NG",
+   "amount": "78,405.60",
+   "balance": "1,297,261.76",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE KITE SUPERSTORE TERM 10534649",
+   "amount": "54,116.00",
+   "balance": "1,243,145.76",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/GINGER KITCHEN/74360506/6694602899",
+   "amount": "77,543.00",
+   "balance": "1,165,602.76",
+   "column": "Debit"
+  },
+  {
+   "narration": "REVERSAL OF FAILED TRANSACTION 1708994843",
+   "amount": "77,543.00",
+   "balance": "1,243,145.76",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT SUNRISE PHARMACY LAGOS NG",
+   "amount": "71,237.00",
+   "balance": "1,171,908.76",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/GINGER KITCHEN/62875359/8127998633",
+   "amount": "13,528.00",
+   "balance": "1,158,380.76",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER TO ZAINAB SANNI /9379935199",
+   "amount": "43,578.15",
+   "balance": "1,114,802.61",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 2335871644",
+   "amount": "25.00",
+   "balance": "1,114,777.61",
+   "column": "Debit"
+  },
+  {
+   "narration": "AIRTIME ORBIT NET 07004398003",
+   "amount": "4,695.16",
+   "balance": "1,110,082.45",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE ORBIT ELECTRONICS 5639737789",
+   "amount": "71,828.00",
+   "balance": "1,038,254.45",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE ORBIT ELECTRONICS TERM 62913545",
+   "amount": "26,957.37",
+   "balance": "1,011,297.08",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM HALIMA NWOSU 9341384006",
+   "amount": "153,800.49",
+   "balance": "1,165,097.57",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER CHIDI CHUKWU SESSION 7706834562",
+   "amount": "30,997.00",
+   "balance": "1,196,094.57",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT ORBIT ELECTRONICS LAGOS NG",
+   "amount": "50,391.68",
+   "balance": "1,145,702.89",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT SUNRISE PHARMACY LAGOS NG",
+   "amount": "78,034.00",
+   "balance": "1,067,668.89",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP DR/MUSA NWOSU/2163869805",
+   "amount": "57,976.00",
+   "balance": "1,009,692.89",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 6324886257",
+   "amount": "25.00",
+   "balance": "1,009,667.89",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER EMEKA DANJUMA SESSION 4787506448",
+   "amount": "181,733.00",
+   "balance": "1,191,400.89",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM BOLA EZE FOR GOODS",
+   "amount": "220,906.00",
+   "balance": "1,412,306.89",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/BAOBAB FUELS/13601241/1971344068",
+   "amount": "16,686.00",
+   "balance": "1,395,620.89",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER BOLA NWOSU SESSION 0999360822",
+   "amount": "162,923.00",
+   "balance": "1,232,697.89",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /0333360891",
+   "amount": "25.00",
+   "balance": "1,232,672.89",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/KITE SUPERSTORE/58296203/5726978721",
+   "amount": "33,639.75",
+   "balance": "1,199,033.14",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF TO EMEKA JIBRIL 6034919269",
+   "amount": "106,363.00",
+   "balance": "1,092,670.14",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 1931553174",
+   "amount": "25.00",
+   "balance": "1,092,645.14",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WDL 88434058",
+   "amount": "63,623.00",
+   "balance": "1,029,022.14",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WITHDRAWAL FEE 66101766",
+   "amount": "35.00",
+   "balance": "1,028,987.14",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER IBRAHIM MBA SESSION 3942565191",
+   "amount": "217,578.72",
+   "balance": "1,246,565.86",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT SUNRISE PHARMACY LAGOS NG",
+   "amount": "6,960.00",
+   "balance": "1,239,605.86",
+   "column": "Debit"
+  },
+  {
+   "narration": "REVERSAL 9368224099 TRANSACTION UNSUCCESSFUL",
+   "amount": "33,639.75",
+   "balance": "1,273,245.61",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE GINGER KITCHEN TERM 53816412",
+   "amount": "29,011.00",
+   "balance": "1,244,234.61",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/BAOBAB FUELS/54706189/5244169714",
+   "amount": "13,379.00",
+   "balance": "1,230,855.61",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER HAUWA DANJUMA SESSION 8818849936",
+   "amount": "170,198.56",
+   "balance": "1,060,657.05",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 5278213949",
+   "amount": "25.00",
+   "balance": "1,060,632.05",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE ORBIT ELECTRONICS TERM 26504731",
+   "amount": "31,409.00",
+   "balance": "1,029,223.05",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM CHIDI EZE 4637384743",
+   "amount": "143,019.00",
+   "balance": "1,172,242.05",
+   "column": "Credit"
+  },
+  {
+   "narration": "REVERSAL 7893490581 TRANSACTION UNSUCCESSFUL",
+   "amount": "31,409.00",
+   "balance": "1,203,651.05",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE KITE SUPERSTORE 8540623025",
+   "amount": "60,444.75",
+   "balance": "1,143,206.30",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER TO GBENGA DANJUMA /0470833067",
+   "amount": "285,364.00",
+   "balance": "857,842.30",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 6068141809",
+   "amount": "25.00",
+   "balance": "857,817.30",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT BAOBAB FUELS LAGOS NG",
+   "amount": "4,280.00",
+   "balance": "853,537.30",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE ORBIT ELECTRONICS 7113850553",
+   "amount": "2,679.00",
+   "balance": "850,858.30",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER TO MUSA PETERS /9402008361",
+   "amount": "262,580.96",
+   "balance": "588,277.34",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /3746905173",
+   "amount": "25.00",
+   "balance": "588,252.34",
+   "column": "Debit"
+  },
+  {
+   "narration": "AGENT AIRTIME TOPUP 07004319254",
+   "amount": "607.00",
+   "balance": "587,645.34",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT ORBIT ELECTRONICS LAGOS NG",
+   "amount": "34,406.00",
+   "balance": "553,239.34",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/IBRAHIM LAWAL/PAYMENT/9803558964",
+   "amount": "62,615.00",
+   "balance": "615,854.34",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/HAUWA DANJUMA/PAYMENT/8673409096",
+   "amount": "133,710.00",
+   "balance": "749,564.34",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM MUSA OLAWALE /6191470283",
+   "amount": "34,051.18",
+   "balance": "783,615.52",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE ORBIT ELECTRONICS TERM 56393448",
+   "amount": "36,610.00",
+   "balance": "747,005.52",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM TUNDE OLAWALE /1867343610",
+   "amount": "98,340.85",
+   "balance": "845,346.37",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER HALIMA TANKO SESSION 8090335700",
+   "amount": "65,837.00",
+   "balance": "911,183.37",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT BAOBAB FUELS LAGOS NG",
+   "amount": "59,914.14",
+   "balance": "851,269.23",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER TO EFE LAWAL /3028404735",
+   "amount": "107,568.00",
+   "balance": "743,701.23",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /4842225967",
+   "amount": "25.00",
+   "balance": "743,676.23",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP DR/TUNDE JIBRIL/5270896616",
+   "amount": "211,404.35",
+   "balance": "532,271.88",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /2731396177",
+   "amount": "25.00",
+   "balance": "532,246.88",
+   "column": "Debit"
+  },
+  {
+   "narration": "AIRTIME ORBIT NET 07003669729",
+   "amount": "4,827.00",
+   "balance": "527,419.88",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM EMEKA PETERS 5658342206",
+   "amount": "123,050.00",
+   "balance": "650,469.88",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE KITE SUPERSTORE 2426545503",
+   "amount": "37,459.00",
+   "balance": "613,010.88",
+   "column": "Debit"
+  },
+  {
+   "narration": "UTILITY CABLEBOX TV METER 2548004689",
+   "amount": "21,006.00",
+   "balance": "592,004.88",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER FUNMI CHUKWU SESSION 0695694251",
+   "amount": "211,569.00",
+   "balance": "803,573.88",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM HALIMA MBA /7048010743",
+   "amount": "60,217.19",
+   "balance": "863,791.07",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER TUNDE MBA SESSION 8365618294",
+   "amount": "180,416.00",
+   "balance": "1,044,207.07",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE KITE SUPERSTORE 8734274491",
+   "amount": "5,643.00",
+   "balance": "1,038,564.07",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM CASH WITHDRAWAL TERM 98739023",
+   "amount": "21,313.00",
+   "balance": "1,017,251.07",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WITHDRAWAL FEE 59772897",
+   "amount": "35.00",
+   "balance": "1,017,216.07",
+   "column": "Debit"
+  },
+  {
+   "narration": "VTU RECHARGE 07000320543 KITE TELECOM",
+   "amount": "3,206.00",
+   "balance": "1,014,010.07",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM IBRAHIM BELLO /2968720370",
+   "amount": "204,834.02",
+   "balance": "1,218,844.09",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/HAUWA OLAWALE/PAYMENT/1298086501",
+   "amount": "197,867.19",
+   "balance": "1,416,711.28",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE KITE SUPERSTORE TERM 83244383",
+   "amount": "55,141.00",
+   "balance": "1,361,570.28",
+   "column": "Debit"
+  },
+  {
+   "narration": "SMS ALERT CHARGE JANUARY",
+   "amount": "150.00",
+   "balance": "1,361,420.28",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM NGOZI NWOSU FOR GOODS",
+   "amount": "111,169.00",
+   "balance": "1,472,589.28",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/KEMI IDOWU/PAYMENT/2352845121",
+   "amount": "83,831.00",
+   "balance": "1,556,420.28",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/ORBIT ELECTRONICS/40311878/6088725090",
+   "amount": "39,860.00",
+   "balance": "1,516,560.28",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT ORBIT ELECTRONICS LAGOS NG",
+   "amount": "38,767.00",
+   "balance": "1,477,793.28",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP DR/HALIMA NWOSU/0537846579",
+   "amount": "145,918.67",
+   "balance": "1,331,874.61",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 5478498946",
+   "amount": "25.00",
+   "balance": "1,331,849.61",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE ORBIT ELECTRONICS 5673437090",
+   "amount": "15,539.59",
+   "balance": "1,316,310.02",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM NGOZI OLAWALE /7532826309",
+   "amount": "115,901.00",
+   "balance": "1,432,211.02",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM GBENGA HASSAN 8328793186",
+   "amount": "167,017.00",
+   "balance": "1,599,228.02",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM HAUWA FASHOLA /4982431051",
+   "amount": "6,022.00",
+   "balance": "1,605,250.02",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM IFEOMA DANJUMA FOR GOODS",
+   "amount": "20,516.00",
+   "balance": "1,625,766.02",
+   "column": "Credit"
+  },
+  {
+   "narration": "VTU RECHARGE 07003970567 KITE TELECOM",
+   "amount": "3,828.53",
+   "balance": "1,621,937.49",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER GBENGA BELLO SESSION 2648745818",
+   "amount": "20,421.25",
+   "balance": "1,642,358.74",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF TO HAUWA UDO 3165092984",
+   "amount": "88,198.00",
+   "balance": "1,554,160.74",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /8871620701",
+   "amount": "25.00",
+   "balance": "1,554,135.74",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER NGOZI CHUKWU SESSION 1188231744",
+   "amount": "299,863.64",
+   "balance": "1,254,272.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /0503637796",
+   "amount": "25.00",
+   "balance": "1,254,247.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER GBENGA DANJUMA SESSION 1456424845",
+   "amount": "88,138.00",
+   "balance": "1,342,385.10",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF TO BOLA NWOSU 6896216518",
+   "amount": "44,281.00",
+   "balance": "1,298,104.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /4094108126",
+   "amount": "25.00",
+   "balance": "1,298,079.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF TO DAYO GARBA 5980040088",
+   "amount": "37,921.21",
+   "balance": "1,260,157.89",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /6742069943",
+   "amount": "25.00",
+   "balance": "1,260,132.89",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER FUNMI HASSAN SESSION 7059627595",
+   "amount": "201,631.00",
+   "balance": "1,461,763.89",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT ORBIT ELECTRONICS LAGOS NG",
+   "amount": "15,392.00",
+   "balance": "1,446,371.89",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER FUNMI AJALA SESSION 2151350542",
+   "amount": "155,520.00",
+   "balance": "1,290,851.89",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 4290166044",
+   "amount": "25.00",
+   "balance": "1,290,826.89",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP DR/EFE IDOWU/6103225177",
+   "amount": "263,635.72",
+   "balance": "1,027,191.17",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /4327723427",
+   "amount": "25.00",
+   "balance": "1,027,166.17",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB AIRTIME TOPUP 07008919176",
+   "amount": "688.00",
+   "balance": "1,026,478.17",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/EFE KALU/PAYMENT/0483903178",
+   "amount": "243,027.00",
+   "balance": "1,269,505.17",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM MUSA AJALA FOR GOODS",
+   "amount": "207,105.59",
+   "balance": "1,476,610.76",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE KITE SUPERSTORE 0162908026",
+   "amount": "59,701.00",
+   "balance": "1,416,909.76",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/SUNRISE PHARMACY/32698624/1849146424",
+   "amount": "5,679.57",
+   "balance": "1,411,230.19",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT BAOBAB FUELS LAGOS NG",
+   "amount": "31,910.00",
+   "balance": "1,379,320.19",
+   "column": "Debit"
+  },
+  {
+   "narration": "REVERSAL OF FAILED TRANSACTION 3581627611",
+   "amount": "263,635.72",
+   "balance": "1,642,955.91",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER IBRAHIM GARBA SESSION 2884425154",
+   "amount": "238,369.00",
+   "balance": "1,881,324.91",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/SUNRISE PHARMACY/83821881/6361131411",
+   "amount": "25,316.13",
+   "balance": "1,856,008.78",
+   "column": "Debit"
+  },
+  {
+   "narration": "PAYMENT TO HALIMA SANNI REF 2215409539",
+   "amount": "236,526.63",
+   "balance": "1,619,482.15",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 0629652358",
+   "amount": "25.00",
+   "balance": "1,619,457.15",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM EFE IDOWU 6204772093",
+   "amount": "57,150.00",
+   "balance": "1,676,607.15",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/DAYO JIBRIL/PAYMENT/0504352113",
+   "amount": "128,577.00",
+   "balance": "1,805,184.15",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER NGOZI EZE SESSION 7143968539",
+   "amount": "221,415.00",
+   "balance": "2,026,599.15",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE GINGER KITCHEN TERM 49451761",
+   "amount": "65,614.21",
+   "balance": "1,960,984.94",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM HAUWA FASHOLA 4560182074",
+   "amount": "167,630.46",
+   "balance": "2,128,615.40",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER BOLA MBA SESSION 9165865660",
+   "amount": "135,557.77",
+   "balance": "2,264,173.17",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT KITE SUPERSTORE LAGOS NG",
+   "amount": "66,954.00",
+   "balance": "2,197,219.17",
+   "column": "Debit"
+  },
+  {
+   "narration": "DATA BUNDLE SUNRISE MOBILE 07006185792 VIA USSD",
+   "amount": "1,109.22",
+   "balance": "2,196,109.95",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM FUNMI DANJUMA /9141863481",
+   "amount": "168,757.74",
+   "balance": "2,364,867.69",
+   "column": "Credit"
+  },
+  {
+   "narration": "PAYMENT TO HALIMA YAKUBU REF 9313911244",
+   "amount": "226,125.00",
+   "balance": "2,138,742.69",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 6289587456",
+   "amount": "25.00",
+   "balance": "2,138,717.69",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM FUNMI KALU FOR GOODS",
+   "amount": "243,321.00",
+   "balance": "2,382,038.69",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM SEGUN EZE /1894383918",
+   "amount": "172,568.00",
+   "balance": "2,554,606.69",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER ZAINAB EZE SESSION 0265985822",
+   "amount": "75,903.55",
+   "balance": "2,630,510.24",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM KUNLE BELLO 8277644450",
+   "amount": "59,492.00",
+   "balance": "2,690,002.24",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM CHIDI DANJUMA FOR GOODS",
+   "amount": "107,081.00",
+   "balance": "2,797,083.24",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/EMEKA DANJUMA/PAYMENT/8300763473",
+   "amount": "237,291.00",
+   "balance": "3,034,374.24",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT ORBIT ELECTRONICS LAGOS NG",
+   "amount": "38,265.71",
+   "balance": "2,996,108.53",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE SUNRISE PHARMACY 4383880063",
+   "amount": "22,843.00",
+   "balance": "2,973,265.53",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT SUNRISE PHARMACY LAGOS NG",
+   "amount": "15,414.00",
+   "balance": "2,957,851.53",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM FUNMI HASSAN FOR GOODS",
+   "amount": "65,840.92",
+   "balance": "3,023,692.45",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT SUNRISE PHARMACY LAGOS NG",
+   "amount": "60,972.00",
+   "balance": "2,962,720.45",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE ORBIT ELECTRONICS TERM 90471707",
+   "amount": "3,992.00",
+   "balance": "2,958,728.45",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/BAOBAB FUELS/83108765/6448079882",
+   "amount": "43,382.14",
+   "balance": "2,915,346.31",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER FUNMI YAKUBU SESSION 3215491601",
+   "amount": "164,344.00",
+   "balance": "2,751,002.31",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /6869607373",
+   "amount": "25.00",
+   "balance": "2,750,977.31",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT BAOBAB FUELS LAGOS NG",
+   "amount": "42,539.40",
+   "balance": "2,708,437.91",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE APP BILLS/GRIDPOWER ELECTRICITY/3449991525",
+   "amount": "21,441.86",
+   "balance": "2,686,996.05",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM NGOZI FASHOLA /2837757617",
+   "amount": "99,597.00",
+   "balance": "2,786,593.05",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT ORBIT ELECTRONICS LAGOS NG",
+   "amount": "56,678.92",
+   "balance": "2,729,914.13",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE GINGER KITCHEN TERM 96680884",
+   "amount": "14,463.00",
+   "balance": "2,715,451.13",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM MUSA PETERS 8535006797",
+   "amount": "12,811.00",
+   "balance": "2,728,262.13",
+   "column": "Credit"
+  },
+  {
+   "narration": "REV/5740257811/FAILED TRANSACTION",
+   "amount": "14,463.00",
+   "balance": "2,742,725.13",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER BOLA LAWAL SESSION 8891586996",
+   "amount": "177,328.56",
+   "balance": "2,920,053.69",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF TO NGOZI FASHOLA 1804265600",
+   "amount": "276,340.00",
+   "balance": "2,643,713.69",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /6083978941",
+   "amount": "25.00",
+   "balance": "2,643,688.69",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM KEMI CHUKWU 3458250915",
+   "amount": "88,162.98",
+   "balance": "2,731,851.67",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/HAUWA MBA/PAYMENT/4163262874",
+   "amount": "200,003.75",
+   "balance": "2,931,855.42",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM FUNMI OLAWALE FOR GOODS",
+   "amount": "195,098.00",
+   "balance": "3,126,953.42",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE KITE SUPERSTORE 6505149557",
+   "amount": "72,436.00",
+   "balance": "3,054,517.42",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF TO KUNLE UDO 3725240622",
+   "amount": "271,064.00",
+   "balance": "2,783,453.42",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 1395979874",
+   "amount": "25.00",
+   "balance": "2,783,428.42",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE SUNRISE PHARMACY 0538468548",
+   "amount": "64,852.00",
+   "balance": "2,718,576.42",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/SUNRISE PHARMACY/00495340/0459937230",
+   "amount": "39,175.24",
+   "balance": "2,679,401.18",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER TO TUNDE PETERS /2885571697",
+   "amount": "248,060.72",
+   "balance": "2,431,340.46",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 7973073232",
+   "amount": "25.00",
+   "balance": "2,431,315.46",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER TO KEMI TANKO /0774744474",
+   "amount": "192,352.00",
+   "balance": "2,238,963.46",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 6087797622",
+   "amount": "25.00",
+   "balance": "2,238,938.46",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/KUNLE FASHOLA/PAYMENT/8006994487",
+   "amount": "161,110.00",
+   "balance": "2,400,048.46",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT BAOBAB FUELS LAGOS NG",
+   "amount": "57,211.00",
+   "balance": "2,342,837.46",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM CASH WITHDRAWAL TERM 17020493",
+   "amount": "87,158.00",
+   "balance": "2,255,679.46",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WITHDRAWAL FEE 66185603",
+   "amount": "35.00",
+   "balance": "2,255,644.46",
+   "column": "Debit"
+  },
+  {
+   "narration": "REVERSAL 3762706614 TRANSACTION UNSUCCESSFUL",
+   "amount": "57,211.00",
+   "balance": "2,312,855.46",
+   "column": "Credit"
+  },
+  {
+   "narration": "PAYMENT TO NGOZI FASHOLA REF 8046279836",
+   "amount": "286,424.00",
+   "balance": "2,026,431.46",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 5317236099",
+   "amount": "25.00",
+   "balance": "2,026,406.46",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER AMARA CHUKWU SESSION 0561889290",
+   "amount": "166,665.00",
+   "balance": "2,193,071.46",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE KITE SUPERSTORE 1375210515",
+   "amount": "74,882.00",
+   "balance": "2,118,189.46",
+   "column": "Debit"
+  },
+  {
+   "narration": "CASH WITHDRAWAL ATM/18071999/1722189082",
+   "amount": "57,485.00",
+   "balance": "2,060,704.46",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WITHDRAWAL FEE 63929488",
+   "amount": "35.00",
+   "balance": "2,060,669.46",
+   "column": "Debit"
+  },
+  {
+   "narration": "ACCOUNT MAINTENANCE FEE",
+   "amount": "150.00",
+   "balance": "2,060,519.46",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM ADAEZE CHUKWU /4818662521",
+   "amount": "3,859.00",
+   "balance": "2,064,378.46",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM KEMI GARBA FOR GOODS",
+   "amount": "62,612.00",
+   "balance": "2,126,990.46",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM IFEOMA GARBA 2154879663",
+   "amount": "222,262.00",
+   "balance": "2,349,252.46",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM IFEOMA GARBA 2591039016",
+   "amount": "221,770.00",
+   "balance": "2,571,022.46",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/BOLA TANKO/PAYMENT/7113965676",
+   "amount": "234,730.63",
+   "balance": "2,805,753.09",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/KEMI FASHOLA/PAYMENT/5099464939",
+   "amount": "50,329.00",
+   "balance": "2,856,082.09",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM NGOZI MBA FOR GOODS",
+   "amount": "39,368.22",
+   "balance": "2,895,450.31",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE KITE SUPERSTORE TERM 27628891",
+   "amount": "71,890.45",
+   "balance": "2,823,559.86",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM IBRAHIM UDO /5593028768",
+   "amount": "69,593.56",
+   "balance": "2,893,153.42",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM BOLA KALU /6725515250",
+   "amount": "20,807.00",
+   "balance": "2,913,960.42",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/EMEKA CHUKWU/PAYMENT/6676015201",
+   "amount": "238,438.38",
+   "balance": "3,152,398.80",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER FUNMI CHUKWU SESSION 6240534230",
+   "amount": "49,855.52",
+   "balance": "3,202,254.32",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT BAOBAB FUELS LAGOS NG",
+   "amount": "74,875.00",
+   "balance": "3,127,379.32",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP DR/MUSA GARBA/5397913905",
+   "amount": "223,886.80",
+   "balance": "2,903,492.52",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 2763320882",
+   "amount": "25.00",
+   "balance": "2,903,467.52",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT PALM MART LAGOS NG",
+   "amount": "11,261.66",
+   "balance": "2,892,205.86",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE BAOBAB FUELS 6772933511",
+   "amount": "26,696.00",
+   "balance": "2,865,509.86",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB AIRTIME TOPUP 07000157939",
+   "amount": "587.82",
+   "balance": "2,864,922.04",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER IFEOMA IDOWU SESSION 5710800333",
+   "amount": "160,189.00",
+   "balance": "3,025,111.04",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE KITE SUPERSTORE TERM 55163219",
+   "amount": "5,639.00",
+   "balance": "3,019,472.04",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE SUNRISE PHARMACY TERM 80674574",
+   "amount": "46,059.00",
+   "balance": "2,973,413.04",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE PALM MART TERM 02847799",
+   "amount": "9,323.00",
+   "balance": "2,964,090.04",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM MUSA CHUKWU /8025983846",
+   "amount": "195,915.00",
+   "balance": "3,160,005.04",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM AMARA DANJUMA FOR GOODS",
+   "amount": "173,408.86",
+   "balance": "3,333,413.90",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/KITE SUPERSTORE/11672026/6012269253",
+   "amount": "6,598.97",
+   "balance": "3,326,814.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF TO EMEKA BELLO 6898892366",
+   "amount": "273,100.00",
+   "balance": "3,053,714.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 4876747824",
+   "amount": "25.00",
+   "balance": "3,053,689.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER TO GBENGA LAWAL /4007013832",
+   "amount": "246,021.00",
+   "balance": "2,807,668.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 2737292859",
+   "amount": "25.00",
+   "balance": "2,807,643.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER HALIMA PETERS SESSION 2761825624",
+   "amount": "90,013.89",
+   "balance": "2,897,657.82",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM KEMI FASHOLA FOR GOODS",
+   "amount": "167,351.00",
+   "balance": "3,065,008.82",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM HALIMA MBA 9217631114",
+   "amount": "219,351.00",
+   "balance": "3,284,359.82",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/AMARA AJALA/PAYMENT/8430706381",
+   "amount": "120,660.00",
+   "balance": "3,405,019.82",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/IFEOMA FASHOLA/PAYMENT/5799723580",
+   "amount": "142,315.00",
+   "balance": "3,547,334.82",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER NGOZI BELLO SESSION 7719093971",
+   "amount": "39,843.00",
+   "balance": "3,587,177.82",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE PALM MART TERM 82049655",
+   "amount": "57,964.00",
+   "balance": "3,529,213.82",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM TUNDE BELLO FOR GOODS",
+   "amount": "73,138.40",
+   "balance": "3,602,352.22",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT GINGER KITCHEN LAGOS NG",
+   "amount": "19,069.00",
+   "balance": "3,583,283.22",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM TUNDE IDOWU /3362669363",
+   "amount": "164,939.79",
+   "balance": "3,748,223.01",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM IBRAHIM DANJUMA /4286768437",
+   "amount": "144,550.00",
+   "balance": "3,892,773.01",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM HAUWA AJALA /7717650741",
+   "amount": "190,344.00",
+   "balance": "4,083,117.01",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM KEMI HASSAN 9630851501",
+   "amount": "150,643.00",
+   "balance": "4,233,760.01",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM GBENGA EZE 2562104952",
+   "amount": "55,256.00",
+   "balance": "4,289,016.01",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM BOLA UDO 1032573131",
+   "amount": "53,350.89",
+   "balance": "4,342,366.90",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER ZAINAB LAWAL SESSION 1858182514",
+   "amount": "11,360.52",
+   "balance": "4,353,727.42",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM ADAEZE NWOSU FOR GOODS",
+   "amount": "191,695.00",
+   "balance": "4,545,422.42",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM GBENGA DANJUMA FOR GOODS",
+   "amount": "215,557.00",
+   "balance": "4,760,979.42",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER SEGUN SANNI SESSION 9705457694",
+   "amount": "57,252.76",
+   "balance": "4,818,232.18",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM EFE EZE 1927781443",
+   "amount": "79,383.00",
+   "balance": "4,897,615.18",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM SEGUN SANNI 2734938490",
+   "amount": "202,793.00",
+   "balance": "5,100,408.18",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT PALM MART LAGOS NG",
+   "amount": "48,266.00",
+   "balance": "5,052,142.18",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/ORBIT ELECTRONICS/50325608/2047123978",
+   "amount": "6,711.00",
+   "balance": "5,045,431.18",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/IFEOMA UDO/PAYMENT/5268737905",
+   "amount": "112,685.00",
+   "balance": "5,158,116.18",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM KUNLE YAKUBU 9326924886",
+   "amount": "112,353.00",
+   "balance": "5,270,469.18",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/BAOBAB FUELS/40323381/1677545645",
+   "amount": "3,821.00",
+   "balance": "5,266,648.18",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER HAUWA IDOWU SESSION 6784461555",
+   "amount": "76,526.00",
+   "balance": "5,190,122.18",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 0508547627",
+   "amount": "25.00",
+   "balance": "5,190,097.18",
+   "column": "Debit"
+  },
+  {
+   "narration": "VTU RECHARGE 07006935346 ORBIT NET",
+   "amount": "1,289.66",
+   "balance": "5,188,807.52",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM CHIDI HASSAN 7502872572",
+   "amount": "84,244.00",
+   "balance": "5,273,051.52",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM KUNLE NWOSU 7869247873",
+   "amount": "205,751.00",
+   "balance": "5,478,802.52",
+   "column": "Credit"
+  },
+  {
+   "narration": "PAYMENT TO HALIMA BELLO REF 0151705529",
+   "amount": "181,026.00",
+   "balance": "5,297,776.52",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /3557343178",
+   "amount": "25.00",
+   "balance": "5,297,751.52",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM CASH WITHDRAWAL TERM 77991424",
+   "amount": "95,350.69",
+   "balance": "5,202,400.83",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WITHDRAWAL FEE 47835594",
+   "amount": "35.00",
+   "balance": "5,202,365.83",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE BAOBAB FUELS TERM 37055043",
+   "amount": "6,981.00",
+   "balance": "5,195,384.83",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT ORBIT ELECTRONICS LAGOS NG",
+   "amount": "17,781.00",
+   "balance": "5,177,603.83",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/ZAINAB YAKUBU/PAYMENT/6140543221",
+   "amount": "154,609.29",
+   "balance": "5,332,213.12",
+   "column": "Credit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER SEGUN SANNI SESSION 2602479476",
+   "amount": "276,664.19",
+   "balance": "5,055,548.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /4208698905",
+   "amount": "25.00",
+   "balance": "5,055,523.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP DR/EFE UDO/7123943891",
+   "amount": "153,502.00",
+   "balance": "4,902,021.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /3894799215",
+   "amount": "25.00",
+   "balance": "4,901,996.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM NGOZI MBA FOR GOODS",
+   "amount": "211,485.89",
+   "balance": "5,113,482.82",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT PALM MART LAGOS NG",
+   "amount": "12,048.00",
+   "balance": "5,101,434.82",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM EMEKA IDOWU 1699084144",
+   "amount": "242,183.00",
+   "balance": "5,343,617.82",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE SUNRISE PHARMACY TERM 03058130",
+   "amount": "40,647.30",
+   "balance": "5,302,970.52",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/ORBIT ELECTRONICS/44110746/7300672225",
+   "amount": "57,171.00",
+   "balance": "5,245,799.52",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/KUNLE JIBRIL/PAYMENT/9352380833",
+   "amount": "224,035.00",
+   "balance": "5,469,834.52",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM AMARA DANJUMA /5728141102",
+   "amount": "220,292.00",
+   "balance": "5,690,126.52",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/GBENGA UDO/PAYMENT/1722041341",
+   "amount": "82,715.00",
+   "balance": "5,772,841.52",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM HALIMA MBA /3523048416",
+   "amount": "61,716.41",
+   "balance": "5,834,557.93",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM NGOZI CHUKWU 2574541971",
+   "amount": "54,921.00",
+   "balance": "5,889,478.93",
+   "column": "Credit"
+  },
+  {
+   "narration": "ATM WDL 00478517",
+   "amount": "99,763.64",
+   "balance": "5,789,715.29",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WITHDRAWAL FEE 35332179",
+   "amount": "35.00",
+   "balance": "5,789,680.29",
+   "column": "Debit"
+  },
+  {
+   "narration": "SUBSCRIPTION CABLEBOX TV VIA USSD",
+   "amount": "19,546.00",
+   "balance": "5,770,134.29",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER EFE LAWAL SESSION 2825363890",
+   "amount": "6,492.00",
+   "balance": "5,776,626.29",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER KEMI YAKUBU SESSION 6866429565",
+   "amount": "181,218.00",
+   "balance": "5,957,844.29",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER TO IBRAHIM YAKUBU /4254659822",
+   "amount": "73,742.00",
+   "balance": "5,884,102.29",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 5202350545",
+   "amount": "25.00",
+   "balance": "5,884,077.29",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM IBRAHIM HASSAN 0785602076",
+   "amount": "22,222.96",
+   "balance": "5,906,300.25",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM KUNLE HASSAN FOR GOODS",
+   "amount": "26,583.00",
+   "balance": "5,932,883.25",
+   "column": "Credit"
+  },
+  {
+   "narration": "SMS ALERT CHARGE MARCH",
+   "amount": "150.00",
+   "balance": "5,932,733.25",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/HALIMA DANJUMA/PAYMENT/1131446558",
+   "amount": "127,201.43",
+   "balance": "6,059,934.68",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE ORBIT ELECTRONICS TERM 42602568",
+   "amount": "60,120.00",
+   "balance": "5,999,814.68",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM NGOZI JIBRIL 5517368285",
+   "amount": "243,533.00",
+   "balance": "6,243,347.68",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/KITE SUPERSTORE/95802043/2219354697",
+   "amount": "29,312.00",
+   "balance": "6,214,035.68",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/ADAEZE TANKO/PAYMENT/8415760963",
+   "amount": "36,326.00",
+   "balance": "6,250,361.68",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/PALM MART/35379977/6401684384",
+   "amount": "35,061.00",
+   "balance": "6,215,300.68",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE SUNRISE PHARMACY 5331470848",
+   "amount": "70,189.00",
+   "balance": "6,145,111.68",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE KITE SUPERSTORE 2105191639",
+   "amount": "52,774.00",
+   "balance": "6,092,337.68",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER MUSA NWOSU SESSION 1014088563",
+   "amount": "114,918.95",
+   "balance": "5,977,418.73",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 0527541581",
+   "amount": "25.00",
+   "balance": "5,977,393.73",
+   "column": "Debit"
+  },
+  {
+   "narration": "SUBSCRIPTION NETLINE INTERNET VIA AGENT",
+   "amount": "39,642.53",
+   "balance": "5,937,751.20",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM KEMI IDOWU FOR GOODS",
+   "amount": "37,681.00",
+   "balance": "5,975,432.20",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER TO IBRAHIM IDOWU /3420374463",
+   "amount": "237,128.55",
+   "balance": "5,738,303.65",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /9437754735",
+   "amount": "25.00",
+   "balance": "5,738,278.65",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE SUNRISE PHARMACY 9662971964",
+   "amount": "7,610.00",
+   "balance": "5,730,668.65",
+   "column": "Debit"
+  },
+  {
+   "narration": "USSD AIRTIME TOPUP 07003259090",
+   "amount": "1,923.00",
+   "balance": "5,728,745.65",
+   "column": "Debit"
+  },
+  {
+   "narration": "BILL PAYMENT NETLINE INTERNET 3506494625",
+   "amount": "39,091.00",
+   "balance": "5,689,654.65",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/SUNRISE PHARMACY/58593171/0478048226",
+   "amount": "11,869.00",
+   "balance": "5,677,785.65",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER TO KEMI HASSAN /6022578876",
+   "amount": "121,205.00",
+   "balance": "5,556,580.65",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 4535552127",
+   "amount": "25.00",
+   "balance": "5,556,555.65",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER TO HAUWA FASHOLA /3344364160",
+   "amount": "288,442.00",
+   "balance": "5,268,113.65",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /9648070403",
+   "amount": "25.00",
+   "balance": "5,268,088.65",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT ORBIT ELECTRONICS LAGOS NG",
+   "amount": "42,150.00",
+   "balance": "5,225,938.65",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE KITE SUPERSTORE TERM 65872878",
+   "amount": "10,817.00",
+   "balance": "5,215,121.65",
+   "column": "Debit"
+  },
+  {
+   "narration": "AIRTIME ORBIT NET 07008852888",
+   "amount": "1,848.00",
+   "balance": "5,213,273.65",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE ORBIT ELECTRONICS 0637338924",
+   "amount": "31,157.00",
+   "balance": "5,182,116.65",
+   "column": "Debit"
+  },
+  {
+   "narration": "VTU RECHARGE 07008270406 KITE TELECOM",
+   "amount": "1,195.87",
+   "balance": "5,180,920.78",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM BOLA MBA 0153874467",
+   "amount": "177,634.00",
+   "balance": "5,358,554.78",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM DAYO PETERS /5633541215",
+   "amount": "84,875.82",
+   "balance": "5,443,430.60",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER TO NGOZI SANNI /0745617589",
+   "amount": "254,441.00",
+   "balance": "5,188,989.60",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /8224108539",
+   "amount": "25.00",
+   "balance": "5,188,964.60",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WDL 55473135",
+   "amount": "66,573.00",
+   "balance": "5,122,391.60",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WITHDRAWAL FEE 93755925",
+   "amount": "35.00",
+   "balance": "5,122,356.60",
+   "column": "Debit"
+  },
+  {
+   "narration": "AGENT AIRTIME TOPUP 07007376483",
+   "amount": "2,231.00",
+   "balance": "5,120,125.60",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/ORBIT ELECTRONICS/09783077/3327443731",
+   "amount": "58,856.44",
+   "balance": "5,061,269.16",
+   "column": "Debit"
+  },
+  {
+   "narration": "PAYMENT TO BOLA MBA REF 5762296410",
+   "amount": "22,294.00",
+   "balance": "5,038,975.16",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /4796112129",
+   "amount": "25.00",
+   "balance": "5,038,950.16",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT SUNRISE PHARMACY LAGOS NG",
+   "amount": "24,682.00",
+   "balance": "5,014,268.16",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE GINGER KITCHEN 7127135292",
+   "amount": "48,300.38",
+   "balance": "4,965,967.78",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM EFE EZE 7234094420",
+   "amount": "17,815.00",
+   "balance": "4,983,782.78",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/SEGUN HASSAN/PAYMENT/4719608757",
+   "amount": "16,024.00",
+   "balance": "4,999,806.78",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER TUNDE SANNI SESSION 9845117558",
+   "amount": "227,917.00",
+   "balance": "5,227,723.78",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT ORBIT ELECTRONICS LAGOS NG",
+   "amount": "63,609.00",
+   "balance": "5,164,114.78",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/IBRAHIM PETERS/PAYMENT/3902655906",
+   "amount": "224,660.00",
+   "balance": "5,388,774.78",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM MUSA UDO /0552729843",
+   "amount": "112,245.00",
+   "balance": "5,501,019.78",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM KEMI PETERS FOR GOODS",
+   "amount": "114,895.88",
+   "balance": "5,615,915.66",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/PALM MART/41337370/5268045313",
+   "amount": "60,447.00",
+   "balance": "5,555,468.66",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER IBRAHIM EZE SESSION 0264088134",
+   "amount": "108,126.00",
+   "balance": "5,447,342.66",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 7747399696",
+   "amount": "25.00",
+   "balance": "5,447,317.66",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/EMEKA PETERS/PAYMENT/0372569378",
+   "amount": "84,725.00",
+   "balance": "5,532,042.66",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM CHIDI BELLO FOR GOODS",
+   "amount": "247,009.00",
+   "balance": "5,779,051.66",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE BAOBAB FUELS 3263649168",
+   "amount": "62,178.88",
+   "balance": "5,716,872.78",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE GINGER KITCHEN 9198855558",
+   "amount": "54,725.06",
+   "balance": "5,662,147.72",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER HAUWA SANNI SESSION 7891853214",
+   "amount": "159,932.00",
+   "balance": "5,822,079.72",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE ORBIT ELECTRONICS 3793720966",
+   "amount": "60,363.00",
+   "balance": "5,761,716.72",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER TO BOLA UDO /3699991981",
+   "amount": "61,703.00",
+   "balance": "5,700,013.72",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 3237348478",
+   "amount": "25.00",
+   "balance": "5,699,988.72",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER TO TUNDE DANJUMA /7098049641",
+   "amount": "298,859.00",
+   "balance": "5,401,129.72",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /7175839678",
+   "amount": "25.00",
+   "balance": "5,401,104.72",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF TO BOLA MBA 3007034295",
+   "amount": "162,943.00",
+   "balance": "5,238,161.72",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 4744874888",
+   "amount": "25.00",
+   "balance": "5,238,136.72",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT PALM MART LAGOS NG",
+   "amount": "50,778.68",
+   "balance": "5,187,358.04",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT BAOBAB FUELS LAGOS NG",
+   "amount": "23,396.00",
+   "balance": "5,163,962.04",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE ORBIT ELECTRONICS TERM 88278836",
+   "amount": "43,554.00",
+   "balance": "5,120,408.04",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER DAYO TANKO SESSION 3280462538",
+   "amount": "201,673.00",
+   "balance": "4,918,735.04",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /5473649000",
+   "amount": "25.00",
+   "balance": "4,918,710.04",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM ZAINAB BELLO 4617137545",
+   "amount": "22,879.00",
+   "balance": "4,941,589.04",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/ORBIT ELECTRONICS/51642212/5547628363",
+   "amount": "29,071.00",
+   "balance": "4,912,518.04",
+   "column": "Debit"
+  },
+  {
+   "narration": "PAYMENT TO HAUWA IDOWU REF 7697363481",
+   "amount": "141,461.00",
+   "balance": "4,771,057.04",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 5672491521",
+   "amount": "25.00",
+   "balance": "4,771,032.04",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE BAOBAB FUELS 7324115803",
+   "amount": "13,941.42",
+   "balance": "4,757,090.62",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT BAOBAB FUELS LAGOS NG",
+   "amount": "67,614.50",
+   "balance": "4,689,476.12",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM KUNLE UDO 9527954712",
+   "amount": "200,892.00",
+   "balance": "4,890,368.12",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT SUNRISE PHARMACY LAGOS NG",
+   "amount": "32,148.00",
+   "balance": "4,858,220.12",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP DR/KEMI UDO/2665809116",
+   "amount": "23,456.00",
+   "balance": "4,834,764.12",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 9740125295",
+   "amount": "25.00",
+   "balance": "4,834,739.12",
+   "column": "Debit"
+  },
+  {
+   "narration": "PAYMENT TO HALIMA GARBA REF 2766667500",
+   "amount": "120,384.00",
+   "balance": "4,714,355.12",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /3932800436",
+   "amount": "25.00",
+   "balance": "4,714,330.12",
+   "column": "Debit"
+  },
+  {
+   "narration": "PAYMENT TO DAYO OLAWALE REF 9430538770",
+   "amount": "133,346.59",
+   "balance": "4,580,983.53",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /8822506049",
+   "amount": "25.00",
+   "balance": "4,580,958.53",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM ADAEZE JIBRIL 7997191592",
+   "amount": "26,532.00",
+   "balance": "4,607,490.53",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE SUNRISE PHARMACY 6988590793",
+   "amount": "5,492.35",
+   "balance": "4,601,998.18",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER GBENGA KALU SESSION 4001811787",
+   "amount": "169,711.00",
+   "balance": "4,771,709.18",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER EMEKA EZE SESSION 1052287938",
+   "amount": "172,300.00",
+   "balance": "4,944,009.18",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM MUSA AJALA /3070373024",
+   "amount": "28,611.31",
+   "balance": "4,972,620.49",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE KITE SUPERSTORE TERM 03377414",
+   "amount": "79,906.00",
+   "balance": "4,892,714.49",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM BOLA DANJUMA /4140927312",
+   "amount": "75,314.90",
+   "balance": "4,968,029.39",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM KUNLE PETERS 6445768411",
+   "amount": "123,390.00",
+   "balance": "5,091,419.39",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT PALM MART LAGOS NG",
+   "amount": "33,259.44",
+   "balance": "5,058,159.95",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT KITE SUPERSTORE LAGOS NG",
+   "amount": "1,318.62",
+   "balance": "5,056,841.33",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM CHIDI BELLO FOR GOODS",
+   "amount": "153,985.91",
+   "balance": "5,210,827.24",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER TO MUSA CHUKWU /7121835452",
+   "amount": "243,484.00",
+   "balance": "4,967,343.24",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 2232191801",
+   "amount": "25.00",
+   "balance": "4,967,318.24",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER KUNLE YAKUBU SESSION 8720623146",
+   "amount": "103,350.07",
+   "balance": "4,863,968.17",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 9103603906",
+   "amount": "25.00",
+   "balance": "4,863,943.17",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM HAUWA AJALA 4290591910",
+   "amount": "241,884.00",
+   "balance": "5,105,827.17",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM NGOZI MBA /4315331287",
+   "amount": "188,584.00",
+   "balance": "5,294,411.17",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/CHIDI HASSAN/PAYMENT/0145073748",
+   "amount": "196,548.00",
+   "balance": "5,490,959.17",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/BAOBAB FUELS/24749462/9538483244",
+   "amount": "72,342.00",
+   "balance": "5,418,617.17",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT ORBIT ELECTRONICS LAGOS NG",
+   "amount": "61,353.00",
+   "balance": "5,357,264.17",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM DAYO TANKO FOR GOODS",
+   "amount": "38,857.00",
+   "balance": "5,396,121.17",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE PALM MART TERM 13798419",
+   "amount": "53,680.00",
+   "balance": "5,342,441.17",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT GINGER KITCHEN LAGOS NG",
+   "amount": "76,522.00",
+   "balance": "5,265,919.17",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER TO KEMI BELLO /8288241405",
+   "amount": "85,735.00",
+   "balance": "5,180,184.17",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 1720463643",
+   "amount": "25.00",
+   "balance": "5,180,159.17",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM IFEOMA DANJUMA FOR GOODS",
+   "amount": "197,438.70",
+   "balance": "5,377,597.87",
+   "column": "Credit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER EFE SANNI SESSION 0060522618",
+   "amount": "297,646.00",
+   "balance": "5,079,951.87",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 7233148973",
+   "amount": "25.00",
+   "balance": "5,079,926.87",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER TUNDE AJALA SESSION 8336259213",
+   "amount": "45,680.00",
+   "balance": "5,034,246.87",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 9046266272",
+   "amount": "25.00",
+   "balance": "5,034,221.87",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF TO EMEKA UDO 4829332988",
+   "amount": "31,452.00",
+   "balance": "5,002,769.87",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 7355682325",
+   "amount": "25.00",
+   "balance": "5,002,744.87",
+   "column": "Debit"
+  },
+  {
+   "narration": "SMS ALERT CHARGE APRIL",
+   "amount": "150.00",
+   "balance": "5,002,594.87",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM ZAINAB EZE FOR GOODS",
+   "amount": "118,684.00",
+   "balance": "5,121,278.87",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP DR/KEMI BELLO/2326983351",
+   "amount": "190,811.00",
+   "balance": "4,930,467.87",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 3593238837",
+   "amount": "25.00",
+   "balance": "4,930,442.87",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM HALIMA UDO /6726814644",
+   "amount": "235,736.33",
+   "balance": "5,166,179.20",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER CHIDI MBA SESSION 8053559446",
+   "amount": "92,439.00",
+   "balance": "5,258,618.20",
+   "column": "Credit"
+  },
+  {
+   "narration": "PAYMENT TO HALIMA MBA REF 4818373044",
+   "amount": "31,189.00",
+   "balance": "5,227,429.20",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /1784742273",
+   "amount": "25.00",
+   "balance": "5,227,404.20",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER BOLA OLAWALE SESSION 8434358334",
+   "amount": "208,694.76",
+   "balance": "5,436,098.96",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT KITE SUPERSTORE LAGOS NG",
+   "amount": "54,372.86",
+   "balance": "5,381,726.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP DR/EMEKA DANJUMA/7805951844",
+   "amount": "32,501.00",
+   "balance": "5,349,225.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 5876301266",
+   "amount": "25.00",
+   "balance": "5,349,200.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/NGOZI DANJUMA/PAYMENT/2771079213",
+   "amount": "164,754.91",
+   "balance": "5,513,955.01",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT PALM MART LAGOS NG",
+   "amount": "40,868.27",
+   "balance": "5,473,086.74",
+   "column": "Debit"
+  },
+  {
+   "narration": "SUBSCRIPTION CABLEBOX TV VIA WEB",
+   "amount": "35,491.14",
+   "balance": "5,437,595.60",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/SUNRISE PHARMACY/01405006/0181672471",
+   "amount": "47,195.45",
+   "balance": "5,390,400.15",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP DR/DAYO NWOSU/6566485420",
+   "amount": "99,528.00",
+   "balance": "5,290,872.15",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /8756161467",
+   "amount": "25.00",
+   "balance": "5,290,847.15",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/SUNRISE PHARMACY/20792778/5486853233",
+   "amount": "40,979.00",
+   "balance": "5,249,868.15",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE PALM MART 4016240717",
+   "amount": "41,969.00",
+   "balance": "5,207,899.15",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP DR/CHIDI TANKO/3658271401",
+   "amount": "148,350.00",
+   "balance": "5,059,549.15",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 1852382793",
+   "amount": "25.00",
+   "balance": "5,059,524.15",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER CHIDI UDO SESSION 4925806882",
+   "amount": "89,543.00",
+   "balance": "5,149,067.15",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE KITE SUPERSTORE 4459975256",
+   "amount": "68,295.00",
+   "balance": "5,080,772.15",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE KITE SUPERSTORE 5278643031",
+   "amount": "56,020.22",
+   "balance": "5,024,751.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM SEGUN JIBRIL /5663759204",
+   "amount": "137,954.78",
+   "balance": "5,162,706.71",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/GBENGA PETERS/PAYMENT/4957735000",
+   "amount": "11,994.83",
+   "balance": "5,174,701.54",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM CHIDI MBA FOR GOODS",
+   "amount": "123,992.00",
+   "balance": "5,298,693.54",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE ORBIT ELECTRONICS 3736418642",
+   "amount": "43,481.00",
+   "balance": "5,255,212.54",
+   "column": "Debit"
+  },
+  {
+   "narration": "UTILITY CABLEBOX TV METER 1333357337",
+   "amount": "36,868.00",
+   "balance": "5,218,344.54",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM DAYO SANNI 6723027235",
+   "amount": "42,560.62",
+   "balance": "5,260,905.16",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER HAUWA KALU SESSION 2315795335",
+   "amount": "21,584.00",
+   "balance": "5,282,489.16",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM CHIDI SANNI /8168982456",
+   "amount": "222,216.34",
+   "balance": "5,504,705.50",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM MUSA YAKUBU /5104093916",
+   "amount": "12,485.50",
+   "balance": "5,517,191.00",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE KITE SUPERSTORE TERM 19404042",
+   "amount": "34,752.00",
+   "balance": "5,482,439.00",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM ZAINAB EZE FOR GOODS",
+   "amount": "184,993.00",
+   "balance": "5,667,432.00",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE SUNRISE PHARMACY TERM 84002025",
+   "amount": "31,354.00",
+   "balance": "5,636,078.00",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WDL 71362120",
+   "amount": "23,445.90",
+   "balance": "5,612,632.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WITHDRAWAL FEE 86193530",
+   "amount": "35.00",
+   "balance": "5,612,597.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM HALIMA OLAWALE /5946927488",
+   "amount": "102,291.00",
+   "balance": "5,714,888.10",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/KITE SUPERSTORE/78811102/5853225226",
+   "amount": "4,765.00",
+   "balance": "5,710,123.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE KITE SUPERSTORE 1885670297",
+   "amount": "77,157.00",
+   "balance": "5,632,966.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/HALIMA HASSAN/PAYMENT/0239312378",
+   "amount": "8,840.00",
+   "balance": "5,641,806.10",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM ZAINAB HASSAN FOR GOODS",
+   "amount": "95,043.73",
+   "balance": "5,736,849.83",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/KITE SUPERSTORE/51871020/7285410431",
+   "amount": "77,506.02",
+   "balance": "5,659,343.81",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE KITE SUPERSTORE TERM 61974139",
+   "amount": "79,086.71",
+   "balance": "5,580,257.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/BAOBAB FUELS/69966266/5854717657",
+   "amount": "31,822.00",
+   "balance": "5,548,435.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER TO IBRAHIM LAWAL /0575283661",
+   "amount": "150,408.00",
+   "balance": "5,398,027.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 0233201341",
+   "amount": "25.00",
+   "balance": "5,398,002.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "PAYMENT TO EMEKA TANKO REF 0056773708",
+   "amount": "142,268.00",
+   "balance": "5,255,734.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /2848267550",
+   "amount": "25.00",
+   "balance": "5,255,709.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER GBENGA OLAWALE SESSION 3854789231",
+   "amount": "119,158.00",
+   "balance": "5,136,551.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /6149808852",
+   "amount": "25.00",
+   "balance": "5,136,526.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM KUNLE FASHOLA /4581571253",
+   "amount": "139,502.97",
+   "balance": "5,276,029.07",
+   "column": "Credit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER KUNLE NWOSU SESSION 6393748695",
+   "amount": "144,905.00",
+   "balance": "5,131,124.07",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 1905814422",
+   "amount": "25.00",
+   "balance": "5,131,099.07",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER TO SEGUN OLAWALE /0502693337",
+   "amount": "140,907.00",
+   "balance": "4,990,192.07",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /2046246928",
+   "amount": "25.00",
+   "balance": "4,990,167.07",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM ADAEZE KALU FOR GOODS",
+   "amount": "249,699.00",
+   "balance": "5,239,866.07",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM CHIDI UDO /1992606768",
+   "amount": "160,805.00",
+   "balance": "5,400,671.07",
+   "column": "Credit"
+  },
+  {
+   "narration": "VTU RECHARGE 07006542704 KITE TELECOM",
+   "amount": "3,136.00",
+   "balance": "5,397,535.07",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE ORBIT ELECTRONICS 5370596097",
+   "amount": "64,801.07",
+   "balance": "5,332,734.00",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF TO GBENGA YAKUBU 2204523694",
+   "amount": "245,817.00",
+   "balance": "5,086,917.00",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /5995022547",
+   "amount": "25.00",
+   "balance": "5,086,892.00",
+   "column": "Debit"
+  },
+  {
+   "narration": "AIRTIME KITE TELECOM 07001302369",
+   "amount": "1,909.20",
+   "balance": "5,084,982.80",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM KUNLE IDOWU /5203994030",
+   "amount": "8,969.00",
+   "balance": "5,093,951.80",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER NGOZI JIBRIL SESSION 3667609913",
+   "amount": "20,194.00",
+   "balance": "5,114,145.80",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE SUNRISE PHARMACY TERM 22401420",
+   "amount": "5,117.00",
+   "balance": "5,109,028.80",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT ORBIT ELECTRONICS LAGOS NG",
+   "amount": "12,865.00",
+   "balance": "5,096,163.80",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER HALIMA GARBA SESSION 9050815259",
+   "amount": "26,839.00",
+   "balance": "5,069,324.80",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 7453142859",
+   "amount": "25.00",
+   "balance": "5,069,299.80",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER MUSA TANKO SESSION 6241244560",
+   "amount": "148,490.00",
+   "balance": "5,217,789.80",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM HAUWA EZE 6845681677",
+   "amount": "124,745.25",
+   "balance": "5,342,535.05",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF TO HAUWA EZE 9665758771",
+   "amount": "287,364.11",
+   "balance": "5,055,170.94",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /6107010929",
+   "amount": "25.00",
+   "balance": "5,055,145.94",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT PALM MART LAGOS NG",
+   "amount": "38,568.22",
+   "balance": "5,016,577.72",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER EFE OLAWALE SESSION 2253213113",
+   "amount": "146,459.68",
+   "balance": "4,870,118.04",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 5504107142",
+   "amount": "25.00",
+   "balance": "4,870,093.04",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER HAUWA BELLO SESSION 7239240733",
+   "amount": "188,557.00",
+   "balance": "5,058,650.04",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM BOLA EZE 9993369856",
+   "amount": "242,220.00",
+   "balance": "5,300,870.04",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER CHIDI DANJUMA SESSION 5016779031",
+   "amount": "100,624.84",
+   "balance": "5,401,494.88",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT SUNRISE PHARMACY LAGOS NG",
+   "amount": "44,930.00",
+   "balance": "5,356,564.88",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/GINGER KITCHEN/72931531/2647720791",
+   "amount": "5,134.00",
+   "balance": "5,351,430.88",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER TUNDE CHUKWU SESSION 4016866433",
+   "amount": "266,993.00",
+   "balance": "5,084,437.88",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 1112342422",
+   "amount": "25.00",
+   "balance": "5,084,412.88",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM KEMI DANJUMA FOR GOODS",
+   "amount": "167,091.00",
+   "balance": "5,251,503.88",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE PALM MART TERM 47050762",
+   "amount": "22,354.00",
+   "balance": "5,229,149.88",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM ADAEZE YAKUBU FOR GOODS",
+   "amount": "78,147.00",
+   "balance": "5,307,296.88",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP DR/HAUWA MBA/7914660767",
+   "amount": "47,224.00",
+   "balance": "5,260,072.88",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /4978686527",
+   "amount": "25.00",
+   "balance": "5,260,047.88",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM IBRAHIM CHUKWU /2564701815",
+   "amount": "80,404.00",
+   "balance": "5,340,451.88",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM HALIMA OLAWALE 8777281592",
+   "amount": "149,377.00",
+   "balance": "5,489,828.88",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/ORBIT ELECTRONICS/53232345/9032252509",
+   "amount": "63,113.53",
+   "balance": "5,426,715.35",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT PALM MART LAGOS NG",
+   "amount": "51,063.02",
+   "balance": "5,375,652.33",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT PALM MART LAGOS NG",
+   "amount": "43,130.00",
+   "balance": "5,332,522.33",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP DR/IFEOMA NWOSU/6030589829",
+   "amount": "205,021.00",
+   "balance": "5,127,501.33",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /8806007805",
+   "amount": "25.00",
+   "balance": "5,127,476.33",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER GBENGA EZE SESSION 9170977227",
+   "amount": "77,934.77",
+   "balance": "5,205,411.10",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT PALM MART LAGOS NG",
+   "amount": "52,872.00",
+   "balance": "5,152,539.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE ORBIT ELECTRONICS TERM 87307621",
+   "amount": "32,960.17",
+   "balance": "5,119,578.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/ORBIT ELECTRONICS/83902191/8664024384",
+   "amount": "39,005.00",
+   "balance": "5,080,573.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM EFE IDOWU /2448678951",
+   "amount": "30,750.59",
+   "balance": "5,111,324.52",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER EFE NWOSU SESSION 5940563213",
+   "amount": "163,696.59",
+   "balance": "5,275,021.11",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/KITE SUPERSTORE/45400010/5276506053",
+   "amount": "44,424.05",
+   "balance": "5,230,597.06",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT SUNRISE PHARMACY LAGOS NG",
+   "amount": "56,312.00",
+   "balance": "5,174,285.06",
+   "column": "Debit"
+  },
+  {
+   "narration": "PAYMENT TO MUSA LAWAL REF 0892104398",
+   "amount": "267,261.00",
+   "balance": "4,907,024.06",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /4591757807",
+   "amount": "25.00",
+   "balance": "4,906,999.06",
+   "column": "Debit"
+  },
+  {
+   "narration": "SMS ALERT CHARGE MAY",
+   "amount": "150.00",
+   "balance": "4,906,849.06",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/MUSA DANJUMA/PAYMENT/2315482507",
+   "amount": "157,556.94",
+   "balance": "5,064,406.00",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM GBENGA MBA 5491416363",
+   "amount": "17,767.00",
+   "balance": "5,082,173.00",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM MUSA IDOWU FOR GOODS",
+   "amount": "105,753.00",
+   "balance": "5,187,926.00",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM ZAINAB DANJUMA 8718933364",
+   "amount": "8,374.00",
+   "balance": "5,196,300.00",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE KITE SUPERSTORE 7726908914",
+   "amount": "36,771.00",
+   "balance": "5,159,529.00",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE PALM MART TERM 59257606",
+   "amount": "53,556.29",
+   "balance": "5,105,972.71",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM CASH WITHDRAWAL TERM 38873121",
+   "amount": "63,096.99",
+   "balance": "5,042,875.72",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WITHDRAWAL FEE 82429219",
+   "amount": "35.00",
+   "balance": "5,042,840.72",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/ADAEZE OLAWALE/PAYMENT/5701118160",
+   "amount": "95,377.00",
+   "balance": "5,138,217.72",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM NGOZI IDOWU /1307133200",
+   "amount": "88,408.06",
+   "balance": "5,226,625.78",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM EFE FASHOLA 3598723749",
+   "amount": "68,329.36",
+   "balance": "5,294,955.14",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/BAOBAB FUELS/45706591/6546379955",
+   "amount": "7,695.00",
+   "balance": "5,287,260.14",
+   "column": "Debit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER CHIDI OLAWALE SESSION 1133118552",
+   "amount": "86,331.00",
+   "balance": "5,200,929.14",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /4177854811",
+   "amount": "25.00",
+   "balance": "5,200,904.14",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM MUSA CHUKWU 7809220049",
+   "amount": "142,227.00",
+   "balance": "5,343,131.14",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM NGOZI HASSAN FOR GOODS",
+   "amount": "41,173.00",
+   "balance": "5,384,304.14",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT BAOBAB FUELS LAGOS NG",
+   "amount": "35,472.00",
+   "balance": "5,348,832.14",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER EFE PETERS SESSION 8410679640",
+   "amount": "214,449.00",
+   "balance": "5,563,281.14",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/ADAEZE YAKUBU/PAYMENT/3821268039",
+   "amount": "213,649.79",
+   "balance": "5,776,930.93",
+   "column": "Credit"
+  },
+  {
+   "narration": "NIP CR/GBENGA NWOSU/PAYMENT/1610657953",
+   "amount": "209,564.00",
+   "balance": "5,986,494.93",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER TO TUNDE GARBA /6379195728",
+   "amount": "61,128.00",
+   "balance": "5,925,366.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 3894146307",
+   "amount": "25.00",
+   "balance": "5,925,341.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/AMARA FASHOLA/PAYMENT/1732711712",
+   "amount": "6,208.00",
+   "balance": "5,931,549.93",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM CHIDI LAWAL 1329547446",
+   "amount": "58,471.00",
+   "balance": "5,990,020.93",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM ZAINAB YAKUBU /2376967383",
+   "amount": "44,046.00",
+   "balance": "6,034,066.93",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/KITE SUPERSTORE/22196308/9632309512",
+   "amount": "53,460.00",
+   "balance": "5,980,606.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER TO AMARA NWOSU /6224407873",
+   "amount": "138,851.00",
+   "balance": "5,841,755.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /1417911079",
+   "amount": "25.00",
+   "balance": "5,841,730.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "PAYMENT TO AMARA KALU REF 9249892861",
+   "amount": "47,667.00",
+   "balance": "5,794,063.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /8139603432",
+   "amount": "25.00",
+   "balance": "5,794,038.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER IBRAHIM FASHOLA SESSION 0928272690",
+   "amount": "104,800.00",
+   "balance": "5,898,838.93",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM FUNMI CHUKWU 7754249072",
+   "amount": "140,616.00",
+   "balance": "6,039,454.93",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM FUNMI MBA 4530520894",
+   "amount": "11,547.00",
+   "balance": "6,051,001.93",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM DAYO EZE FOR GOODS",
+   "amount": "105,360.00",
+   "balance": "6,156,361.93",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/SUNRISE PHARMACY/86790219/3553244755",
+   "amount": "59,923.00",
+   "balance": "6,096,438.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "PAYMENT TO HALIMA UDO REF 0855875719",
+   "amount": "227,318.00",
+   "balance": "5,869,120.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /7305844741",
+   "amount": "25.00",
+   "balance": "5,869,095.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/CHIDI GARBA/PAYMENT/6500285112",
+   "amount": "154,818.00",
+   "balance": "6,023,913.93",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE GINGER KITCHEN TERM 50548955",
+   "amount": "72,274.00",
+   "balance": "5,951,639.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM KUNLE JIBRIL 2926592913",
+   "amount": "239,997.00",
+   "balance": "6,191,636.93",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER IFEOMA NWOSU SESSION 2808300085",
+   "amount": "210,538.00",
+   "balance": "6,402,174.93",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE BAOBAB FUELS 7584560148",
+   "amount": "21,056.00",
+   "balance": "6,381,118.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE PALM MART TERM 69085545",
+   "amount": "14,467.00",
+   "balance": "6,366,651.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP DR/KEMI GARBA/9221251055",
+   "amount": "261,003.00",
+   "balance": "6,105,648.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 4767046635",
+   "amount": "25.00",
+   "balance": "6,105,623.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM EMEKA YAKUBU FOR GOODS",
+   "amount": "215,050.00",
+   "balance": "6,320,673.93",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER TO EFE FASHOLA /3116506008",
+   "amount": "255,945.00",
+   "balance": "6,064,728.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /2179839203",
+   "amount": "25.00",
+   "balance": "6,064,703.93",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CR/NGOZI SANNI/PAYMENT/5788462772",
+   "amount": "201,536.77",
+   "balance": "6,266,240.70",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER KUNLE HASSAN SESSION 2214019522",
+   "amount": "236,576.00",
+   "balance": "6,502,816.70",
+   "column": "Credit"
+  },
+  {
+   "narration": "OUTWARD TRANSFER BOLA HASSAN SESSION 5394771171",
+   "amount": "65,895.00",
+   "balance": "6,436,921.70",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 5573730450",
+   "amount": "25.00",
+   "balance": "6,436,896.70",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM IFEOMA AJALA FOR GOODS",
+   "amount": "135,788.79",
+   "balance": "6,572,685.49",
+   "column": "Credit"
+  },
+  {
+   "narration": "MOBILE TRF FROM IBRAHIM GARBA 0103942058",
+   "amount": "143,848.00",
+   "balance": "6,716,533.49",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM ZAINAB IDOWU /9340093512",
+   "amount": "186,958.00",
+   "balance": "6,903,491.49",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE PALM MART 7635118202",
+   "amount": "9,638.00",
+   "balance": "6,893,853.49",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT BAOBAB FUELS LAGOS NG",
+   "amount": "40,496.00",
+   "balance": "6,853,357.49",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF FROM DAYO PETERS 5284261959",
+   "amount": "97,918.61",
+   "balance": "6,951,276.10",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE BAOBAB FUELS 6164835904",
+   "amount": "27,357.00",
+   "balance": "6,923,919.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT ORBIT ELECTRONICS LAGOS NG",
+   "amount": "17,949.00",
+   "balance": "6,905,970.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE GINGER KITCHEN 2471053134",
+   "amount": "10,238.00",
+   "balance": "6,895,732.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM GBENGA TANKO FOR GOODS",
+   "amount": "129,301.42",
+   "balance": "7,025,033.52",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM ZAINAB EZE FOR GOODS",
+   "amount": "122,331.00",
+   "balance": "7,147,364.52",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE KITE SUPERSTORE 3268720313",
+   "amount": "45,339.00",
+   "balance": "7,102,025.52",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/GINGER KITCHEN/97450053/4856832940",
+   "amount": "37,489.42",
+   "balance": "7,064,536.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE KITE SUPERSTORE TERM 86293219",
+   "amount": "52,530.00",
+   "balance": "7,012,006.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP DR/BOLA EZE/0438507698",
+   "amount": "36,206.00",
+   "balance": "6,975,800.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 0674274889",
+   "amount": "25.00",
+   "balance": "6,975,775.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM CASH WITHDRAWAL TERM 61208484",
+   "amount": "33,633.00",
+   "balance": "6,942,142.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WITHDRAWAL FEE 18832294",
+   "amount": "35.00",
+   "balance": "6,942,107.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM DAYO UDO /3020948863",
+   "amount": "113,675.00",
+   "balance": "7,055,782.10",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM IBRAHIM EZE /4679816520",
+   "amount": "181,415.00",
+   "balance": "7,237,197.10",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE PALM MART TERM 23547036",
+   "amount": "76,125.00",
+   "balance": "7,161,072.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE BAOBAB FUELS 5976721150",
+   "amount": "16,219.00",
+   "balance": "7,144,853.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT GINGER KITCHEN LAGOS NG",
+   "amount": "26,167.00",
+   "balance": "7,118,686.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT ORBIT ELECTRONICS LAGOS NG",
+   "amount": "31,396.00",
+   "balance": "7,087,290.10",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS/KITE SUPERSTORE/46580471/0371658625",
+   "amount": "28,281.08",
+   "balance": "7,059,009.02",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM CASH WITHDRAWAL TERM 64020763",
+   "amount": "41,932.47",
+   "balance": "7,017,076.55",
+   "column": "Debit"
+  },
+  {
+   "narration": "ATM WITHDRAWAL FEE 51078504",
+   "amount": "35.00",
+   "balance": "7,017,041.55",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER EMEKA KALU SESSION 2063432450",
+   "amount": "178,347.00",
+   "balance": "7,195,388.55",
+   "column": "Credit"
+  },
+  {
+   "narration": "CARD PAYMENT PALM MART LAGOS NG",
+   "amount": "59,887.81",
+   "balance": "7,135,500.74",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE BAOBAB FUELS 0260702369",
+   "amount": "14,465.71",
+   "balance": "7,121,035.03",
+   "column": "Debit"
+  },
+  {
+   "narration": "WEB PURCHASE GINGER KITCHEN 1316258407",
+   "amount": "22,620.00",
+   "balance": "7,098,415.03",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE SUNRISE PHARMACY TERM 28121698",
+   "amount": "52,753.00",
+   "balance": "7,045,662.03",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF TO IBRAHIM YAKUBU 0189311843",
+   "amount": "65,797.91",
+   "balance": "6,979,864.12",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /2282130859",
+   "amount": "25.00",
+   "balance": "6,979,839.12",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM FUNMI GARBA FOR GOODS",
+   "amount": "236,591.00",
+   "balance": "7,216,430.12",
+   "column": "Credit"
+  },
+  {
+   "narration": "INWARD TRANSFER CHIDI AJALA SESSION 2323192650",
+   "amount": "34,999.00",
+   "balance": "7,251,429.12",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS PURCHASE SUNRISE PHARMACY TERM 59511508",
+   "amount": "42,991.88",
+   "balance": "7,208,437.24",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE TRF TO FUNMI JIBRIL 1470524299",
+   "amount": "147,553.00",
+   "balance": "7,060,884.24",
+   "column": "Debit"
+  },
+  {
+   "narration": "NIP CHARGE 7055507067",
+   "amount": "25.00",
+   "balance": "7,060,859.24",
+   "column": "Debit"
+  },
+  {
+   "narration": "AGENT AIRTIME TOPUP 07009584769",
+   "amount": "2,869.00",
+   "balance": "7,057,990.24",
+   "column": "Debit"
+  },
+  {
+   "narration": "SUBSCRIPTION CLEARWATER UTILITIES VIA AGENT",
+   "amount": "39,813.00",
+   "balance": "7,018,177.24",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FROM KEMI HASSAN /5847483086",
+   "amount": "89,097.05",
+   "balance": "7,107,274.29",
+   "column": "Credit"
+  },
+  {
+   "narration": "PAYMENT TO SEGUN CHUKWU REF 2526376132",
+   "amount": "244,844.00",
+   "balance": "6,862,430.29",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /0446912686",
+   "amount": "25.00",
+   "balance": "6,862,405.29",
+   "column": "Debit"
+  },
+  {
+   "narration": "INWARD TRANSFER ZAINAB YAKUBU SESSION 7353151710",
+   "amount": "82,831.00",
+   "balance": "6,945,236.29",
+   "column": "Credit"
+  },
+  {
+   "narration": "TRANSFER FROM HALIMA MBA /6768037917",
+   "amount": "33,758.00",
+   "balance": "6,978,994.29",
+   "column": "Credit"
+  },
+  {
+   "narration": "POS/SUNRISE PHARMACY/02734847/8511758008",
+   "amount": "67,816.00",
+   "balance": "6,911,178.29",
+   "column": "Debit"
+  },
+  {
+   "narration": "CARD PAYMENT ORBIT ELECTRONICS LAGOS NG",
+   "amount": "33,743.00",
+   "balance": "6,877,435.29",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE PALM MART TERM 07126694",
+   "amount": "52,468.00",
+   "balance": "6,824,967.29",
+   "column": "Debit"
+  },
+  {
+   "narration": "POS PURCHASE PALM MART TERM 14885999",
+   "amount": "77,932.00",
+   "balance": "6,747,035.29",
+   "column": "Debit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM BOLA DANJUMA FOR GOODS",
+   "amount": "29,464.00",
+   "balance": "6,776,499.29",
+   "column": "Credit"
+  },
+  {
+   "narration": "CREDIT ALERT FROM CHIDI MBA FOR GOODS",
+   "amount": "33,348.89",
+   "balance": "6,809,848.18",
+   "column": "Credit"
+  },
+  {
+   "narration": "WEB PURCHASE ORBIT ELECTRONICS 3634694171",
+   "amount": "31,136.00",
+   "balance": "6,778,712.18",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER TO EFE IDOWU /7850877715",
+   "amount": "46,054.00",
+   "balance": "6,732,658.18",
+   "column": "Debit"
+  },
+  {
+   "narration": "TRANSFER FEE /7503334306",
+   "amount": "25.00",
+   "balance": "6,732,633.18",
+   "column": "Debit"
+  },
+  {
+   "narration": "DATA BUNDLE ORBIT NET 07004248415 VIA MOBILE APP",
+   "amount": "1,368.00",
+   "balance": "6,731,265.18",
+   "column": "Debit"
+  },
+  {
+   "narration": "MOBILE APP BILLS/NETLINE INTERNET/4568935218",
+   "amount": "19,788.02",
+   "balance": "6,711,477.16",
+   "column": "Debit"
+  },
+  {
+   "narration": "ACCOUNT MAINTENANCE FEE",
+   "amount": "150.00",
+   "balance": "6,711,327.16",
+   "column": "Debit"
+  }
+ ]
+}

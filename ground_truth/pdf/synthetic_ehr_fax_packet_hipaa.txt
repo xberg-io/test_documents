@@ -1,0 +1,46 @@
+CLINICAL REFERRAL ORDER - AUSTIN PRIMARY CARE (PAGE 1 OF
+FAX PACKET)
+Fax Date: 2026-12-05 | To: Austin Endocrinology Associates | Fax: (512) 555-0148
+Patient: Elena R. Morales (SYNTHETIC) | MRN: MRN-8841209 | DOB: 1968-03-14 | Phone:
+(512) 555-0177
+Email: elena.morales.synth@example.com | Address: 1420 Barton Springs Rd, Austin, TX
+78704
+
+REASON FOR REFERRAL
+Elevated HbA1c (8.4%) and fasting glucose (168 mg/dL) on recent metabolic panel.
+Requesting specialty diabetes management consultation and CGM evaluation. ICD-10:
+E11.65.
+
+VeriScan Cryptographically Verified Document | Page 1 of 3
+
+CLINICAL LABORATORY REPORT - CENTRAL TEXAS DIAGNOSTICS
+(SYNTHETIC)
+Accession #: LAB-2026-77312 | Collected: 2026-12-03 | Patient: Elena R. Morales
+(MRN-8841209)
+
+COMPREHENSIVE METABOLIC & GLYCEMIC PANEL
+Glucose, Fasting | Result: 168.0 mg/dL | Ref Range: 70.0 - 99.0 | Flag: H
+Hemoglobin A1c | Result: 8.4 % | Ref Range: 4.0 - 5.6 | Flag: H
+Potassium, Serum | Result: 4.2 mmol/L | Ref Range: 3.5 - 5.1 | Flag: N
+Creatinine, Serum | Result: 0.88 mg/dL | Ref Range: 0.60 - 1.10 | Flag: N
+Sodium, Serum | Result: 132.0 mmol/L| Ref Range: 136.0 - 145.0| Flag: L
+
+VeriScan Cryptographically Verified Document | Page 2 of 3
+
+EXPLANATION OF BENEFITS - TEXAS HEALTH CHOICE (SYNTHETIC)
+Claim #: CLM-2026-55019 | Patient: Elena R. Morales (Member ID: THC-772104) | Date:
+2026-12-04
+
+CLAIM SUMMARY
+CPT 80053 Comprehensive Metabolic Panel | Billed: $145.00 | Allowed: $82.00 | Plan
+Paid: $65.60 | Patient: $16.40
+CPT 83036 Hemoglobin A1c | Billed: $65.00 | Allowed: $38.00 | Plan Paid: $30.40 |
+Patient: $7.60
+Total Billed : $210.00
+Total Allowed : $120.00
+Total Plan Paid : $96.00
+Patient Responsibility: $24.00
+
+VeriScan Cryptographically Verified Document | Page 3 of 3
+
+

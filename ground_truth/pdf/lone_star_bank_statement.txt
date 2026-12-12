@@ -1,0 +1,25 @@
+FIRST REPUBLIC COMMERCIAL BANK OF TEXAS
+Monthly Business Checking Statement
+|
+Account: ****4829
+Statement Period: 2026-11-01 to 2026-11-30
+-----------------------------------------------------------------ACCOUNT SUMMARY
+AMOUNT
+-----------------------------------------------------------------Beginning Balance (11/01/2026):
+42,815.50
+Total Credits / Deposits (4 items):
+18,450.25
+Total Debits / Withdrawals (6 items):
+11,920.80
+Ending Balance (11/30/2026):
+49,344.95
+-----------------------------------------------------------------11/04 ACH Deposit - Stripe Settlement
++9,250.25
+11/12 Wire Credit - Austin Civil Draw #2
++9,200.00
+11/18 ACH Debit - AWS & Cloud Compute
+-4,120.80
+11/24 Payroll Batch #22
+-7,800.00
+
+

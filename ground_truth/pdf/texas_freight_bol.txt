@@ -1,0 +1,25 @@
+HEARTLAND EXPRESS FREIGHT LINES STRAIGHT BILL OF LADING
+BOL Number: BOL-TX-904812
+|
+Ship Date: 2026-12-08
+Origin: Houston Port TX
+|
+Destination: Taylor TX Logistics
+-----------------------------------------------------------------HANDLING UNITS & DESCRIPTION
+WEIGHT (LBS)
+CHARGE
+-----------------------------------------------------------------12 Pallets - Structural Steel Brackets
+14,400
+2,180.00
+4 Crates - Industrial Switchgear
+3,850
+1,145.00
+-----------------------------------------------------------------TOTAL SHIPMENT WEIGHT: 18,250 lbs
+LINEHAUL SUBTOTAL:
+3,325.00
+FUEL SURCHARGE & LIFTGATE (TAX/FEES):
+412.50
+TOTAL FREIGHT CHARGES DUE:
+3,737.50
+
+

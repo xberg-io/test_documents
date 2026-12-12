@@ -1,0 +1,573 @@
+{
+ "opening_balance": "122,293.00",
+ "closing_balance": "384,577.78",
+ "transactions": [
+  {
+   "narration": "MOBILE TRF TO NGOZI LAWAL 5720094205",
+   "amount": "22,117.00",
+   "balance": "100,176.00",
+   "column": "DR",
+   "date": "01/01/2026"
+  },
+  {
+   "narration": "NIP CHARGE 0707701071",
+   "amount": "25.00",
+   "balance": "100,151.00",
+   "column": "DR",
+   "date": "01/01/2026"
+  },
+  {
+   "narration": "WEB PURCHASE GINGER KITCHEN 8578131637",
+   "amount": "3,058.74",
+   "balance": "97,092.26",
+   "column": "DR",
+   "date": "02/01/2026"
+  },
+  {
+   "narration": "POS PURCHASE PALM MART TERM 62995402",
+   "amount": "14,238.00",
+   "balance": "82,854.26",
+   "column": "DR",
+   "date": "06/01/2026"
+  },
+  {
+   "narration": "TRANSFER TO HALIMA KALU /3512944332",
+   "amount": "53,307.00",
+   "balance": "29,547.26",
+   "column": "DR",
+   "date": "08/01/2026"
+  },
+  {
+   "narration": "NIP CHARGE 6467721115",
+   "amount": "25.00",
+   "balance": "29,522.26",
+   "column": "DR",
+   "date": "08/01/2026"
+  },
+  {
+   "narration": "USSD BILLS/CLEARWATER UTILITIES/7985877653",
+   "amount": "15,880.00",
+   "balance": "13,642.26",
+   "column": "DR",
+   "date": "08/01/2026"
+  },
+  {
+   "narration": "WEB PURCHASE SUNRISE PHARMACY 9417701747",
+   "amount": "10,642.00",
+   "balance": "3,000.26",
+   "column": "DR",
+   "date": "09/01/2026"
+  },
+  {
+   "narration": "AIRTIME SUNRISE MOBILE 07006724298",
+   "amount": "1,467.00",
+   "balance": "1,533.26",
+   "column": "DR",
+   "date": "10/01/2026"
+  },
+  {
+   "narration": "REVERSAL OF FAILED TRANSACTION 8708158952",
+   "amount": "1,467.00",
+   "balance": "3,000.26",
+   "column": "CR",
+   "date": "11/01/2026"
+  },
+  {
+   "narration": "POS/GINGER KITCHEN/84921310/6961259715",
+   "amount": "2,127.00",
+   "balance": "873.26",
+   "column": "DR",
+   "date": "15/01/2026"
+  },
+  {
+   "narration": "STAFF SALARY JANUARY - HARBOUR STEEL LTD",
+   "amount": "394,708.00",
+   "balance": "395,581.26",
+   "column": "CR",
+   "date": "25/01/2026"
+  },
+  {
+   "narration": "POS PURCHASE ORBIT ELECTRONICS TERM 58800359",
+   "amount": "4,377.00",
+   "balance": "391,204.26",
+   "column": "DR",
+   "date": "25/01/2026"
+  },
+  {
+   "narration": "CARD PAYMENT GINGER KITCHEN LAGOS NG",
+   "amount": "22,761.00",
+   "balance": "368,443.26",
+   "column": "DR",
+   "date": "26/01/2026"
+  },
+  {
+   "narration": "WEB PURCHASE KITE SUPERSTORE 5890679244",
+   "amount": "12,009.00",
+   "balance": "356,434.26",
+   "column": "DR",
+   "date": "26/01/2026"
+  },
+  {
+   "narration": "USSD AIRTIME TOPUP 07009490537",
+   "amount": "2,311.33",
+   "balance": "354,122.93",
+   "column": "DR",
+   "date": "26/01/2026"
+  },
+  {
+   "narration": "REV/0822840408/FAILED TRANSACTION",
+   "amount": "12,009.00",
+   "balance": "366,131.93",
+   "column": "CR",
+   "date": "27/01/2026"
+  },
+  {
+   "narration": "SUBSCRIPTION CABLEBOX TV VIA USSD",
+   "amount": "14,378.00",
+   "balance": "351,753.93",
+   "column": "DR",
+   "date": "28/01/2026"
+  },
+  {
+   "narration": "DATA BUNDLE ORBIT NET 07007138861 VIA USSD",
+   "amount": "3,899.66",
+   "balance": "347,854.27",
+   "column": "DR",
+   "date": "30/01/2026"
+  },
+  {
+   "narration": "AIRTIME ORBIT NET 07004572626",
+   "amount": "4,777.00",
+   "balance": "343,077.27",
+   "column": "DR",
+   "date": "31/01/2026"
+  },
+  {
+   "narration": "ACCOUNT MAINTENANCE FEE",
+   "amount": "150.00",
+   "balance": "342,927.27",
+   "column": "DR",
+   "date": "31/01/2026"
+  },
+  {
+   "narration": "CARD PAYMENT PALM MART LAGOS NG",
+   "amount": "8,085.00",
+   "balance": "334,842.27",
+   "column": "DR",
+   "date": "03/02/2026"
+  },
+  {
+   "narration": "POS/KITE SUPERSTORE/82981487/2339033191",
+   "amount": "2,608.00",
+   "balance": "332,234.27",
+   "column": "DR",
+   "date": "06/02/2026"
+  },
+  {
+   "narration": "CARD PAYMENT KITE N SUPERSTORE LAGOS NG",
+   "amount": "4,065.00",
+   "balance": "328,169.27",
+   "column": "DR",
+   "date": "06/02/2026"
+  },
+  {
+   "narration": "POS/GINGER KITCHEN/59240729/9502773575",
+   "amount": "7,316.00",
+   "balance": "320,853.27",
+   "column": "DR",
+   "date": "06/02/2026"
+  },
+  {
+   "narration": "WEB PURCHASE SUNRISE PHARMACY 9536531200",
+   "amount": "13,491.00",
+   "balance": "307,362.27",
+   "column": "DR",
+   "date": "08/02/2026"
+  },
+  {
+   "narration": "WEB PURCHASE PALM MART 3775863056",
+   "amount": "15,190.52",
+   "balance": "292,171.75",
+   "column": "DR",
+   "date": "09/02/2026"
+  },
+  {
+   "narration": "TRANSFER TO NGOZI DANJUMA /7717002384",
+   "amount": "29,907.93",
+   "balance": "262,263.82",
+   "column": "DR",
+   "date": "10/02/2026"
+  },
+  {
+   "narration": "NIP CHARGE 5332623971",
+   "amount": "25.00",
+   "balance": "262,238.82",
+   "column": "DR",
+   "date": "10/02/2026"
+  },
+  {
+   "narration": "ATM CASH WITHDRAWAL TERM 39530102",
+   "amount": "35,862.00",
+   "balance": "226,376.82",
+   "column": "DR",
+   "date": "12/02/2026"
+  },
+  {
+   "narration": "ATM WITHDRAWAL FEE 62919964",
+   "amount": "35.00",
+   "balance": "226,341.82",
+   "column": "DR",
+   "date": "12/02/2026"
+  },
+  {
+   "narration": "BILL PAYMENT CABLEBOX TV 6267721811",
+   "amount": "6,286.00",
+   "balance": "220,055.82",
+   "column": "DR",
+   "date": "12/02/2026"
+  },
+  {
+   "narration": "SY MOBILE TRF FROM HAUWA NWOSU 8140236032",
+   "amount": "32,937.00",
+   "balance": "252,992.82",
+   "column": "CR",
+   "date": "13/02/2026"
+  },
+  {
+   "narration": "PAYMENT TO EFE HASSAN REF 1536380337",
+   "amount": "25,557.00",
+   "balance": "227,435.82",
+   "column": "DR",
+   "date": "16/02/2026"
+  },
+  {
+   "narration": "NIP CHARGE 4646065152",
+   "amount": "25.00",
+   "balance": "227,410.82",
+   "column": "DR",
+   "date": "16/02/2026"
+  },
+  {
+   "narration": "CARD PAYMENT ORBIT ELECTRONICS LAGOS NG",
+   "amount": "21,535.68",
+   "balance": "205,875.14",
+   "column": "DR",
+   "date": "16/02/2026"
+  },
+  {
+   "narration": "TRANSFER TO EFE BELLO /6801539916",
+   "amount": "40,980.00",
+   "balance": "164,895.14",
+   "column": "DR",
+   "date": "18/02/2026"
+  },
+  {
+   "narration": "TRANSFER FEE /3700510190",
+   "amount": "25.00",
+   "balance": "164,870.14",
+   "column": "DR",
+   "date": "18/02/2026"
+  },
+  {
+   "narration": "AGENT AIRTIME TOPUP 07009413167",
+   "amount": "2,137.66",
+   "balance": "162,732.48",
+   "column": "DR",
+   "date": "18/02/2026"
+  },
+  {
+   "narration": "WEB PURCHASE GINGER KITCHEN 4600257066",
+   "amount": "11,463.33",
+   "balance": "151,269.15",
+   "column": "DR",
+   "date": "19/02/2026"
+  },
+  {
+   "narration": "PAYMENT TO NGOZI AJALA REF 4574734722",
+   "amount": "28,801.00",
+   "balance": "122,468.15",
+   "column": "DR",
+   "date": "20/02/2026"
+  },
+  {
+   "narration": "NIP CHARGE 8462454457",
+   "amount": "25.00",
+   "balance": "122,443.15",
+   "column": "DR",
+   "date": "20/02/2026"
+  },
+  {
+   "narration": "BILL PAYMENT CABLEBOX TV 1714540915",
+   "amount": "31,634.00",
+   "balance": "90,809.15",
+   "column": "DR",
+   "date": "22/02/2026"
+  },
+  {
+   "narration": "POS/ORBIT ELECTRONICS/08342238/7571574823",
+   "amount": "23,332.00",
+   "balance": "67,477.15",
+   "column": "DR",
+   "date": "24/02/2026"
+  },
+  {
+   "narration": "WEB PURCHASE PALM MART 4085076609",
+   "amount": "22,344.67",
+   "balance": "45,132.48",
+   "column": "DR",
+   "date": "24/02/2026"
+  },
+  {
+   "narration": "WEB PURCHASE PALM MART 3022991276",
+   "amount": "7,021.00",
+   "balance": "38,111.48",
+   "column": "DR",
+   "date": "24/02/2026"
+  },
+  {
+   "narration": "STAFF SALARY FEBRUARY - HARBOUR STEEL LTD",
+   "amount": "394,708.00",
+   "balance": "432,819.48",
+   "column": "CR",
+   "date": "25/02/2026"
+  },
+  {
+   "narration": "WEB PURCHASE PALM MART 8319795758",
+   "amount": "16,938.20",
+   "balance": "415,881.28",
+   "column": "DR",
+   "date": "25/02/2026"
+  },
+  {
+   "narration": "MOBILE APP AIRTIME TOPUP 07004650817",
+   "amount": "2,828.00",
+   "balance": "413,053.28",
+   "column": "DR",
+   "date": "26/02/2026"
+  },
+  {
+   "narration": "ACCOUNT MAINTENANCE FEE",
+   "amount": "150.00",
+   "balance": "412,903.28",
+   "column": "DR",
+   "date": "28/02/2026"
+  },
+  {
+   "narration": "WEB PURCHASE BAOBAB FUELS 7009918094",
+   "amount": "8,108.00",
+   "balance": "404,795.28",
+   "column": "DR",
+   "date": "02/03/2026"
+  },
+  {
+   "narration": "CASH WITHDRAWAL ATM/26695454/1868433256",
+   "amount": "36,029.00",
+   "balance": "368,766.28",
+   "column": "DR",
+   "date": "05/03/2026"
+  },
+  {
+   "narration": "ATM WITHDRAWAL FEE 90969265",
+   "amount": "35.00",
+   "balance": "368,731.28",
+   "column": "DR",
+   "date": "05/03/2026"
+  },
+  {
+   "narration": "WEB BILLS/NETLINE INTERNET/0902923117",
+   "amount": "11,870.00",
+   "balance": "356,861.28",
+   "column": "DR",
+   "date": "05/03/2026"
+  },
+  {
+   "narration": "SUBSCRIPTION CABLEBOX TV VIA USSD",
+   "amount": "33,703.00",
+   "balance": "323,158.28",
+   "column": "DR",
+   "date": "06/03/2026"
+  },
+  {
+   "narration": "MOBILE TRF TO IBRAHIM PETERS 5970615167",
+   "amount": "11,989.78",
+   "balance": "311,168.50",
+   "column": "DR",
+   "date": "08/03/2026"
+  },
+  {
+   "narration": "NIP CHARGE 0720852700",
+   "amount": "25.00",
+   "balance": "311,143.50",
+   "column": "DR",
+   "date": "08/03/2026"
+  },
+  {
+   "narration": "NIP DR/MUSA OLAWALE/0251426457",
+   "amount": "38,888.00",
+   "balance": "272,255.50",
+   "column": "DR",
+   "date": "09/03/2026"
+  },
+  {
+   "narration": "TRANSFER FEE /3497866196",
+   "amount": "25.00",
+   "balance": "272,230.50",
+   "column": "DR",
+   "date": "09/03/2026"
+  },
+  {
+   "narration": "MOBILE TRF TO ZAINAB EZE 4265899546",
+   "amount": "39,535.00",
+   "balance": "232,695.50",
+   "column": "DR",
+   "date": "09/03/2026"
+  },
+  {
+   "narration": "TRANSFER FEE /1127958417",
+   "amount": "25.00",
+   "balance": "232,670.50",
+   "column": "DR",
+   "date": "09/03/2026"
+  },
+  {
+   "narration": "WEB PURCHASE BAOBAB FUELS 7137923153",
+   "amount": "14,699.00",
+   "balance": "217,971.50",
+   "column": "DR",
+   "date": "09/03/2026"
+  },
+  {
+   "narration": "ATM WDL 62794432",
+   "amount": "27,797.00",
+   "balance": "190,174.50",
+   "column": "DR",
+   "date": "10/03/2026"
+  },
+  {
+   "narration": "ATM WITHDRAWAL FEE 01576240",
+   "amount": "35.00",
+   "balance": "190,139.50",
+   "column": "DR",
+   "date": "10/03/2026"
+  },
+  {
+   "narration": "POS PURCHASE ORBIT ELECTRONICS TERM 26166700",
+   "amount": "16,749.20",
+   "balance": "173,390.30",
+   "column": "DR",
+   "date": "11/03/2026"
+  },
+  {
+   "narration": "POS/BAOBAB FUELS/69711410/8496918880",
+   "amount": "16,278.00",
+   "balance": "157,112.30",
+   "column": "DR",
+   "date": "12/03/2026"
+  },
+  {
+   "narration": "POS/PALM MART/64077061/7179482864",
+   "amount": "12,300.00",
+   "balance": "144,812.30",
+   "column": "DR",
+   "date": "14/03/2026"
+  },
+  {
+   "narration": "POS/PALM MART/02017590/6291253225",
+   "amount": "18,765.27",
+   "balance": "126,047.03",
+   "column": "DR",
+   "date": "15/03/2026"
+  },
+  {
+   "narration": "TRANSFER TO IBRAHIM UDO /9785442370",
+   "amount": "46,142.00",
+   "balance": "79,905.03",
+   "column": "DR",
+   "date": "16/03/2026"
+  },
+  {
+   "narration": "NIP CHARGE 6411584613",
+   "amount": "25.00",
+   "balance": "79,880.03",
+   "column": "DR",
+   "date": "16/03/2026"
+  },
+  {
+   "narration": "WEB AIRTIME TOPUP 07004637312",
+   "amount": "1,224.00",
+   "balance": "78,656.03",
+   "column": "DR",
+   "date": "21/03/2026"
+  },
+  {
+   "narration": "SUBSCRIPTION GRIDPOWER ELECTRICITY VIA AGENT",
+   "amount": "11,233.00",
+   "balance": "67,423.03",
+   "column": "DR",
+   "date": "21/03/2026"
+  },
+  {
+   "narration": "VTU RECHARGE 07008516385 KITE TELECOM",
+   "amount": "3,541.00",
+   "balance": "63,882.03",
+   "column": "DR",
+   "date": "23/03/2026"
+  },
+  {
+   "narration": "SALARY MARCH HARBOUR STEEL LTD",
+   "amount": "394,708.00",
+   "balance": "458,590.03",
+   "column": "CR",
+   "date": "25/03/2026"
+  },
+  {
+   "narration": "AIRTIME SUNRISE MOBILE 07004936824",
+   "amount": "985.95",
+   "balance": "457,604.08",
+   "column": "DR",
+   "date": "26/03/2026"
+  },
+  {
+   "narration": "POS PURCHASE KITE SUPERSTORE TERM 42167101",
+   "amount": "4,658.94",
+   "balance": "452,945.14",
+   "column": "DR",
+   "date": "27/03/2026"
+  },
+  {
+   "narration": "POS/SUNRISE PHARMACY/05255101/6501055878",
+   "amount": "7,121.00",
+   "balance": "445,824.14",
+   "column": "DR",
+   "date": "28/03/2026"
+  },
+  {
+   "narration": "POS/KITE SUPERSTORE/55027624/6820752595",
+   "amount": "12,967.28",
+   "balance": "432,856.86",
+   "column": "DR",
+   "date": "29/03/2026"
+  },
+  {
+   "narration": "POS/PALM MART/49498358/4901498558",
+   "amount": "24,770.00",
+   "balance": "408,086.86",
+   "column": "DR",
+   "date": "29/03/2026"
+  },
+  {
+   "narration": "CARD PAYMENT KITE SUPERSTORE LAGOS NG",
+   "amount": "23,359.08",
+   "balance": "384,727.78",
+   "column": "DR",
+   "date": "30/03/2026"
+  },
+  {
+   "narration": "ACCOUNT MAINTENANCE FEE",
+   "amount": "150.00",
+   "balance": "384,577.78",
+   "column": "DR",
+   "date": "31/03/2026"
+  }
+ ]
+}

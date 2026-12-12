@@ -1,0 +1,12 @@
+DETERMINISTIC VERIFICATION IN MULTI-ENGINE DOCUMENT ROUTING
+Systems Evaluation Note EM-2026-09 | EvalMatch Research Group
+-------------------------------------------------------------ABSTRACT
+Production document pipelines frequently pay $15-$20 per 1,000
+pages for multimodal VLMs even when 60% of inbound PDFs carry
+clean embedded text layers readable in under 10 milliseconds.
+By pairing fast CPU extractors (MuPDF, Poppler, pdfplumber,
+PyMuPDF4LLM, MarkItDown) with exact rational arithmetic gates,
+verify-first cascades achieve 99.4% contract recall at 1,840
+pages/min sustained CPU throughput while cutting spend by 72%.
+
+

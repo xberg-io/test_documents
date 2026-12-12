@@ -1,0 +1,1118 @@
+{
+ "schema": 1,
+ "kind": "evalmatch_checks",
+ "description": "Extraction-fidelity checks for the EvalMatch corpus (EVALMATCH_PROVENANCE.md). A document passes when every check holds on the extracted markdown.",
+ "normalization": "NFKC; strip markdown emphasis/heading/table syntax (| * # _ `) and table separator rows; map curly quotes to straight; collapse whitespace; compare case-sensitively.",
+ "check_kinds": {
+  "min_chars": "normalized output length >= value",
+  "contains": "each string occurs",
+  "rows": "each list's strings occur in order, each next string starting within max_gap (default 80) characters after the previous one ends; no other amount (digits with a 2-4 digit decimal part) may sit between two consecutive strings",
+  "order": "strings first occur in this order",
+  "transactions": "every transaction's [amount, balance] occurs as a row (in order across the document); with 'columns', the output must hold a markdown table whose header carries those columns and each amount must sit in its transaction's column; without, the row must also carry its DR/CR marker"
+ },
+ "documents": {
+  "apex_concrete_pay_app": {
+   "file": "pdf/evalmatch/apex_concrete_pay_app.pdf",
+   "contains": [
+    "APEX CONCRETE & SITEWORK CONTRACTORS LLC",
+    "PAYAPP-2026-0412",
+    "Hutto Tech Park Phase 2"
+   ],
+   "rows": [
+    [
+     "Application for Payment #04"
+    ],
+    [
+     "Period To",
+     "2026-11-30"
+    ],
+    [
+     "03-3000",
+     "Cast-in-Place Slab Pour",
+     "14,200 sf",
+     "84200.00"
+    ],
+    [
+     "03-2000",
+     "Post-Tension Rebar & Tendons",
+     "31450.00"
+    ],
+    [
+     "31-2300",
+     "Storm Sewer Excavation & Bedding",
+     "19850.00"
+    ],
+    [
+     "SUBTOTAL WORK COMPLETED",
+     "135500.00"
+    ],
+    [
+     "SALES TAX / PERMIT FEE",
+     "0.00"
+    ],
+    [
+     "TOTAL PAYMENT DUE THIS APPLICATION",
+     "135500.00"
+    ]
+   ]
+  },
+  "arxiv_attention_p1": {
+   "file": "pdf/evalmatch/arxiv_attention_p1.pdf",
+   "contains": [
+    "Attention Is All You Need",
+    "Ashish Vaswani",
+    "28.4 BLEU",
+    "41.8",
+    "Noam Shazeer",
+    "Illia Polosukhin",
+    "Abstract"
+   ],
+   "order": [
+    "Attention Is All You Need",
+    "Abstract",
+    "28.4 BLEU"
+   ]
+  },
+  "austin_planning_458517": {
+   "file": "pdf/evalmatch/austin_planning_458517.pdf",
+   "contains": [
+    "Annual Internal Review",
+    "7/1/2024 to 6/30/2025",
+    "Planning Commission",
+    "Title 25",
+    "Robert Mueller Airport",
+    "University Neighborhood Overlay",
+    "HOME Phase 2",
+    "South Congress and North Lamar Station Area Vision Plan",
+    "Imagine Austin"
+   ],
+   "order": [
+    "Annual Internal Review",
+    "University Neighborhood Overlay",
+    "Imagine Austin"
+   ]
+  },
+  "burnet_commercial_rent_roll": {
+   "file": "pdf/evalmatch/burnet_commercial_rent_roll.pdf",
+   "contains": [
+    "BURNET ROAD RETAIL & FLEX PLAZA COMMERCIAL RENT ROLL"
+   ],
+   "rows": [
+    [
+     "Burnet Road Flex Plaza, Austin TX",
+     "2026-12-01"
+    ],
+    [
+     "101",
+     "Brazos Coffee Roasters LLC",
+     "1,850",
+     "4,625.00"
+    ],
+    [
+     "102",
+     "Hill Country Dental Studio",
+     "2,400",
+     "6,720.00"
+    ],
+    [
+     "103",
+     "Capital City Print & Sign",
+     "1,600",
+     "3,840.00"
+    ],
+    [
+     "201",
+     "Red River Engineering Group",
+     "3,100",
+     "8,525.00"
+    ],
+    [
+     "TOTAL OCCUPIED SQ FT",
+     "8,950"
+    ],
+    [
+     "TOTAL MONTHLY BASE RENT",
+     "23,710.00"
+    ]
+   ]
+  },
+  "clinical_legal_packet_3pg": {
+   "file": "pdf/evalmatch/clinical_legal_packet_3pg.pdf",
+   "contains": [
+    "HMG-CoA reductase inhibitor",
+    "LIPITOR",
+    "atorvastatin calcium",
+    "Initial U.S. Approval: 1996",
+    "132 STAT. 1483",
+    "Public Law 115",
+    "Veterans Cemetery Benefit Correction Act",
+    "Section 2306(e) of title 38",
+    "1040",
+    "U.S. Individual Income Tax Return",
+    "OMB No. 1545-0074",
+    "Filing Status"
+   ],
+   "order": [
+    "HMG-CoA reductase inhibitor",
+    "Veterans Cemetery Benefit Correction Act",
+    "U.S. Individual Income Tax Return"
+   ]
+  },
+  "danfe_brazil_nfe_digital": {
+   "file": "pdf/evalmatch/danfe_brazil_nfe_digital.pdf",
+   "contains": [
+    "DANFE",
+    "Comercio Sintetico 004 Ltda",
+    "05.430.662/1768-25",
+    "43.592.809/1087-96",
+    "4124 1205 4306 6217 6825 5500 1000 0000 0413 2677 1331",
+    "135240000000004",
+    "2.685,95",
+    "483,47",
+    "2.691,15",
+    "5,20",
+    "Camiseta algodao",
+    "Cafe torrado",
+    "Caderno brochura"
+   ],
+   "rows": [
+    [
+     "CAM-01",
+     "Camiseta algodao",
+     "61091000",
+     "1,5766",
+     "20,5911",
+     "32,46"
+    ],
+    [
+     "CAF-02",
+     "Cafe torrado",
+     "09012100",
+     "6,6960",
+     "171,4061",
+     "1.147,74"
+    ],
+    [
+     "CAD-03",
+     "Caderno brochura",
+     "48202000"
+    ],
+    [
+     "11,6884",
+     "128,8242",
+     "1.505,75"
+    ]
+   ]
+  },
+  "fda_lipitor_label_p1": {
+   "file": "pdf/evalmatch/fda_lipitor_label_p1.pdf",
+   "contains": [
+    "HMG-CoA reductase inhibitor",
+    "LIPITOR",
+    "atorvastatin calcium",
+    "Initial U.S. Approval: 1996",
+    "HIGHLIGHTS OF PRESCRIBING INFORMATION",
+    "Revised: 4/2024",
+    "Tablets: 10 mg; 20 mg; 40 mg; 80 mg"
+   ]
+  },
+  "irs_f1040_2026_p1": {
+   "file": "pdf/evalmatch/irs_f1040_2026_p1.pdf",
+   "contains": [
+    "1040",
+    "U.S. Individual Income Tax Return",
+    "OMB No. 1545-0074",
+    "Filing Status",
+    "Head of household",
+    "Dependents",
+    "Presidential Election Campaign",
+    "This is your total income"
+   ]
+  },
+  "lone_star_bank_statement": {
+   "file": "pdf/evalmatch/lone_star_bank_statement.pdf",
+   "contains": [
+    "FIRST REPUBLIC COMMERCIAL BANK OF TEXAS",
+    "2026-11-01 to 2026-11-30"
+   ],
+   "rows": [
+    [
+     "Account",
+     "4829"
+    ],
+    [
+     "Beginning Balance",
+     "42,815.50"
+    ],
+    [
+     "Total Credits",
+     "4 items",
+     "18,450.25"
+    ],
+    [
+     "Total Debits",
+     "6 items",
+     "11,920.80"
+    ],
+    [
+     "Ending Balance",
+     "49,344.95"
+    ],
+    [
+     "11/04",
+     "Stripe Settlement",
+     "+9,250.25"
+    ],
+    [
+     "11/12",
+     "Austin Civil Draw #2",
+     "+9,200.00"
+    ],
+    [
+     "11/18",
+     "AWS & Cloud Compute",
+     "-4,120.80"
+    ],
+    [
+     "11/24",
+     "Payroll Batch #22",
+     "-7,800.00"
+    ]
+   ]
+  },
+  "meridian_balance_sheet": {
+   "file": "pdf/evalmatch/meridian_balance_sheet.pdf",
+   "contains": [
+    "MERIDIAN INDUSTRIAL LOGISTICS INC.",
+    "Consolidated Balance Sheet",
+    "Q3 2026"
+   ],
+   "rows": [
+    [
+     "Cash & Equivalents",
+     "312,400.00"
+    ],
+    [
+     "Accounts Receivable",
+     "428,950.00"
+    ],
+    [
+     "Fleet & Equipment (Net)",
+     "940,000.00"
+    ],
+    [
+     "Accounts Payable",
+     "148,250.00"
+    ],
+    [
+     "Accrued Payroll",
+     "94,100.00"
+    ],
+    [
+     "Long-Term Debt",
+     "615,000.00"
+    ],
+    [
+     "TOTAL LIABILITIES",
+     "857,350.00"
+    ],
+    [
+     "Retained Earnings",
+     "824,000.00"
+    ],
+    [
+     "TOTAL EQUITY",
+     "824,000.00"
+    ],
+    [
+     "TOTAL ASSETS",
+     "1,681,350.00"
+    ],
+    [
+     "LIAB + EQUITY",
+     "1,681,350.00"
+    ]
+   ],
+   "max_gap": 40
+  },
+  "mixed_ap_packet_3pg": {
+   "file": "pdf/evalmatch/mixed_ap_packet_3pg.pdf",
+   "rows": [
+    [
+     "NS-2026-8841"
+    ],
+    [
+     "2026-12-09",
+     "Lone Star Civil Works"
+    ],
+    [
+     "Galvanized Anchor Bolts",
+     "7",
+     "14.25",
+     "99.75"
+    ],
+    [
+     "Epoxy Structural Adhesive Tube",
+     "4",
+     "18.50",
+     "74.00"
+    ],
+    [
+     "Laser Grade Rod Calibration Fee",
+     "3",
+     "8.41",
+     "25.24"
+    ],
+    [
+     "SUBTOTAL",
+     "198.99"
+    ],
+    [
+     "TEXAS SALES TAX",
+     "8.25%",
+     "16.42"
+    ],
+    [
+     "GRAND TOTAL DUE",
+     "215.41"
+    ],
+    [
+     "Account",
+     "4829"
+    ],
+    [
+     "Beginning Balance",
+     "42,815.50"
+    ],
+    [
+     "Total Credits",
+     "4 items",
+     "18,450.25"
+    ],
+    [
+     "Total Debits",
+     "6 items",
+     "11,920.80"
+    ],
+    [
+     "Ending Balance",
+     "49,344.95"
+    ],
+    [
+     "11/04",
+     "Stripe Settlement",
+     "+9,250.25"
+    ],
+    [
+     "11/12",
+     "Austin Civil Draw #2",
+     "+9,200.00"
+    ],
+    [
+     "11/18",
+     "AWS & Cloud Compute",
+     "-4,120.80"
+    ],
+    [
+     "11/24",
+     "Payroll Batch #22",
+     "-7,800.00"
+    ],
+    [
+     "BOL-TX-904812"
+    ],
+    [
+     "Ship Date",
+     "2026-12-08"
+    ],
+    [
+     "Houston Port TX"
+    ],
+    [
+     "Taylor TX Logistics"
+    ],
+    [
+     "12 Pallets",
+     "Structural Steel Brackets",
+     "14,400",
+     "2,180.00"
+    ],
+    [
+     "4 Crates",
+     "Industrial Switchgear",
+     "3,850",
+     "1,145.00"
+    ],
+    [
+     "TOTAL SHIPMENT WEIGHT",
+     "18,250"
+    ],
+    [
+     "LINEHAUL SUBTOTAL",
+     "3,325.00"
+    ],
+    [
+     "FUEL SURCHARGE",
+     "412.50"
+    ],
+    [
+     "TOTAL FREIGHT CHARGES DUE",
+     "3,737.50"
+    ]
+   ],
+   "order": [
+    "NS-2026-8841",
+    "FIRST REPUBLIC COMMERCIAL BANK OF TEXAS",
+    "BOL-TX-904812"
+   ]
+  },
+  "nigeria_ember_wallet_statement_17pg": {
+   "file": "pdf/evalmatch/nigeria_ember_wallet_statement_17pg.pdf",
+   "contains": [
+    "Ember Wallet",
+    "EMEKA OLAWALE",
+    "0001825919",
+    "2026-01-01 to 2026-06-30"
+   ],
+   "rows": [
+    [
+     "Opening balance",
+     "383,033.00"
+    ],
+    [
+     "Closing balance",
+     "6,711,327.16"
+    ]
+   ],
+   "transactions": "ground_truth/structured/evalmatch/nigeria_ember_wallet_statement_17pg.transactions.json",
+   "columns": [
+    "Debit",
+    "Credit",
+    "Balance"
+   ]
+  },
+  "nigeria_harmattan_bank_statement_drcr": {
+   "file": "pdf/evalmatch/nigeria_harmattan_bank_statement_drcr.pdf",
+   "contains": [
+    "Harmattan Bank",
+    "ADAEZE KALU",
+    "0006443198",
+    "2026-01-01 to 2026-03-31"
+   ],
+   "rows": [
+    [
+     "Opening balance",
+     "122,293.00"
+    ],
+    [
+     "Closing balance",
+     "384,577.78"
+    ]
+   ],
+   "transactions": "ground_truth/structured/evalmatch/nigeria_harmattan_bank_statement_drcr.transactions.json"
+  },
+  "northstar_decimal_invoice": {
+   "file": "pdf/evalmatch/northstar_decimal_invoice.pdf",
+   "contains": [
+    "NORTHSTAR INDUSTRIAL SUPPLY LLC",
+    "Remit Net 30"
+   ],
+   "rows": [
+    [
+     "NS-2026-8841"
+    ],
+    [
+     "2026-12-09",
+     "Lone Star Civil Works"
+    ],
+    [
+     "Galvanized Anchor Bolts",
+     "7",
+     "14.25",
+     "99.75"
+    ],
+    [
+     "Epoxy Structural Adhesive Tube",
+     "4",
+     "18.50",
+     "74.00"
+    ],
+    [
+     "Laser Grade Rod Calibration Fee",
+     "3",
+     "8.41",
+     "25.24"
+    ],
+    [
+     "SUBTOTAL",
+     "198.99"
+    ],
+    [
+     "TEXAS SALES TAX",
+     "8.25%",
+     "16.42"
+    ],
+    [
+     "GRAND TOTAL DUE",
+     "215.41"
+    ]
+   ]
+  },
+  "quarterly_saas_kpi_report": {
+   "file": "pdf/evalmatch/quarterly_saas_kpi_report.pdf",
+   "contains": [
+    "NORTHBRIDGE CLOUD SYSTEMS INC.",
+    "Quarter Ended September 30, 2026",
+    "68% of net",
+    "7.4 months"
+   ],
+   "rows": [
+    [
+     "METRIC",
+     "Q2 2026",
+     "Q3 2026",
+     "YoY"
+    ],
+    [
+     "Annual Recurring Revenue",
+     "$4.15M",
+     "$4.82M",
+     "+61%"
+    ],
+    [
+     "Net Revenue Retention (NRR)",
+     "121%",
+     "124%",
+     "+300bp"
+    ],
+    [
+     "GAAP Gross Margin",
+     "77.1%",
+     "78.4%",
+     "+130bp"
+    ],
+    [
+     "Enterprise Accounts (>50k)",
+     "42",
+     "51",
+     "+46%"
+    ],
+    [
+     "Rule of 40 Score",
+     "48",
+     "54",
+     "+6pt"
+    ]
+   ]
+  },
+  "sample_commercial_invoice": {
+   "file": "pdf/evalmatch/sample_commercial_invoice.pdf",
+   "contains": [
+    "LONE STAR COMMERCIAL HVAC & MECHANICAL LLC",
+    "INV-2026-88412",
+    "2026-12-05",
+    "4300 S Congress Mixed-Use",
+    "Congress Corridor Development Partners LP"
+   ],
+   "rows": [
+    [
+     "25-Ton Rooftop Packaged VAV Unit",
+     "Qty: 4",
+     "$28,450.00",
+     "$113,800.00"
+    ],
+    [
+     "Galvanized Spiral Ductwork & Dampers",
+     "Qty: 1250",
+     "$34.50",
+     "$43,125.00"
+    ],
+    [
+     "BAS DDC Controls & Commissioning Package",
+     "Qty: 1",
+     "$19,800.00",
+     "$19,800.00"
+    ],
+    [
+     "Crane Rigging & Curb Adapter Installation",
+     "Qty: 2",
+     "$4,250.00",
+     "$8,500.00"
+    ],
+    [
+     "Subtotal",
+     "$185,225.00"
+    ],
+    [
+     "TX Sales Tax (8.25%)",
+     "$15,281.06"
+    ],
+    [
+     "Total Due",
+     "$200,506.06"
+    ]
+   ]
+  },
+  "scanned_lease_agreement": {
+   "file": "pdf/evalmatch/scanned_lease_agreement.pdf",
+   "min_chars": 140,
+   "contains": [
+    "COMMERCIAL WAREHOUSE LEASE AGREEMENT",
+    "SECTION 3. BASE RENT SCHEDULE"
+   ],
+   "rows": [
+    [
+     "Landlord",
+     "Brazos Industrial Partners LP",
+     "Austin TX"
+    ],
+    [
+     "Tenant",
+     "Lone Star Cold Chain Logistics LLC"
+    ],
+    [
+     "Premises",
+     "Building C",
+     "Suite 400",
+     "18,500 Rentable Sq Ft"
+    ],
+    [
+     "Lease Term",
+     "60 Months",
+     "January 1, 2027"
+    ],
+    [
+     "Year 1 Monthly Base Rent",
+     "$14,250.00"
+    ],
+    [
+     "Annual Escalation",
+     "3.25 percent"
+    ],
+    [
+     "Security Deposit Held",
+     "$28,500.00"
+    ],
+    [
+     "Permitted Use",
+     "Refrigerated freight cross-dock"
+    ]
+   ]
+  },
+  "scanned_lease_rotated_180": {
+   "file": "pdf/evalmatch/scanned_lease_rotated_180.pdf",
+   "min_chars": 140,
+   "contains": [
+    "COMMERCIAL WAREHOUSE LEASE AGREEMENT",
+    "SECTION 3. BASE RENT SCHEDULE"
+   ],
+   "rows": [
+    [
+     "Landlord",
+     "Brazos Industrial Partners LP",
+     "Austin TX"
+    ],
+    [
+     "Tenant",
+     "Lone Star Cold Chain Logistics LLC"
+    ],
+    [
+     "Premises",
+     "Building C",
+     "Suite 400",
+     "18,500 Rentable Sq Ft"
+    ],
+    [
+     "Lease Term",
+     "60 Months",
+     "January 1, 2027"
+    ],
+    [
+     "Year 1 Monthly Base Rent",
+     "$14,250.00"
+    ],
+    [
+     "Annual Escalation",
+     "3.25 percent"
+    ],
+    [
+     "Security Deposit Held",
+     "$28,500.00"
+    ],
+    [
+     "Permitted Use",
+     "Refrigerated freight cross-dock"
+    ]
+   ]
+  },
+  "synthetic_cms1500_claim_hipaa": {
+   "file": "pdf/evalmatch/synthetic_cms1500_claim_hipaa.pdf",
+   "contains": [
+    "CMS-1500",
+    "BlueCross BlueShield of Texas",
+    "HCFA-2026-44109",
+    "Robert M. Vance",
+    "1974-08-19",
+    "Capitol Spine & Ortho PA",
+    "74-9988123",
+    "M25.561"
+   ],
+   "rows": [
+    [
+     "NPI",
+     "1234567893"
+    ],
+    [
+     "CPT 99204",
+     "M17.11",
+     "$320.00"
+    ],
+    [
+     "CPT 73564",
+     "M17.11",
+     "$215.00"
+    ],
+    [
+     "CPT 20610",
+     "M17.11",
+     "$410.00"
+    ],
+    [
+     "Total Charge",
+     "$945.00"
+    ],
+    [
+     "Amount Paid",
+     "$100.00"
+    ],
+    [
+     "Balance Due",
+     "$845.00"
+    ]
+   ]
+  },
+  "synthetic_ehr_fax_packet_hipaa": {
+   "file": "pdf/evalmatch/synthetic_ehr_fax_packet_hipaa.pdf",
+   "contains": [
+    "CLINICAL REFERRAL ORDER",
+    "Austin Endocrinology Associates",
+    "MRN-8841209",
+    "E11.65",
+    "CLINICAL LABORATORY REPORT",
+    "LAB-2026-77312",
+    "EXPLANATION OF BENEFITS",
+    "CLM-2026-55019",
+    "THC-772104"
+   ],
+   "rows": [
+    [
+     "Glucose, Fasting",
+     "168.0 mg/dL",
+     "70.0 - 99.0",
+     "H"
+    ],
+    [
+     "Hemoglobin A1c",
+     "8.4 %",
+     "4.0 - 5.6",
+     "H"
+    ],
+    [
+     "Potassium, Serum",
+     "4.2 mmol/L",
+     "3.5 - 5.1",
+     "N"
+    ],
+    [
+     "Creatinine, Serum",
+     "0.88 mg/dL",
+     "0.60 - 1.10",
+     "N"
+    ],
+    [
+     "Sodium, Serum",
+     "132.0 mmol/L",
+     "136.0 - 145.0",
+     "L"
+    ],
+    [
+     "CPT 80053",
+     "$145.00",
+     "$82.00",
+     "$65.60",
+     "$16.40"
+    ],
+    [
+     "CPT 83036",
+     "$65.00",
+     "$38.00",
+     "$30.40",
+     "$7.60"
+    ],
+    [
+     "Total Billed",
+     "$210.00"
+    ],
+    [
+     "Total Allowed",
+     "$120.00"
+    ],
+    [
+     "Total Plan Paid",
+     "$96.00"
+    ],
+    [
+     "Patient Responsibility",
+     "$24.00"
+    ]
+   ],
+   "order": [
+    "CLINICAL REFERRAL ORDER",
+    "CLINICAL LABORATORY REPORT",
+    "EXPLANATION OF BENEFITS"
+   ]
+  },
+  "synthetic_medical_eob_hipaa": {
+   "file": "pdf/evalmatch/synthetic_medical_eob_hipaa.pdf",
+   "contains": [
+    "LONE STAR HEALTH PLAN",
+    "CLM-2026-991042",
+    "2026-12-04",
+    "Jane A. Doe",
+    "LSH-00491822",
+    "Austin Orthopedic Specialists"
+   ],
+   "rows": [
+    [
+     "CPT 99214",
+     "$285.00",
+     "$172.00",
+     "$137.60",
+     "$34.40"
+    ],
+    [
+     "CPT 73721",
+     "$1,840.00",
+     "$890.00",
+     "$712.00",
+     "$178.00"
+    ],
+    [
+     "CPT 97110",
+     "$190.00",
+     "$118.00",
+     "$94.40",
+     "$23.60"
+    ],
+    [
+     "Total Billed",
+     "$2,315.00"
+    ],
+    [
+     "Total Allowed",
+     "$1,180.00"
+    ],
+    [
+     "Total Plan Paid",
+     "$944.00"
+    ],
+    [
+     "Patient Responsibility",
+     "$236.00"
+    ]
+   ]
+  },
+  "technical_benchmark_abstract": {
+   "file": "pdf/evalmatch/technical_benchmark_abstract.pdf",
+   "contains": [
+    "DETERMINISTIC VERIFICATION IN MULTI-ENGINE DOCUMENT ROUTING",
+    "EM-2026-09",
+    "$15-$20 per 1,000",
+    "60% of inbound PDFs",
+    "under 10 milliseconds",
+    "99.4% contract recall",
+    "1,840",
+    "72%"
+   ]
+  },
+  "texas_freight_bol": {
+   "file": "pdf/evalmatch/texas_freight_bol.pdf",
+   "contains": [
+    "HEARTLAND EXPRESS FREIGHT LINES"
+   ],
+   "rows": [
+    [
+     "BOL-TX-904812"
+    ],
+    [
+     "Ship Date",
+     "2026-12-08"
+    ],
+    [
+     "Houston Port TX"
+    ],
+    [
+     "Taylor TX Logistics"
+    ],
+    [
+     "12 Pallets",
+     "Structural Steel Brackets",
+     "14,400",
+     "2,180.00"
+    ],
+    [
+     "4 Crates",
+     "Industrial Switchgear",
+     "3,850",
+     "1,145.00"
+    ],
+    [
+     "TOTAL SHIPMENT WEIGHT",
+     "18,250"
+    ],
+    [
+     "LINEHAUL SUBTOTAL",
+     "3,325.00"
+    ],
+    [
+     "FUEL SURCHARGE",
+     "412.50"
+    ],
+    [
+     "TOTAL FREIGHT CHARGES DUE",
+     "3,737.50"
+    ]
+   ]
+  },
+  "us_plaw_115_184_p1": {
+   "file": "pdf/evalmatch/us_plaw_115_184_p1.pdf",
+   "contains": [
+    "132 STAT. 1483",
+    "Public Law 115",
+    "Veterans Cemetery Benefit Correction Act",
+    "Section 2306(e) of title 38",
+    "H.R. 4910",
+    "June 15, 2018"
+   ]
+  },
+  "evalmatch_danfe_brazil_nfe_photo": {
+   "file": "images/evalmatch_danfe_brazil_nfe_photo.jpg",
+   "min_chars": 250,
+   "contains": [
+    "DANFE",
+    "Comercio Sintetico 004 Ltda",
+    "05.430.662/1768-25",
+    "2.685,95",
+    "2.691,15",
+    "CAM-01",
+    "CAF-02",
+    "CAD-03"
+   ],
+   "rows": [
+    [
+     "CAM-01",
+     "Camiseta algodao",
+     "1,5766",
+     "20,5911",
+     "32,46"
+    ],
+    [
+     "CAF-02",
+     "Cafe torrado",
+     "6,6960",
+     "171,4061",
+     "1.147,74"
+    ],
+    [
+     "CAD-03",
+     "Caderno brochura",
+     "11,6884",
+     "128,8242",
+     "1.505,75"
+    ]
+   ]
+  },
+  "evalmatch_northstar_scanned_receipt": {
+   "file": "images/evalmatch_northstar_scanned_receipt.png",
+   "contains": [
+    "NORTHSTAR INDUSTRIAL SUPPLY LLC",
+    "Remit Net 30"
+   ],
+   "rows": [
+    [
+     "NS-2026-8841"
+    ],
+    [
+     "2026-12-09",
+     "Lone Star Civil Works"
+    ],
+    [
+     "Galvanized Anchor Bolts",
+     "7",
+     "14.25",
+     "99.75"
+    ],
+    [
+     "Epoxy Structural Adhesive Tube",
+     "4",
+     "18.50",
+     "74.00"
+    ],
+    [
+     "Laser Grade Rod Calibration Fee",
+     "3",
+     "8.41",
+     "25.24"
+    ],
+    [
+     "SUBTOTAL",
+     "198.99"
+    ],
+    [
+     "TEXAS SALES TAX",
+     "8.25%",
+     "16.42"
+    ],
+    [
+     "GRAND TOTAL DUE",
+     "215.41"
+    ]
+   ]
+  },
+  "evalmatch_scanned_site_memo": {
+   "file": "images/evalmatch_scanned_site_memo.png",
+   "min_chars": 120,
+   "contains": [
+    "CENTRAL TEXAS GEOTECHNICAL FIELD MEMORANDUM",
+    "SUMMARY OF FIELD OBSERVATIONS"
+   ],
+   "rows": [
+    [
+     "Project",
+     "Hutto Substation Pad Grading"
+    ],
+    [
+     "Date",
+     "2026-12-08"
+    ],
+    [
+     "Inspector",
+     "R. Alvarez, PE"
+    ],
+    [
+     "Permit",
+     "WP-2026-4410"
+    ],
+    [
+     "Subgrade compaction tests passed 98 percent Standard Proctor"
+    ],
+    [
+     "Storm drain bedding trench verified at 48 inches depth"
+    ],
+    [
+     "Concrete pour cleared for Thursday morning batch delivery"
+    ]
+   ]
+  }
+ }
+}

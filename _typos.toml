@@ -1,4 +1,6 @@
 # typos (run by poly lint) reads this file. "opf" is the EPUB package document format, not a
-# misspelling of "of"; it appears throughout the EPUB corpus provenance and tooling.
+# misspelling of "of"; it appears throughout the EPUB corpus provenance and tooling. "ehr" (electronic
+# health record) names an EvalMatch fixture.
 [default.extend-words]
+ehr = "ehr"
 opf = "opf"

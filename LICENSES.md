@@ -73,8 +73,10 @@ non-commercial benchmark use non-commercial data.
 | math corpus, copyleft subset (12 documents) | CC-BY-SA / GPL / GFDL | reference (not committed) |
 | EPUB edge-case corpus (36 documents): Project Gutenberg, Standard Ebooks, IDPF, W3C epub-tests, epubcheck, epub.js, epublib, Internet Archive, synthesized | US-PD / CC0 / W3C / BSD-3 / Apache-2.0 / MIT, per document | vendor |
 | City of Sugar Land, Texas, Ordinance No. 2197 | US-PD, edict of government | vendor |
+| [EvalMatch public corpus](https://evalmatch.com/#corpus) (27 files, `pdf/evalmatch/`, `images/evalmatch_*`): EvalMatch synthetic business documents plus pages of public US federal, arXiv and City of Austin documents | as published by EvalMatch for benchmarking | vendor |
 
 Source-specific provenance is recorded in `ATTRIBUTIONS.md`. WordPerfect corpus provenance is in
 `wordperfect/PROVENANCE.md`; math corpus provenance is in `MATH_PROVENANCE.md`; and EPUB edge-case
 corpus provenance is in `EPUB_EDGE_CASES.md`; PDF regression page provenance is in
-`REGRESSION_PAGES_PROVENANCE.md`.
+`REGRESSION_PAGES_PROVENANCE.md`; EvalMatch corpus provenance is in
+`EVALMATCH_PROVENANCE.md`.

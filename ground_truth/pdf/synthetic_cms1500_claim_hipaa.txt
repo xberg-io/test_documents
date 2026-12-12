@@ -1,0 +1,18 @@
+CMS-1500 HEALTH INSURANCE CLAIM FORM (SYNTHETIC PHI TEST)
+Payer: BlueCross BlueShield of Texas | Claim ID: HCFA-2026-44109 | Date: 2026-12-06
+Patient: Robert M. Vance (SYNTHETIC) | DOB: 1974-08-19 | SSN: 000-12-3456 | Phone: (512)
+555-0194
+Billing Provider: Capitol Spine & Ortho PA | NPI: 1234567893 | Tax ID: 74-9988123
+Diagnosis Codes (ICD-10-CM): M17.11 (Primary OA Right Knee), M25.561 (Pain Right Knee)
+
+24. SERVICE LINES
+1. 2026-12-01 | POS 11 | CPT 99204 | DX: M17.11 | Units: 1 | Charge: $320.00
+2. 2026-12-01 | POS 11 | CPT 73564 | DX: M17.11 | Units: 1 | Charge: $215.00
+3. 2026-12-01 | POS 11 | CPT 20610 | DX: M17.11 | Units: 1 | Charge: $410.00
+28. Total Charge : $945.00
+29. Amount Paid : $100.00
+30. Balance Due : $845.00
+
+VeriScan Cryptographically Verified Document | Page 1 of 1
+
+

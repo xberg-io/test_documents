@@ -1,0 +1,178 @@
+This label may not be the latest approved by FDA.
+For current labeling information, please visit https://www.fda.gov/drugsatfda
+HIGHLIGHTS OF PRESCRIBING INFORMATION
+These highlights do not include all the information needed to use
+LIPITOR safely and effectively. See full prescribing information for
+LIPITOR.
+LIPITOR® (atorvastatin calcium) tablets, for oral use
+Initial U.S. Approval: 1996
+----------------------------INDICATIONS AND USAGE--------------------------LIPITOR is an HMG-CoA reductase inhibitor (statin) indicated (1):
+• To reduce the risk of:
+o Myocardial infarction (MI), stroke, revascularization procedures, and
+angina in adults with multiple risk factors for coronary heart disease
+(CHD) but without clinically evident CHD.
+o MI and stroke in adults with type 2 diabetes mellitus with multiple risk
+factors for CHD but without clinically evident CHD.
+o Non-fatal MI, fatal and non-fatal stroke, revascularization procedures,
+hospitalization for congestive heart failure, and angina in adults with
+clinically evident CHD.
+• As an adjunct to diet to reduce low-density lipoprotein (LDL-C) in:
+o Adults with primary hyperlipidemia.
+o Adults and pediatric patients aged 10 years and older with heterozygous
+familial hypercholesterolemia (HeFH).
+• As an adjunct to other LDL-C-lowering therapies to reduce LDL-C in
+adults and pediatric patients aged 10 years and older with homozygous
+familial hypercholesterolemia.
+• As an adjunct to diet for the treatment of adults with:
+o Primary dysbetalipoproteinemia.
+o Hypertriglyceridemia.
+----------------------DOSAGE AND ADMINISTRATION----------------------• Take orally once daily with or without food (2.1).
+• Assess LDL-C when clinically appropriate, as early as 4 weeks after
+initiating LIPITOR, and adjust dosage if necessary (2.1).
+• Adults (2.2):
+o Recommended starting dosage is 10 or 20 mg once daily; dosage range
+is 10 mg to 80 mg once daily.
+o Patients requiring LDL-C reduction >45% may start at 40 mg once
+daily.
+• Pediatric Patients Aged 10 Years of Age and Older with HeFH:
+Recommended starting dosage is 10 mg once daily; dosage range is 10 to
+20 mg once daily (2.3).
+• Pediatric Patients Aged 10 Years of Age and Older with HoFH:
+Recommended starting dosage is 10 to 20 mg once daily; dosage range is
+10 to 80 mg once daily (2.4).
+• See full prescribing information for LIPITOR dosage modifications due to
+drug interactions (2.5).
+---------------------DOSAGE FORMS AND STRENGTHS---------------------Tablets: 10 mg; 20 mg; 40 mg; 80 mg of atorvastatin (3).
+-------------------------------CONTRAINDICATIONS----------------------------• Acute liver failure or decompensated cirrhosis (4).
+FULL PRESCRIBING INFORMATION: CONTENTS*
+1
+INDICATIONS AND USAGE
+2
+DOSAGE AND ADMINISTRATION
+2.1
+Important Dosage Information
+2.2
+Recommended Dosage in Adult Patients
+2.3
+Recommended Dosage in Pediatric Patients 10 Years of
+Age and Older with HeFH
+2.4
+Recommended Dosage in Pediatric Patients 10 Years of
+Age and Older with HoFH
+2.5
+Dosage Modifications Due to Drug Interactions
+3
+DOSAGE FORMS AND STRENGTHS
+4
+CONTRAINDICATIONS
+5
+WARNINGS AND PRECAUTIONS
+5.1
+Myopathy and Rhabdomyolysis
+5.2
+Immune-Mediated Necrotizing Myopathy
+5.3
+Hepatic Dysfunction
+5.4
+Increases in HbA1c and Fasting Serum Glucose Levels
+5.5
+Increased Risk of Hemorrhagic Stroke in Patients on
+LIPITOR 80 mg with Recent Hemorrhagic Stroke
+6
+ADVERSE REACTIONS
+6.1
+Clinical Trials Experience
+6.2
+Postmarketing Experience
+
+Reference ID: 5357362
+
+• Hypersensitivity to atorvastatin or any excipient in LIPITOR (4).
+----------------------WARNINGS AND PRECAUTIONS-----------------------• Myopathy and Rhabdomyolysis: Risk factors include age 65 years or
+greater, uncontrolled hypothyroidism, renal impairment, concomitant use
+with certain other drugs, and higher LIPITOR dosage. Discontinue
+LIPITOR if markedly elevated CK levels occur or myopathy is diagnosed
+or suspected. Temporarily discontinue LIPITOR in patients experiencing
+an acute or serious condition at high risk of developing renal failure
+secondary to rhabdomyolysis. Inform patients of the risk of myopathy and
+rhabdomyolysis when starting or increasing LIPITOR dosage. Instruct
+patients to promptly report unexplained muscle pain, tenderness, or
+weakness, particularly if accompanied by malaise or fever (2.5, 5.1, 7.1,
+8.5, 8.6).
+• Immune-Mediated Necrotizing Myopathy (IMNM): Rare reports of IMNM,
+an autoimmune myopathy, have been reported with statin use. Discontinue
+LIPITOR if IMNM is suspected (5.2).
+• Hepatic Dysfunction: Increases in serum transaminases have occurred,
+some persistent. Rare reports of fatal and non-fatal hepatic failure have
+occurred. Consider testing liver enzymes before initiating therapy and as
+clinically indicated thereafter. If serious hepatic injury with clinical
+symptoms and/or hyperbilirubinemia or jaundice occurs, promptly
+discontinue LIPITOR (5.3).
+------------------------------ADVERSE REACTIONS------------------------------Most common adverse reactions (incidence ≥5%) are nasopharyngitis,
+arthralgia, diarrhea, pain in extremity, and urinary tract infection (6.1).
+To report SUSPECTED ADVERSE REACTIONS, contact Viatris at 1877-446-3679 (1-877-4-INFO-RX) or FDA at 1-800-FDA-1088 or
+www.fda.gov/medwatch.
+------------------------------DRUG INTERACTIONS------------------------------• See full prescribing information for details regarding concomitant use of
+LIPITOR with other drugs or grapefruit juice that increase the risk of
+myopathy and rhabdomyolysis (2.5, 7.1).
+• Rifampin: May reduce atorvastatin plasma concentrations. Administer
+simultaneously with LIPITOR (7.2).
+• Oral Contraceptives: May increase plasma levels of norethindrone and
+ethinyl estradiol; consider this effect when selecting an oral contraceptive
+(7.3).
+• Digoxin: May increase digoxin plasma levels; monitor patients
+appropriately (7.3).
+-----------------------USE IN SPECIFIC POPULATIONS-----------------------• Pregnancy: May cause fetal harm. (8.1).
+• Lactation: Breastfeeding not recommended during treatment with
+LIPITOR (8.2).
+See 17 for PATIENT COUNSELING INFORMATION and FDAapproved patient labeling.
+Revised: 4/2024
+
+7
+
+8
+
+10
+11
+12
+
+13
+14
+
+DRUG INTERACTIONS
+7.1
+Drug Interactions that may Increase the Risk of
+Myopathy and Rhabdomyolysis with LIPITOR
+7.2
+Drug Interactions that may Decrease Exposure to
+LIPITOR
+7.3
+LIPITOR Effects on Other Drugs
+USE IN SPECIFIC POPULATIONS
+8.1
+Pregnancy
+8.2
+Lactation
+8.4
+Pediatric Use
+8.5
+Geriatric Use
+8.6
+Renal Impairment
+8.7
+Hepatic Impairment
+OVERDOSAGE
+DESCRIPTION
+CLINICAL PHARMACOLOGY
+12.1
+Mechanism of Action
+12.2
+Pharmacodynamics
+12.3
+Pharmacokinetics
+NONCLINICAL TOXICOLOGY
+13.1
+Carcinogenesis, Mutagenesis, Impairment of Fertility
+CLINICAL STUDIES
+
+

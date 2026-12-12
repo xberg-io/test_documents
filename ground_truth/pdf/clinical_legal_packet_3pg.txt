@@ -1,0 +1,828 @@
+This label may not be the latest approved by FDA.
+For current labeling information, please visit https://www.fda.gov/drugsatfda
+HIGHLIGHTS OF PRESCRIBING INFORMATION
+These highlights do not include all the information needed to use
+LIPITOR safely and effectively. See full prescribing information for
+LIPITOR.
+LIPITOR® (atorvastatin calcium) tablets, for oral use
+Initial U.S. Approval: 1996
+----------------------------INDICATIONS AND USAGE--------------------------LIPITOR is an HMG-CoA reductase inhibitor (statin) indicated (1):
+• To reduce the risk of:
+o Myocardial infarction (MI), stroke, revascularization procedures, and
+angina in adults with multiple risk factors for coronary heart disease
+(CHD) but without clinically evident CHD.
+o MI and stroke in adults with type 2 diabetes mellitus with multiple risk
+factors for CHD but without clinically evident CHD.
+o Non-fatal MI, fatal and non-fatal stroke, revascularization procedures,
+hospitalization for congestive heart failure, and angina in adults with
+clinically evident CHD.
+• As an adjunct to diet to reduce low-density lipoprotein (LDL-C) in:
+o Adults with primary hyperlipidemia.
+o Adults and pediatric patients aged 10 years and older with heterozygous
+familial hypercholesterolemia (HeFH).
+• As an adjunct to other LDL-C-lowering therapies to reduce LDL-C in
+adults and pediatric patients aged 10 years and older with homozygous
+familial hypercholesterolemia.
+• As an adjunct to diet for the treatment of adults with:
+o Primary dysbetalipoproteinemia.
+o Hypertriglyceridemia.
+----------------------DOSAGE AND ADMINISTRATION----------------------• Take orally once daily with or without food (2.1).
+• Assess LDL-C when clinically appropriate, as early as 4 weeks after
+initiating LIPITOR, and adjust dosage if necessary (2.1).
+• Adults (2.2):
+o Recommended starting dosage is 10 or 20 mg once daily; dosage range
+is 10 mg to 80 mg once daily.
+o Patients requiring LDL-C reduction >45% may start at 40 mg once
+daily.
+• Pediatric Patients Aged 10 Years of Age and Older with HeFH:
+Recommended starting dosage is 10 mg once daily; dosage range is 10 to
+20 mg once daily (2.3).
+• Pediatric Patients Aged 10 Years of Age and Older with HoFH:
+Recommended starting dosage is 10 to 20 mg once daily; dosage range is
+10 to 80 mg once daily (2.4).
+• See full prescribing information for LIPITOR dosage modifications due to
+drug interactions (2.5).
+---------------------DOSAGE FORMS AND STRENGTHS---------------------Tablets: 10 mg; 20 mg; 40 mg; 80 mg of atorvastatin (3).
+-------------------------------CONTRAINDICATIONS----------------------------• Acute liver failure or decompensated cirrhosis (4).
+FULL PRESCRIBING INFORMATION: CONTENTS*
+1
+INDICATIONS AND USAGE
+2
+DOSAGE AND ADMINISTRATION
+2.1
+Important Dosage Information
+2.2
+Recommended Dosage in Adult Patients
+2.3
+Recommended Dosage in Pediatric Patients 10 Years of
+Age and Older with HeFH
+2.4
+Recommended Dosage in Pediatric Patients 10 Years of
+Age and Older with HoFH
+2.5
+Dosage Modifications Due to Drug Interactions
+3
+DOSAGE FORMS AND STRENGTHS
+4
+CONTRAINDICATIONS
+5
+WARNINGS AND PRECAUTIONS
+5.1
+Myopathy and Rhabdomyolysis
+5.2
+Immune-Mediated Necrotizing Myopathy
+5.3
+Hepatic Dysfunction
+5.4
+Increases in HbA1c and Fasting Serum Glucose Levels
+5.5
+Increased Risk of Hemorrhagic Stroke in Patients on
+LIPITOR 80 mg with Recent Hemorrhagic Stroke
+6
+ADVERSE REACTIONS
+6.1
+Clinical Trials Experience
+6.2
+Postmarketing Experience
+
+Reference ID: 5357362
+
+• Hypersensitivity to atorvastatin or any excipient in LIPITOR (4).
+----------------------WARNINGS AND PRECAUTIONS-----------------------• Myopathy and Rhabdomyolysis: Risk factors include age 65 years or
+greater, uncontrolled hypothyroidism, renal impairment, concomitant use
+with certain other drugs, and higher LIPITOR dosage. Discontinue
+LIPITOR if markedly elevated CK levels occur or myopathy is diagnosed
+or suspected. Temporarily discontinue LIPITOR in patients experiencing
+an acute or serious condition at high risk of developing renal failure
+secondary to rhabdomyolysis. Inform patients of the risk of myopathy and
+rhabdomyolysis when starting or increasing LIPITOR dosage. Instruct
+patients to promptly report unexplained muscle pain, tenderness, or
+weakness, particularly if accompanied by malaise or fever (2.5, 5.1, 7.1,
+8.5, 8.6).
+• Immune-Mediated Necrotizing Myopathy (IMNM): Rare reports of IMNM,
+an autoimmune myopathy, have been reported with statin use. Discontinue
+LIPITOR if IMNM is suspected (5.2).
+• Hepatic Dysfunction: Increases in serum transaminases have occurred,
+some persistent. Rare reports of fatal and non-fatal hepatic failure have
+occurred. Consider testing liver enzymes before initiating therapy and as
+clinically indicated thereafter. If serious hepatic injury with clinical
+symptoms and/or hyperbilirubinemia or jaundice occurs, promptly
+discontinue LIPITOR (5.3).
+------------------------------ADVERSE REACTIONS------------------------------Most common adverse reactions (incidence ≥5%) are nasopharyngitis,
+arthralgia, diarrhea, pain in extremity, and urinary tract infection (6.1).
+To report SUSPECTED ADVERSE REACTIONS, contact Viatris at 1877-446-3679 (1-877-4-INFO-RX) or FDA at 1-800-FDA-1088 or
+www.fda.gov/medwatch.
+------------------------------DRUG INTERACTIONS------------------------------• See full prescribing information for details regarding concomitant use of
+LIPITOR with other drugs or grapefruit juice that increase the risk of
+myopathy and rhabdomyolysis (2.5, 7.1).
+• Rifampin: May reduce atorvastatin plasma concentrations. Administer
+simultaneously with LIPITOR (7.2).
+• Oral Contraceptives: May increase plasma levels of norethindrone and
+ethinyl estradiol; consider this effect when selecting an oral contraceptive
+(7.3).
+• Digoxin: May increase digoxin plasma levels; monitor patients
+appropriately (7.3).
+-----------------------USE IN SPECIFIC POPULATIONS-----------------------• Pregnancy: May cause fetal harm. (8.1).
+• Lactation: Breastfeeding not recommended during treatment with
+LIPITOR (8.2).
+See 17 for PATIENT COUNSELING INFORMATION and FDAapproved patient labeling.
+Revised: 4/2024
+
+7
+
+8
+
+10
+11
+12
+
+13
+14
+
+DRUG INTERACTIONS
+7.1
+Drug Interactions that may Increase the Risk of
+Myopathy and Rhabdomyolysis with LIPITOR
+7.2
+Drug Interactions that may Decrease Exposure to
+LIPITOR
+7.3
+LIPITOR Effects on Other Drugs
+USE IN SPECIFIC POPULATIONS
+8.1
+Pregnancy
+8.2
+Lactation
+8.4
+Pediatric Use
+8.5
+Geriatric Use
+8.6
+Renal Impairment
+8.7
+Hepatic Impairment
+OVERDOSAGE
+DESCRIPTION
+CLINICAL PHARMACOLOGY
+12.1
+Mechanism of Action
+12.2
+Pharmacodynamics
+12.3
+Pharmacokinetics
+NONCLINICAL TOXICOLOGY
+13.1
+Carcinogenesis, Mutagenesis, Impairment of Fertility
+CLINICAL STUDIES
+
+PUBLIC LAW 115–184—JUNE 15, 2018
+
+132 STAT. 1483
+
+Public Law 115–184
+115th Congress
+An Act
+To amend title 38, United States Code, to provide outer burial receptacles for
+remains buried in National Parks, and for other purposes.
+
+Be it enacted by the Senate and House of Representatives of
+the United States of America in Congress assembled,
+SECTION 1. SHORT TITLE.
+
+This Act may be cited as the ‘‘Veterans Cemetery Benefit
+Correction Act’’.
+
+June 15, 2018
+[H.R. 4910]
+Veterans
+Cemetery Benefit
+Correction Act.
+38 USC 101 note.
+
+SEC. 2. PROVISION OF OUTER BURIAL RECEPTACLES FOR REMAINS
+BURIED IN NATIONAL PARKS.
+
+Section 2306(e) of title 38, United States Code, is amended—
+(1) in paragraph (1)—
+(A) by inserting ‘‘(A)’’ before ‘‘The Secretary of Veterans’’;
+(B) in subparagraph (A), as designated by subparagraph (A) of this paragraph, by striking ‘‘The Secretary
+of the Army’’ and inserting the following:
+‘‘(B) The Secretary of the Army’’; and
+(C) by adding at the end the following new subparagraph:
+‘‘(C) The Secretary of the Interior shall provide an outer burial
+receptacle for each such a grave in an open national cemetery
+administered by the National Park Service.’’;
+(2) in paragraph (2)—
+(A) by striking ‘‘or in the Arlington National Cemetery’’
+and inserting ‘‘, in the Arlington National Cemetery, or
+in a national cemetery administered by the National Park
+Service’’; and
+(B) by striking ‘‘or Secretary of the Army’’ and inserting
+‘‘, the Secretary of the Army, or the Secretary of the
+Interior’’;
+(3) in paragraph (3)(B)(ii), by striking ‘‘or, with respect
+to Arlington National Cemetery, the Secretary of the Army’’
+and inserting ‘‘or the Secretary of the Army with respect to
+Arlington National Cemetery or the Secretary of the Interior
+with respect to a national cemetery administered by the
+National Park Service’’; and
+(4) in paragraph (4), by striking ‘‘or, with respect to
+Arlington National Cemetery, the Secretary of the Army’’ and
+inserting ‘‘or the Secretary of the Army with respect to
+Arlington National Cemetery or the Secretary of the Interior
+
+VerDate Sep 11 2014
+
+05:20 Nov 27, 2018
+
+Jkt 079139
+
+PO 00184
+
+Frm 00001
+
+Fmt 6580
+
+Sfmt 6581
+
+E:\PUBLAW\PUBL184.115
+
+PUBL184
+
+Form
+
+1040 U.S. Individual Income Tax Return 2026
+Department of the Treasury—Internal Revenue Service
+
+For the year Jan. 1–Dec. 31, 2026, or other tax year beginning
+Filed pursuant to section 301.9100-2
+
+OMB No. 1545-0074
+
+IRS Use Only—Do not write or staple in this space.
+
+, 2026, ending
+
+, 20
+
+Combat zone
+
+See separate instructions.
+
+Deceased MM / DD / YYYY Spouse MM / DD / YYYY
+
+Other
+Your first name and middle initial
+
+Last name
+
+Your social security number
+
+If a joint return, spouse’s first name and middle initial
+
+Last name
+
+Spouse’s social security number
+
+Home address (number and street). If you have a P.O. box, see instructions.
+City, town, or post office. If you have a foreign address, also complete spaces below.
+Foreign country name
+
+Presidential Election Campaign
+
+ZIP code
+Foreign postal code
+
+Check here if you, or your spouse
+if filing jointly, want $3 to go to
+this fund. Checking a box below
+will not change your tax or refund.
+You
+Spouse
+
+Married filing jointly (even if only one had income)
+
+Head of household (HOH)
+
+Check only
+one box.
+
+State
+
+Foreign province/state/county
+
+Single
+
+Filing Status
+
+Check here if your main home, and your
+spouse’s if filing a joint return, was in
+the U.S. for more than half of 2026.
+
+Apt. no.
+
+Qualifying surviving spouse (QSS)
+
+Married filing separately (MFS). Enter
+spouse’s SSN above and full name here:
+If you checked the HOH or QSS box, enter the child’s name
+if the qualifying person is a child but not your dependent:
+
+}
+
+If treating a nonresident alien or dual-status alien spouse as a U.S. resident for the
+Other
+and enter their name (attach statement if required):
+Information entire tax year, check the box
+(see instructions) At any time during 2026, did you: (a) receive (as a reward, award, or payment for property or services); or (b) sell, exchange, or otherwise
+dispose of a digital asset (or a financial interest in a digital asset)? . . . . . . . . . . . . . . . . . .
+
+Yes
+
+No
+
+At the time you file your return, are you, and your spouse if filing jointly, a U.S. citizen, U.S. national, or an alien lawfully authorized to work in the U.S.? (see
+Yes
+No
+Spouse:
+Yes
+No
+instructions) You:
+
+Dependents
+
+Dependent 1
+
+Dependent 2
+
+Dependent 3
+
+Dependent 4
+
+(see instructions) (1) First name
+
+If more
+than four
+dependents,
+see instructions
+and check
+here . .
+
+(2) Last name
+(3) SSN
+(4) Relationship
+(5) Check if lived
+with you more
+than half of 2026
+(6) Check if
+(7) Credits
+
+(a)
+
+(a)
+
+Yes
+
+(b)
+And in the U.S.
+Full-time
+Permanently
+student
+and totally
+disabled
+Child tax
+Credit for
+credit
+other
+dependents
+
+(a)
+
+Yes
+
+(b)
+And in the U.S.
+Full-time
+Permanently
+student
+and totally
+disabled
+Child tax
+Credit for
+credit
+other
+dependents
+
+(a)
+
+Yes
+
+(b)
+And in the U.S.
+Full-time
+Permanently
+student
+and totally
+disabled
+Child tax
+Credit for
+credit
+other
+dependents
+
+Yes
+
+(b)
+And in the U.S.
+Full-time
+Permanently
+student
+and totally
+disabled
+Child tax
+Credit for
+credit
+other
+dependents
+
+Check if your filing status is MFS or HOH and you lived apart from your spouse for the last 6 months of 2026, or you are legally separated according to your state
+law under a written separation agreement or a decree of separate maintenance and you did not live in the same household as your spouse at the end of 2026.
+
+Income
+Attach Form(s)
+W-2 here. Also
+attach Forms
+W-2G and
+1099-R if tax
+was withheld.
+If you did not
+get a Form
+W-2, see
+instructions.
+
+Attach Sch. B
+if required.
+
+1a
+1b
+
+Total amount from Form(s) W-2, box 1 (see instructions) .
+Household employee wages not reported on Form(s) W-2 .
+
+.
+.
+
+.
+.
+
+.
+.
+
+.
+.
+
+.
+.
+
+.
+.
+
+.
+.
+
+.
+.
+
+1a
+1b
+
+1c
+1d
+1e
+
+Tip income not reported on line 1a (see instructions) . . . . . . .
+Medicaid waiver payments not reported on Form(s) W-2 (see instructions) .
+Taxable dependent care benefits from Form 2441, line 26
+. . . . .
+
+.
+.
+.
+
+.
+.
+.
+
+.
+.
+.
+
+.
+.
+.
+
+.
+.
+.
+
+.
+.
+.
+
+.
+.
+.
+
+1c
+1d
+1e
+
+1f
+1g
+1h
+
+Employer-provided adoption benefits from Form 8839, line 31
+.
+Wages from Form 8919, line 6 . . . . . . . . . . .
+Other earned income (see instructions). Enter type and amount:
+
+.
+.
+
+.
+.
+
+.
+.
+
+.
+.
+
+.
+.
+
+.
+.
+
+.
+.
+
+.
+.
+
+1f
+1g
+1h
+
+1i
+1z
+2a
+
+Nontaxable combat pay election (see instructions) .
+Add lines 1a through 1h
+. . . . . . . .
+Tax-exempt interest . . .
+2a
+
+. .
+1i
+. . . . . .
+Taxable interest
+
+.
+.
+
+.
+.
+
+.
+.
+
+.
+.
+
+1z
+2b
+
+3a
+3c
+4a
+
+Qualified dividends . . .
+3a
+Check if your child’s dividends are included in
+IRA distributions . . . .
+4a
+
+Ordinary dividends .
+Line 3b
+Taxable amount . .
+
+.
+
+.
+
+.
+
+3b
+
+.
+
+.
+
+.
+
+4b
+
+4c
+5a
+5c
+
+Check if (see instructions)
+Pensions and annuities .
+Check if (see instructions)
+
+.
+
+.
+
+.
+
+5b
+
+6a
+6c
+6d
+
+Social security benefits . .
+6a
+6b Taxable amount . . . . .
+If you elect to use the lump-sum election method, check here (see instructions) . . . . .
+If you are married filing separately and lived apart from your spouse the entire year (see inst.), check here
+
+6b
+
+7a
+7b
+8
+
+Capital gain or (loss). Attach Schedule D if required
+. . . . . . . . .
+Check if:
+Schedule D not required
+Includes child’s capital gain or (loss)
+Additional income from Schedule 1, line 10 . . . . . . . . . . . .
+
+.
+
+.
+
+.
+
+.
+
+.
+
+7a
+
+.
+
+.
+
+.
+
+.
+
+.
+
+8
+
+9
+10
+11a
+
+Add lines 1z, 2b, 3b, 4b, 5b, 6b, 7a, and 8. This is your total income
+Adjustments to income from Schedule 1, line 26
+. . . . . .
+Subtract line 10 from line 9. This is your adjusted gross income
+.
+
+.
+.
+.
+
+.
+.
+.
+
+.
+.
+.
+
+.
+.
+.
+
+.
+.
+.
+
+9
+10
+11a
+
+.
+.
+.
+
+.
+
+. .
+5a
+. . .
+
+.
+.
+
+.
+.
+
+.
+.
+
+.
+.
+
+.
+.
+
+.
+.
+
+.
+.
+2b
+3b
+
+1
+
+Line 3a
+Rollover
+
+2
+4b
+
+.
+
+.
+
+1
+
+.
+
+.
+
+1
+
+.
+.
+
+.
+.
+
+.
+.
+
+2
+
+QCD 3
+5b Taxable amount .
+Rollover
+2
+PSO 3
+
+For Disclosure, Privacy Act, and Paperwork Reduction Act Notice, see separate instructions.
+
+.
+.
+.
+
+.
+.
+.
+
+.
+.
+.
+
+.
+.
+.
+
+.
+
+Cat. No. 11320B
+
+Form 1040 (2026) Created 11/17/26
+
+

@@ -1,0 +1,22 @@
+LONE STAR HEALTH PLAN - EXPLANATION OF BENEFITS (SYNTHETIC
+PHI TEST)
+Claim #: CLM-2026-991042 | Statement Date: 2026-12-04 | HIPAA Zero-Retention Test
+Fixture
+Patient: Jane A. Doe (SYNTHETIC) | Member ID: LSH-00491822 | Provider: Austin Orthopedic
+Specialists
+
+SERVICE LINE ADJUDICATION
+CPT 99214 Office Visit Est. Moderate | Billed: $285.00 | Allowed: $172.00 | Plan
+Paid: $137.60 | Patient: $34.40
+CPT 73721 MRI Lower Extremity w/o Dye | Billed: $1,840.00| Allowed: $890.00 | Plan
+Paid: $712.00 | Patient: $178.00
+CPT 97110 Therapeutic Exercises (2u) | Billed: $190.00 | Allowed: $118.00 | Plan
+Paid: $94.40 | Patient: $23.60
+Total Billed : $2,315.00
+Total Allowed : $1,180.00
+Total Plan Paid : $944.00
+Patient Responsibility: $236.00
+
+VeriScan Cryptographically Verified Document | Page 1 of 1
+
+

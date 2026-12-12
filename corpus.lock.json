@@ -601,6 +601,18 @@
       "sha256": "d4286aded62c52b4f25a5a73111e25a30ad87bc757d84efd9e06f707e866fd2f",
       "size": 305401
     },
+    "images/evalmatch_danfe_brazil_nfe_photo.jpg": {
+      "sha256": "3aa1f3b12bf59ad2fb8f78e1a4b518a830af46e1b904d72e3d461fe8f45c4544",
+      "size": 173546
+    },
+    "images/evalmatch_northstar_scanned_receipt.png": {
+      "sha256": "753a69d31fccf5c8b1ee78a5d3e9d039527a9aec2d1d8fdea810b9e46aa301ff",
+      "size": 74294
+    },
+    "images/evalmatch_scanned_site_memo.png": {
+      "sha256": "23e882f69db7020a2d3ae4bc468face562a407e794f31528b9a55b6c4296dd27",
+      "size": 56546
+    },
     "images/example.jpg": {
       "sha256": "8a9d04b92d0de5836c59ede8ae421235488e4031e893e07b1fe7e4b78f6a9901",
       "size": 32764
@@ -1620,6 +1632,102 @@
     "pdf/eurlex/eurlex_reg2024_737_sv.pdf": {
       "sha256": "334986d234f68e199327bb92b2e0c1bf7749ece7ca1475db21233c746a382fd2",
       "size": 457838
+    },
+    "pdf/evalmatch/apex_concrete_pay_app.pdf": {
+      "sha256": "60f9b63e6bbeb9db55af0a8e90780e306eec98e39f01f56dac0245ddec70fdd4",
+      "size": 1485
+    },
+    "pdf/evalmatch/arxiv_attention_p1.pdf": {
+      "sha256": "70a97cdc4f31385797f1a208952e80a5da84d559bc21918b3d4feb165c063169",
+      "size": 2170861
+    },
+    "pdf/evalmatch/austin_planning_458517.pdf": {
+      "sha256": "2e99111f5f54c0626756624b543d2fc592574ae8ec87d0298b4f0b9bc2fa1bf3",
+      "size": 908394
+    },
+    "pdf/evalmatch/burnet_commercial_rent_roll.pdf": {
+      "sha256": "e1e1fbb123e3e82d85bfb927b6239562af1bb204c02b894cdef85c81f1c8d6cd",
+      "size": 1430
+    },
+    "pdf/evalmatch/clinical_legal_packet_3pg.pdf": {
+      "sha256": "4ad8036fd722670b1e4c975f103b13207b3e92df76ae2a1985ac103c7f11310c",
+      "size": 1832865
+    },
+    "pdf/evalmatch/danfe_brazil_nfe_digital.pdf": {
+      "sha256": "c639e0ad2a0486d83f628ff46ed74a4351fa4658ba3bd0e8173eec200a91a5f6",
+      "size": 5229
+    },
+    "pdf/evalmatch/fda_lipitor_label_p1.pdf": {
+      "sha256": "93588ba52208a71c5f617908a1265a821b2c94b87a7abba3ad13570785ac5a2d",
+      "size": 1384558
+    },
+    "pdf/evalmatch/irs_f1040_2026_p1.pdf": {
+      "sha256": "134fca1b4e818446c829d7c95d2e09fa19a7b81bca4d8febef0f32a7593805a6",
+      "size": 520684
+    },
+    "pdf/evalmatch/lone_star_bank_statement.pdf": {
+      "sha256": "b02ee48b465f5ecaf3b4d15e7774a8770d239a49f3877cd47a75e3919219c227",
+      "size": 1653
+    },
+    "pdf/evalmatch/meridian_balance_sheet.pdf": {
+      "sha256": "da6d052552bf4b8edfad4faba747fd6a883a008bb52fe8031ab143470d663797",
+      "size": 1472
+    },
+    "pdf/evalmatch/mixed_ap_packet_3pg.pdf": {
+      "sha256": "30541834b9fbb6c7026b6b42421640fd3f9e64983948e217d0bf866f6bae71c5",
+      "size": 4812
+    },
+    "pdf/evalmatch/nigeria_ember_wallet_statement_17pg.pdf": {
+      "sha256": "9e84d1267c7ff967045c85361b8092e4cf444b861932e80428299256d4dbe614",
+      "size": 126678
+    },
+    "pdf/evalmatch/nigeria_harmattan_bank_statement_drcr.pdf": {
+      "sha256": "05c8079e5949e23edc4ef07d364217b751dd42ccca7a73c6d99473ea53406e5d",
+      "size": 23225
+    },
+    "pdf/evalmatch/northstar_decimal_invoice.pdf": {
+      "sha256": "00876ea54bada61420e054d234dcf6267231a3afc646a76901ddc83c0950ff64",
+      "size": 1618
+    },
+    "pdf/evalmatch/quarterly_saas_kpi_report.pdf": {
+      "sha256": "d009387165a04ae0edfaf24a03047439a4d8ed88b9e2418135a1ef0887081427",
+      "size": 1494
+    },
+    "pdf/evalmatch/sample_commercial_invoice.pdf": {
+      "sha256": "040343167c26819041e2cb0312f7daf6537ac7ce61c507b7ed303f87bb436c50",
+      "size": 2375
+    },
+    "pdf/evalmatch/scanned_lease_agreement.pdf": {
+      "sha256": "81672012507978f43016a49903ec2ca66cf071ab7aed871c4d9efb5ac040c162",
+      "size": 86783
+    },
+    "pdf/evalmatch/scanned_lease_rotated_180.pdf": {
+      "sha256": "759cc4edb98fee88e7013e6b633860ae20be5852a28c014f5b2e6fa3a13dfddb",
+      "size": 122971
+    },
+    "pdf/evalmatch/synthetic_cms1500_claim_hipaa.pdf": {
+      "sha256": "eef8a3a4c429b2125f144e599db368bfb35476082edc3911c0ce4e24473419e2",
+      "size": 2353
+    },
+    "pdf/evalmatch/synthetic_ehr_fax_packet_hipaa.pdf": {
+      "sha256": "94916396b89959d6f05160fd20dbe0cacad9db9d86fa98e5ae7b2017470762be",
+      "size": 4987
+    },
+    "pdf/evalmatch/synthetic_medical_eob_hipaa.pdf": {
+      "sha256": "31dfc20b462f6f81f9559fbf7e8a33b1a8484695cb72c3aa2e6879f770e48c7b",
+      "size": 2545
+    },
+    "pdf/evalmatch/technical_benchmark_abstract.pdf": {
+      "sha256": "464fadc9ffcf7baa9894e7f143ab645eba4c5ed72e6dfa017b1ef7e131cada00",
+      "size": 1294
+    },
+    "pdf/evalmatch/texas_freight_bol.pdf": {
+      "sha256": "0ac3c35010a7d70e7441442e0e95e48515aa5739b7b070339287c688d5e08ce8",
+      "size": 1501
+    },
+    "pdf/evalmatch/us_plaw_115_184_p1.pdf": {
+      "sha256": "ab800fc41d0a978f7a7d6e12fce6d8b0143718bf57ae5fedadc79d2ea2739329",
+      "size": 186802
     },
     "pdf/fake_memo.pdf": {
       "sha256": "f54e68281e2018cc3200626aa3cc970c63b4ff2f3afb89a4204207a66f5a2aeb",
