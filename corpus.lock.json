@@ -3429,6 +3429,10 @@
       "sha256": "20d44db08659040010c1f0c38558f559370c69d967536f2808640f7beb6636c9",
       "size": 280710
     },
+    "pdf/regression_pages/synthetic-low-confidence-retry-3667.pdf": {
+      "sha256": "d53b7155ee02043ec0518a062ed7e8f75a87f464342ea8d356631fdbb4273535",
+      "size": 423189
+    },
     "pdf/regression_pages/synthetic-section-sign-3692-page-number.pdf": {
       "sha256": "18262f6bbad12d1865dc53555b14f6e0da29620614670ff174dd1bec1dc5a9e3",
       "size": 2140
