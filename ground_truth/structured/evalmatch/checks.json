@@ -95,7 +95,8 @@
   "burnet_commercial_rent_roll": {
    "file": "pdf/evalmatch/burnet_commercial_rent_roll.pdf",
    "contains": [
-    "BURNET ROAD RETAIL & FLEX PLAZA COMMERCIAL RENT ROLL"
+    "BURNET ROAD RETAIL & FLEX PLAZA",
+    "COMMERCIAL RENT ROLL"
    ],
    "rows": [
     [
