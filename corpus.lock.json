@@ -3465,6 +3465,14 @@
       "sha256": "c91ec73eda764b09503d08136f047cc90508121e6a351baab492bd560d519918",
       "size": 1097
     },
+    "pdf/regression_pages/synthetic-unclosed-dict-4150.pdf": {
+      "sha256": "2acbd225e0e7b573303ad099e89542085f752bac7ba348c1d5294fdf261f1203",
+      "size": 8532
+    },
+    "pdf/regression_pages/synthetic-unclosed-hex-4150.pdf": {
+      "sha256": "b8933670eb533ef43ccf2c94c9664c768a95fee492fe116f23f4ee252c8b9ffc",
+      "size": 8516
+    },
     "pdf/regression_pages/treasury-frusg-fy2025-p111.pdf": {
       "sha256": "0bc8876904ee9f37fb35de0c65a83dcf3265a92643d0fe25e1676db50e126cf4",
       "size": 197976
