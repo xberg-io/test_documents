@@ -3429,9 +3429,29 @@
       "sha256": "20d44db08659040010c1f0c38558f559370c69d967536f2808640f7beb6636c9",
       "size": 280710
     },
+    "pdf/regression_pages/synthetic-display-math-escapes-3705.pdf": {
+      "sha256": "b9a696c0c4d464443f2a7f20e974d45e7c5f9b56385b23e3e07718c76a191ab1",
+      "size": 1776
+    },
     "pdf/regression_pages/synthetic-low-confidence-retry-3667.pdf": {
       "sha256": "cae2e47c53d839d977e5a7750d8bc04cdd95be2cd5faa71f717e9d2aaa693b03",
       "size": 3724946
+    },
+    "pdf/regression_pages/synthetic-math-bracket-boundary-3686.pdf": {
+      "sha256": "58206c1ebf6c6396736a8957b918cac58bfd601decb6184d9cbccb8c4f15ba8c",
+      "size": 2123
+    },
+    "pdf/regression_pages/synthetic-outlined-table-form-header-3665.pdf": {
+      "sha256": "9206d9db5f155eeedb1991fe87f7f3df5dfbb9d85654e069cdb3153e8c4b4675",
+      "size": 1302943
+    },
+    "pdf/regression_pages/synthetic-quarter-page-line-3688.pdf": {
+      "sha256": "6f41dde6d7ddfc6b7dfad0e136aec6d4c824744fbfd7990b46ee6863547484b7",
+      "size": 20045
+    },
+    "pdf/regression_pages/synthetic-rotated-words-3668.pdf": {
+      "sha256": "05fc0be64a8de38042c94ab4c87caedf41576b40c24a66f2595d99814cae8aed",
+      "size": 12855
     },
     "pdf/regression_pages/synthetic-section-sign-3692-page-number.pdf": {
       "sha256": "18262f6bbad12d1865dc53555b14f6e0da29620614670ff174dd1bec1dc5a9e3",
@@ -3465,6 +3485,10 @@
       "sha256": "c91ec73eda764b09503d08136f047cc90508121e6a351baab492bd560d519918",
       "size": 1097
     },
+    "pdf/regression_pages/synthetic-symbol-bracket-pieces-3685.pdf": {
+      "sha256": "40c83f57352242d8f47f07cf1cfcb2b96a0d3e154d799045c5fb1f04d4501dd4",
+      "size": 1232
+    },
     "pdf/regression_pages/synthetic-unclosed-dict-4150.pdf": {
       "sha256": "2acbd225e0e7b573303ad099e89542085f752bac7ba348c1d5294fdf261f1203",
       "size": 8532
@@ -3472,6 +3496,14 @@
     "pdf/regression_pages/synthetic-unclosed-hex-4150.pdf": {
       "sha256": "b8933670eb533ef43ccf2c94c9664c768a95fee492fe116f23f4ee252c8b9ffc",
       "size": 8516
+    },
+    "pdf/regression_pages/synthetic-unruled-two-row-table-3682.pdf": {
+      "sha256": "462111b11fdb62cfe0b7dbb1a1e3ee49d8ca4ca48691cd85dedd9817089c5a8d",
+      "size": 1036
+    },
+    "pdf/regression_pages/synthetic-xobject-noise-thresholds-3691.pdf": {
+      "sha256": "b8e7104ef4ea687d41bbc331a4d3725cfe80031ff58b7b8d887e7105193a8a8f",
+      "size": 3724961
     },
     "pdf/regression_pages/treasury-frusg-fy2025-p111.pdf": {
       "sha256": "0bc8876904ee9f37fb35de0c65a83dcf3265a92643d0fe25e1676db50e126cf4",
