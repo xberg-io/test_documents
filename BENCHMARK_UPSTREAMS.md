@@ -4,11 +4,11 @@
 for 2,475 upstream files. It contains no PDF, HTML oracle, raw test, or derived ground-truth content.
 It is a separate acquisition descriptor, not `corpus.lock.json` or a change to the curated corpus.
 
-| Namespace | Dataset revision | PDFs | Original JSONL files | Raw rows |
-|---|---|---:|---:|---:|
-| `parsebench-tables` | `llamaindex/ParseBench@2805a1d940f95a203e0ae4b88be9934f7765b3fc` | 503 | 1 | 503 |
-| `olmocr-issue2331` | `allenai/olmOCR-bench@54a96a6fb6a2bd3b297e59869491db4d3625b711` | 984 | 5 | 5,113 |
-| `omnidocbench-v1` | `opendatalab/OmniDocBench@aa1ee96d106dbe53d0ae59474d75c6e6d9b53fec` (PDFs at `f5f559bddf50e36f7f9899d842d0006f13ce8afc`) | 981 | 1 JSON | 1,651 pages |
+| Namespace           | Dataset revision                                                                                                         | PDFs | Original JSONL files |    Raw rows |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------ | ---: | -------------------: | ----------: |
+| `parsebench-tables` | `llamaindex/ParseBench@2805a1d940f95a203e0ae4b88be9934f7765b3fc`                                                         |  503 |                    1 |         503 |
+| `olmocr-issue2331`  | `allenai/olmOCR-bench@54a96a6fb6a2bd3b297e59869491db4d3625b711`                                                          |  984 |                    5 |       5,113 |
+| `omnidocbench-v1`   | `opendatalab/OmniDocBench@aa1ee96d106dbe53d0ae59474d75c6e6d9b53fec` (PDFs at `f5f559bddf50e36f7f9899d842d0006f13ce8afc`) |  981 |               1 JSON | 1,651 pages |
 
 OmniDocBench v1.5 deleted `ori_pdfs/` from the Hub, so its PDFs are pinned at the last revision that has them
 (`pdf_revision`); the v1.6 annotations (`OmniDocBench.json`, kind `json`) come from `dataset_revision`. Each of the

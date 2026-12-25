@@ -1,4 +1,4 @@
-required_version = ">=0.36.0"
+required_version = ">=0.40.0"
 # ~keep Every exclude below is ANCHORED with a leading slash. An unanchored glob matches a
 # directory of that name at ANY depth, so a bare `diagrams/**` also hid scripts/corpus_tools/diagrams
 # and poly silently stopped linting it. `poly doctor` reports this; it is worth running after adding
@@ -121,14 +121,15 @@ ignore = [
 # prose, so MD041 (first line must be an H1) is wrong for them by construction.
 disable = ["MD012", "MD013", "MD024", "MD033", "MD036", "MD041", "MD046", "MD051", "MD076"]
 
-[engines.rumdl.lang.markdown.format]
-# ~keep MD025 off for fmt only, as in xberg and sceptre: a skill's front-matter title counts as an H1, and
-# rumdl's autofix then demotes every heading in the body.
-disable = ["MD012", "MD013", "MD024", "MD033", "MD036", "MD041", "MD046", "MD051", "MD076", "MD025"]
-
 [engines.typos]
 # typos is opt-in in poly v2; this keeps the v1 default (on).
 enabled = true
+
+[engines.typos.extend_words]
+# ~keep "opf" is the EPUB package document format, not a misspelling of "of"; it appears throughout the EPUB
+# corpus provenance and tooling. "ehr" (electronic health record) names an EvalMatch fixture.
+ehr = "ehr"
+opf = "opf"
 
 # ~keep The polyrepo type-checks with pyrefly, run through poly rather than installed as a dev
 # dependency — it is a system tool like poly itself. Scoped to the tooling and away from the tests

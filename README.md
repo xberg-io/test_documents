@@ -73,7 +73,7 @@ matches a basename at any depth. Every line in it is mirrored in `.gitignore`, a
 (`.svg .xml .html .md .rst .org .tex .typ .json .yaml .csv .tsv .eml .opml .ipynb .wp .wpd .wpg
 .dot .mmd .puml .fodg` and friends).
 
-The split is by *format*, not by size: a fixture whose bytes a human can read in a diff belongs in
+The split is by _format_, not by size: a fixture whose bytes a human can read in a diff belongs in
 git, because that is where review happens.
 
 ## Adding or changing a document
@@ -97,6 +97,7 @@ git, because that is where review happens.
    This needs write access to the bucket, so **CI cannot do it** — a CI checkout contains no
    binaries to publish. Outside contributors should open a pull request describing the fixture and a
    maintainer publishes it.
+
 6. **Publish before you push the refreshed lock file.** CI verifies that every pinned object
    resolves from the bucket; a lock file that names an object nobody uploaded fails the build.
 7. If the fixture uses an extension not yet in `scripts/data/corpus-patterns.txt` and it should be
@@ -106,19 +107,19 @@ Never `git add` a corpus binary. `publish_corpus.py` refuses to run if one was c
 
 ## Layout
 
-| directory | what |
-|---|---|
-| `pdf/`, `pdf_scanned/`, `charts/` | 247 PDFs: born-digital, scanned, and chart-heavy |
-| `docx/`, `doc/`, `odt/`, `rtf/`, `wordperfect/`, `hwp/`, `hwpx/` | word-processor formats, current and legacy |
-| `pptx/`, `ppt/`, `odp/` | presentations |
-| `xlsx/`, `xls/`, `data_formats/`, `csv/`, `dbf/` | spreadsheets and tabular data |
-| `images/`, `images_extra/` | raster fixtures; `images_extra/` is one file per exotic codec |
-| `xml/`, `html/`, `markdown/`, `markup/`, `rst/`, `org/`, `latex/`, `typst/`, `docbook/`, `jats/` | markup and text formats |
-| `diagrams/` | vector diagram fixtures for node/edge recovery — see `diagrams/README.md` |
-| `email/`, `epub/`, `fictionbook/`, `iwork/`, `jupyter/`, `opml/`, `archives/`, `audio/` | everything else |
-| `vendored/` | third-party corpora kept verbatim with their own provenance |
-| `ground_truth/` | expected output, one subdirectory per source extension |
-| `scripts/` | the corpus tooling: eleven entry points over `corpus_tools/`, with `data/` and `tests/` beside them |
+| directory                                                                                        | what                                                                                                |
+| ------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------- |
+| `pdf/`, `pdf_scanned/`, `charts/`                                                                | 247 PDFs: born-digital, scanned, and chart-heavy                                                    |
+| `docx/`, `doc/`, `odt/`, `rtf/`, `wordperfect/`, `hwp/`, `hwpx/`                                 | word-processor formats, current and legacy                                                          |
+| `pptx/`, `ppt/`, `odp/`                                                                          | presentations                                                                                       |
+| `xlsx/`, `xls/`, `data_formats/`, `csv/`, `dbf/`                                                 | spreadsheets and tabular data                                                                       |
+| `images/`, `images_extra/`                                                                       | raster fixtures; `images_extra/` is one file per exotic codec                                       |
+| `xml/`, `html/`, `markdown/`, `markup/`, `rst/`, `org/`, `latex/`, `typst/`, `docbook/`, `jats/` | markup and text formats                                                                             |
+| `diagrams/`                                                                                      | vector diagram fixtures for node/edge recovery — see `diagrams/README.md`                           |
+| `email/`, `epub/`, `fictionbook/`, `iwork/`, `jupyter/`, `opml/`, `archives/`, `audio/`          | everything else                                                                                     |
+| `vendored/`                                                                                      | third-party corpora kept verbatim with their own provenance                                         |
+| `ground_truth/`                                                                                  | expected output, one subdirectory per source extension                                              |
+| `scripts/`                                                                                       | the corpus tooling: eleven entry points over `corpus_tools/`, with `data/` and `tests/` beside them |
 
 ## Serving another corpus
 
@@ -212,12 +213,12 @@ against an independent text oracle, and writes `pdf/`, `ground_truth/pdf/<stem>.
 manifest. Re-running with the same pins is deterministic. This is the only sanctioned way to modify
 that slice; hand-added fixtures elsewhere in the corpus are not covered by it.
 
-| dataset | license | ground-truth provenance |
-|---|---|---|
-| [lazyc/READoc](https://huggingface.co/datasets/lazyc/READoc) | MIT | arXiv GT = author LaTeX→pandoc (no tables); GitHub GT = author README rendered to PDF |
-| [llamaindex/ParseBench](https://huggingface.co/datasets/llamaindex/ParseBench) | Apache-2.0 | only `table.jsonl` ships expected markdown (HTML tables); human-verified |
-| [bsmock/FinTabNet.c](https://huggingface.co/datasets/bsmock/FinTabNet.c) | CDLA-Permissive-2.0 | financial-statement table crops; GT = canonicalized cell structure rendered to GFM |
-| [federalregister.gov](https://www.federalregister.gov) | US-PD (17 U.S.C. §105) | OFR/GPO full-text XML → GFM |
+| dataset                                                                        | license                | ground-truth provenance                                                               |
+| ------------------------------------------------------------------------------ | ---------------------- | ------------------------------------------------------------------------------------- |
+| [lazyc/READoc](https://huggingface.co/datasets/lazyc/READoc)                   | MIT                    | arXiv GT = author LaTeX→pandoc (no tables); GitHub GT = author README rendered to PDF |
+| [llamaindex/ParseBench](https://huggingface.co/datasets/llamaindex/ParseBench) | Apache-2.0             | only `table.jsonl` ships expected markdown (HTML tables); human-verified              |
+| [bsmock/FinTabNet.c](https://huggingface.co/datasets/bsmock/FinTabNet.c)       | CDLA-Permissive-2.0    | financial-statement table crops; GT = canonicalized cell structure rendered to GFM    |
+| [federalregister.gov](https://www.federalregister.gov)                         | US-PD (17 U.S.C. §105) | OFR/GPO full-text XML → GFM                                                           |
 
 Excluded on purpose: **OmniDocBench** (research-only) and **Nougat** (weights CC-BY-NC, corpus not
 distributed).

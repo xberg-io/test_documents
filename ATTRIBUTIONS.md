@@ -315,10 +315,9 @@ Vendored WordPerfect-family test files. Per-file provenance (upstream path, revi
 
 ## Pinkas Dataset historical Hebrew manuscript page
 
-- **Citation:** Irina Rabaev, Berat Kurar Bakarat, and Jihad El-Sana, *The Pinkas Dataset*,
+- **Citation:** Irina Rabaev, Berat Kurar Bakarat, and Jihad El-Sana, _The Pinkas Dataset_,
   ICDAR 2019, DOI `10.1109/ICDAR.2019.00122_dataset`.
-- **Source:** Zenodo record <https://zenodo.org/records/3569694>, version 1, published 10 December
-  2019. The deposited archive `pinkas_dataset.zip` has MD5
+- **Source:** Zenodo record <https://zenodo.org/records/3569694>, version 1, published 10 December 2019. The deposited archive `pinkas_dataset.zip` has MD5
   `802f14fbdb400efab9cb0808c3620be8` and contains the paired upstream files
   `Page 132_1.jpg` and `Page 132_1.xml`.
 - **License:** CC BY 4.0, declared by the open-access Zenodo dataset record:
@@ -443,7 +442,7 @@ Single pages cut from the documents below are in `pdf/regression_pages/` (per-pa
 - **Introductory Business Statistics (OpenStax, 2017; revision IBS-2017-001(03/18)-LC)**, OpenStax, Rice University (senior authors Alexander Holmes, Barbara Illowsky, Susan Dean). <https://assets.openstax.org/oscms-prodcms/media/documents/IntroductoryBusinessStatistics-OP.pdf>. License: CC-BY-4.0. Pages used: 75, 99, 116, 119, 247, 289, 334, 362, 371, 377, 412, 509, 510, 611.
 - **LQ Control of Traffic Flow Models via Variable Speed Limits**, arXiv (Cornell University), authors: Brian Block, Stephanie Stockar. <https://arxiv.org/pdf/2403.02507v1>. License: CC-BY-4.0. Pages used: 3.
 - **Nussbaum Function Based Approach for Tracking Control of Robot Manipulators**, arXiv (Cornell University), authors: Hamed Rahimi Nohooji, Holger Voos. <https://arxiv.org/pdf/2403.00970v1>. License: CC-BY-4.0. Pages used: 3.
-- **Quantifying Maximum Actuator Degradation for a Given $H_2/H_{\infty}$ Performance with Full-State Feedback Control**, arXiv (Cornell University), authors: Hrishav Das, Eliot Nychka, Raktim Bhattacharya. <https://arxiv.org/pdf/2403.01333v1>. License: CC-BY-4.0. Pages used: 4, 5.
+- **Quantifying Maximum Actuator Degradation for a Given H₂/H∞ Performance with Full-State Feedback Control**, arXiv (Cornell University), authors: Hrishav Das, Eliot Nychka, Raktim Bhattacharya. <https://arxiv.org/pdf/2403.01333v1>. License: CC-BY-4.0. Pages used: 4, 5.
 - **Quantum Monte Carlo for Gauge Fields and Matter without the Fermion Determinant**, arXiv (Cornell University), authors: Debasish Banerjee, Emilie Huffman. <https://arxiv.org/pdf/2305.08917v2>. License: CC-BY-4.0. Pages used: 2, 12.
 - **REAL-Colon: A dataset for developing real-world AI applications in colonoscopy**, arXiv (Cornell University), authors: Carlo Biffi, Giulio Antonelli, Sebastian Bernhofer, Cesare Hassan, Daizen Hirata, Mineo Iwatate, Andreas Maieron, Pietro Salvagnini, Andrea Cherubini. <https://arxiv.org/pdf/2403.02163v1>. License: CC-BY-4.0. Pages used: 2, 5, 7, 9.
 - **Spectrum of the molecular pentaquarks**, arXiv (Cornell University), authors: Bo Wang, Kan Chen, Lu Meng, Shi-Lin Zhu. <https://arxiv.org/pdf/2312.13591v2>. License: CC-BY-4.0. Pages used: 5, 8, 14, 16.

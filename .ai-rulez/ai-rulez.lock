@@ -2,9 +2,9 @@
 # Refresh it with `ai-rulez lock`; `ai-rulez generate --locked` fails when it is stale.
 
 version = 1
-ai_rulez_version = '5.11.1'
+ai_rulez_version = '5.20.0'
 scope = 'all'
-tree = 'sha256:57617f8f48d758d485e401d8980e79244fccc7fa1414da989147c0b1e7714499'
+tree = 'sha256:1116cd72d0a49cd7512ac1f0dc47354377018efdd405c9d5abc905ff622bd2c1'
 
 [[include]]
 name = 'xberg-cicd'
@@ -226,7 +226,7 @@ digest = 'sha256:885eceb84d417fe833b1be377ff509488645274dbb108aaa3515b34c654ee16
 kind = 'rule'
 id = 'frozen-entry-points'
 path = 'rules/frozen-entry-points.md'
-digest = 'sha256:99944eff95f7866952807bc63c2df932081b433ead4509a5f19500ab62fc891c'
+digest = 'sha256:d1de26dd122392aa16ac0cd7ca8c819c62d92ed6387242b8ae7d68a8b6ed0f36'
 
 [[item]]
 kind = 'rule'

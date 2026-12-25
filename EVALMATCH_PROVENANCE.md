@@ -12,39 +12,39 @@ transcription for raster inputs; per-document checks are in `ground_truth/struct
 `upstream` is the number of EvalMatch providers that passed the case; `kreuzberg` is the kreuzberg/oss-cpu result
 EvalMatch reported, where it was run.
 
-| file | case | preset | pages | bytes | sha256 | difficulty | upstream | kreuzberg |
-|---|---|---|---|---|---|---|---|---|
-| `pdf/evalmatch/apex_concrete_pay_app.pdf` | custom-schema-pay-app | invoice | 1 | 1485 | 60f9b63e6bbeb9db | medium | 5/21 | - |
-| `pdf/evalmatch/arxiv_attention_p1.pdf` | arxiv-attention-2col-paper | parse_markdown | 1 | 2170861 | 70a97cdc4f313857 | hard | 38/43 | 4/4 |
-| `pdf/evalmatch/arxiv_attention_p1.pdf` | classify-arxiv-transformer-paper | doc_classify | 1 | 2170861 | 70a97cdc4f313857 | medium | 6/21 | - |
-| `pdf/evalmatch/austin_planning_458517.pdf` | austin-edims-zoning-report | parse_markdown | 4 | 908394 | 2e99111f5f54c062 | medium | 34/43 | 2/2 |
-| `pdf/evalmatch/burnet_commercial_rent_roll.pdf` | commercial-rent-roll-table | rent_roll | 1 | 1430 | e1e1fbb123e3e82d | hard | 2/21 | - |
-| `pdf/evalmatch/clinical_legal_packet_3pg.pdf` | clinical-legal-packet-split | packet_split | 3 | 1832865 | 4ad8036fd722670b | hard | 3/21 | - |
-| `pdf/evalmatch/danfe_brazil_nfe_digital.pdf` | brazil-danfe-nfe-digital | parse_markdown | 1 | 5229 | c639e0ad2a0486d8 | medium | 20/21 | - |
-| `images/evalmatch_danfe_brazil_nfe_photo.jpg` | brazil-danfe-nfe-photo-scan | parse_markdown | 1 | 173546 | 3aa1f3b12bf59ad2 | hard | 4/12 | - |
-| `pdf/evalmatch/fda_lipitor_label_p1.pdf` | classify-fda-lipitor-label | doc_classify | 1 | 1384558 | 93588ba52208a71c | medium | 6/21 | - |
-| `pdf/evalmatch/fda_lipitor_label_p1.pdf` | fda-lipitor-clinical-label | parse_markdown | 1 | 1384558 | 93588ba52208a71c | hard | 38/43 | 4/4 |
-| `pdf/evalmatch/irs_f1040_2026_p1.pdf` | classify-irs-1040-tax-form | doc_classify | 1 | 520684 | 134fca1b4e818446 | medium | 6/21 | - |
-| `pdf/evalmatch/irs_f1040_2026_p1.pdf` | irs-form-1040-2026-tax | parse_markdown | 1 | 520684 | 134fca1b4e818446 | hard | 40/43 | 4/4 |
-| `pdf/evalmatch/lone_star_bank_statement.pdf` | bank-statement-reconciliation | bank_statement | 1 | 1653 | b02ee48b465f5eca | hard | 6/22 | - |
-| `pdf/evalmatch/meridian_balance_sheet.pdf` | multi-column-balance-sheet | balance_sheet | 1 | 1472 | da6d052552bf4b8e | hard | 5/21 | - |
-| `pdf/evalmatch/mixed_ap_packet_3pg.pdf` | mixed-ap-packet-split | packet_split | 3 | 4812 | 30541834b9fbb6c7 | hard | 5/22 | - |
-| `pdf/evalmatch/nigeria_ember_wallet_statement_17pg.pdf` | nigeria-ember-wallet-statement-17pg | parse_markdown | 17 | 126678 | 9e84d1267c7ff967 | hard | 1/4 | - |
-| `pdf/evalmatch/nigeria_harmattan_bank_statement_drcr.pdf` | nigeria-harmattan-bank-statement-drcr | parse_markdown | 2 | 23225 | 05c8079e5949e23e | medium | 3/4 | - |
-| `pdf/evalmatch/northstar_decimal_invoice.pdf` | decimal-rounding-invoice | invoice | 1 | 1618 | 00876ea54bada614 | hard | 5/21 | - |
-| `images/evalmatch_northstar_scanned_receipt.png` | scanned-receipt-png | invoice | 1 | 74294 | 753a69d31fccf5c8 | hard | 5/21 | - |
-| `pdf/evalmatch/quarterly_saas_kpi_report.pdf` | dense-quarterly-kpi-table-rag | parse_markdown | 1 | 1494 | d009387165a04ae0 | medium | 41/43 | 4/4 |
-| `pdf/evalmatch/sample_commercial_invoice.pdf` | commercial-invoice-multiline | invoice | 1 | 2375 | 040343167c268190 | medium | 5/21 | - |
-| `pdf/evalmatch/scanned_lease_agreement.pdf` | scanned-lease-agreement-pdf | parse_markdown | 1 | 86783 | 81672012507978f4 | hard | 16/43 | 0/3 FAIL (Default config skips OCR on image-only PDF (passes 3/3 in 736.9 ms with force_ocr=True)) |
-| `pdf/evalmatch/scanned_lease_rotated_180.pdf` | rotated-180-scanned-lease-pdf | parse_markdown | 1 | 122971 | 759cc4edb98fee88 | hard | 5/20 | - |
-| `images/evalmatch_scanned_site_memo.png` | classify-scanned-field-memo | doc_classify | 1 | 56546 | 23e882f69db7020a | hard | 6/21 | - |
-| `images/evalmatch_scanned_site_memo.png` | scanned-memo-ocr-png | parse_markdown | 1 | 56546 | 23e882f69db7020a | medium | 13/42 | 3/3 |
-| `pdf/evalmatch/synthetic_cms1500_claim_hipaa.pdf` | cms1500-npi-luhn-claim | cms1500 | 1 | 2353 | eef8a3a4c429b212 | hard | 5/21 | - |
-| `pdf/evalmatch/synthetic_ehr_fax_packet_hipaa.pdf` | stapled-ehr-fax-packet | packet_split | 3 | 4987 | 94916396b89959d6 | hard | 4/21 | - |
-| `pdf/evalmatch/synthetic_medical_eob_hipaa.pdf` | medical-eob-reconciliation | medical_eob | 1 | 2545 | 31dfc20b462f6f81 | hard | 5/21 | - |
-| `pdf/evalmatch/technical_benchmark_abstract.pdf` | multi-column-research-abstract-rag | parse_markdown | 1 | 1294 | 464fadc9ffcf7baa | medium | 43/43 | 3/3 |
-| `pdf/evalmatch/texas_freight_bol.pdf` | freight-bill-of-lading | freight_bol | 1 | 1501 | 0ac3c35010a7d70e | medium | 5/21 | - |
-| `pdf/evalmatch/us_plaw_115_184_p1.pdf` | us-public-law-115-184-statute | parse_markdown | 1 | 186802 | ab800fc41d0a978f | hard | 25/43 | 4/4 |
+| file                                                      | case                                  | preset         | pages | bytes   | sha256           | difficulty | upstream | kreuzberg                                                                                          |
+| --------------------------------------------------------- | ------------------------------------- | -------------- | ----- | ------- | ---------------- | ---------- | -------- | -------------------------------------------------------------------------------------------------- |
+| `pdf/evalmatch/apex_concrete_pay_app.pdf`                 | custom-schema-pay-app                 | invoice        | 1     | 1485    | 60f9b63e6bbeb9db | medium     | 5/21     | -                                                                                                  |
+| `pdf/evalmatch/arxiv_attention_p1.pdf`                    | arxiv-attention-2col-paper            | parse_markdown | 1     | 2170861 | 70a97cdc4f313857 | hard       | 38/43    | 4/4                                                                                                |
+| `pdf/evalmatch/arxiv_attention_p1.pdf`                    | classify-arxiv-transformer-paper      | doc_classify   | 1     | 2170861 | 70a97cdc4f313857 | medium     | 6/21     | -                                                                                                  |
+| `pdf/evalmatch/austin_planning_458517.pdf`                | austin-edims-zoning-report            | parse_markdown | 4     | 908394  | 2e99111f5f54c062 | medium     | 34/43    | 2/2                                                                                                |
+| `pdf/evalmatch/burnet_commercial_rent_roll.pdf`           | commercial-rent-roll-table            | rent_roll      | 1     | 1430    | e1e1fbb123e3e82d | hard       | 2/21     | -                                                                                                  |
+| `pdf/evalmatch/clinical_legal_packet_3pg.pdf`             | clinical-legal-packet-split           | packet_split   | 3     | 1832865 | 4ad8036fd722670b | hard       | 3/21     | -                                                                                                  |
+| `pdf/evalmatch/danfe_brazil_nfe_digital.pdf`              | brazil-danfe-nfe-digital              | parse_markdown | 1     | 5229    | c639e0ad2a0486d8 | medium     | 20/21    | -                                                                                                  |
+| `images/evalmatch_danfe_brazil_nfe_photo.jpg`             | brazil-danfe-nfe-photo-scan           | parse_markdown | 1     | 173546  | 3aa1f3b12bf59ad2 | hard       | 4/12     | -                                                                                                  |
+| `pdf/evalmatch/fda_lipitor_label_p1.pdf`                  | classify-fda-lipitor-label            | doc_classify   | 1     | 1384558 | 93588ba52208a71c | medium     | 6/21     | -                                                                                                  |
+| `pdf/evalmatch/fda_lipitor_label_p1.pdf`                  | fda-lipitor-clinical-label            | parse_markdown | 1     | 1384558 | 93588ba52208a71c | hard       | 38/43    | 4/4                                                                                                |
+| `pdf/evalmatch/irs_f1040_2026_p1.pdf`                     | classify-irs-1040-tax-form            | doc_classify   | 1     | 520684  | 134fca1b4e818446 | medium     | 6/21     | -                                                                                                  |
+| `pdf/evalmatch/irs_f1040_2026_p1.pdf`                     | irs-form-1040-2026-tax                | parse_markdown | 1     | 520684  | 134fca1b4e818446 | hard       | 40/43    | 4/4                                                                                                |
+| `pdf/evalmatch/lone_star_bank_statement.pdf`              | bank-statement-reconciliation         | bank_statement | 1     | 1653    | b02ee48b465f5eca | hard       | 6/22     | -                                                                                                  |
+| `pdf/evalmatch/meridian_balance_sheet.pdf`                | multi-column-balance-sheet            | balance_sheet  | 1     | 1472    | da6d052552bf4b8e | hard       | 5/21     | -                                                                                                  |
+| `pdf/evalmatch/mixed_ap_packet_3pg.pdf`                   | mixed-ap-packet-split                 | packet_split   | 3     | 4812    | 30541834b9fbb6c7 | hard       | 5/22     | -                                                                                                  |
+| `pdf/evalmatch/nigeria_ember_wallet_statement_17pg.pdf`   | nigeria-ember-wallet-statement-17pg   | parse_markdown | 17    | 126678  | 9e84d1267c7ff967 | hard       | 1/4      | -                                                                                                  |
+| `pdf/evalmatch/nigeria_harmattan_bank_statement_drcr.pdf` | nigeria-harmattan-bank-statement-drcr | parse_markdown | 2     | 23225   | 05c8079e5949e23e | medium     | 3/4      | -                                                                                                  |
+| `pdf/evalmatch/northstar_decimal_invoice.pdf`             | decimal-rounding-invoice              | invoice        | 1     | 1618    | 00876ea54bada614 | hard       | 5/21     | -                                                                                                  |
+| `images/evalmatch_northstar_scanned_receipt.png`          | scanned-receipt-png                   | invoice        | 1     | 74294   | 753a69d31fccf5c8 | hard       | 5/21     | -                                                                                                  |
+| `pdf/evalmatch/quarterly_saas_kpi_report.pdf`             | dense-quarterly-kpi-table-rag         | parse_markdown | 1     | 1494    | d009387165a04ae0 | medium     | 41/43    | 4/4                                                                                                |
+| `pdf/evalmatch/sample_commercial_invoice.pdf`             | commercial-invoice-multiline          | invoice        | 1     | 2375    | 040343167c268190 | medium     | 5/21     | -                                                                                                  |
+| `pdf/evalmatch/scanned_lease_agreement.pdf`               | scanned-lease-agreement-pdf           | parse_markdown | 1     | 86783   | 81672012507978f4 | hard       | 16/43    | 0/3 FAIL (Default config skips OCR on image-only PDF (passes 3/3 in 736.9 ms with force_ocr=True)) |
+| `pdf/evalmatch/scanned_lease_rotated_180.pdf`             | rotated-180-scanned-lease-pdf         | parse_markdown | 1     | 122971  | 759cc4edb98fee88 | hard       | 5/20     | -                                                                                                  |
+| `images/evalmatch_scanned_site_memo.png`                  | classify-scanned-field-memo           | doc_classify   | 1     | 56546   | 23e882f69db7020a | hard       | 6/21     | -                                                                                                  |
+| `images/evalmatch_scanned_site_memo.png`                  | scanned-memo-ocr-png                  | parse_markdown | 1     | 56546   | 23e882f69db7020a | medium     | 13/42    | 3/3                                                                                                |
+| `pdf/evalmatch/synthetic_cms1500_claim_hipaa.pdf`         | cms1500-npi-luhn-claim                | cms1500        | 1     | 2353    | eef8a3a4c429b212 | hard       | 5/21     | -                                                                                                  |
+| `pdf/evalmatch/synthetic_ehr_fax_packet_hipaa.pdf`        | stapled-ehr-fax-packet                | packet_split   | 3     | 4987    | 94916396b89959d6 | hard       | 4/21     | -                                                                                                  |
+| `pdf/evalmatch/synthetic_medical_eob_hipaa.pdf`           | medical-eob-reconciliation            | medical_eob    | 1     | 2545    | 31dfc20b462f6f81 | hard       | 5/21     | -                                                                                                  |
+| `pdf/evalmatch/technical_benchmark_abstract.pdf`          | multi-column-research-abstract-rag    | parse_markdown | 1     | 1294    | 464fadc9ffcf7baa | medium     | 43/43    | 3/3                                                                                                |
+| `pdf/evalmatch/texas_freight_bol.pdf`                     | freight-bill-of-lading                | freight_bol    | 1     | 1501    | 0ac3c35010a7d70e | medium     | 5/21     | -                                                                                                  |
+| `pdf/evalmatch/us_plaw_115_184_p1.pdf`                    | us-public-law-115-184-statute         | parse_markdown | 1     | 186802  | ab800fc41d0a978f | hard       | 25/43    | 4/4                                                                                                |
 
 ## Why each case is hard (EvalMatch's description)
 

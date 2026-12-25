@@ -22,6 +22,6 @@ files in `xberg` plus its agent skill docs, telling developers what to run when 
   mirrors its matching), `publish_corpus.py --bucket <name> [--dry-run]` and
   `verify_corpus.py --bucket <name>` (xberg's `test-corpus` skill). Never rename or remove them,
   change how `--include` matches, or change a default. Adding an optional flag is safe.
-- Each entry point keeps its own module docstring, because that docstring *is* its `--help`.
+- Each entry point keeps its own module docstring, because that docstring _is_ its `--help`.
 - `scripts/tests/test_entry_points.py` runs every entry point's `--help` from a temp directory and
   pins `EXPECTED_ENTRY_POINT_COUNT = 10`; a new entry point updates that constant deliberately.
