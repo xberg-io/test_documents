@@ -24,7 +24,3 @@ jobs:
       # `requires-python = ">=3.11"` into something CI actually enforces — which matters now that
       # `from __future__ import annotations` is banned and PEP 604 unions evaluate at runtime.
       python-version: "3.11"
-      # ~keep Pinned. Left empty this resolves "latest" through the GitHub API on every run, and one
-      # rate-limited request kills the job before it lints anything. It also stops a poly release
-      # changing what this gate enforces without a commit here.
-      poly-version: "v0.36.1"
