@@ -295,7 +295,7 @@ def build_3668(directory: Path) -> None:
         "distant",
         "hills",
     ]
-    widths = dict(
+    widths: dict[str, int] = dict(
         zip(
             "abcdefghijklmnopqrstuvwxyz",
             [

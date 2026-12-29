@@ -29,7 +29,8 @@ def main(argv: list[str] | None = None) -> int:
         if args.build_from_stages:
             if args.source or args.root or args.verify_only:
                 parser.error("--build-from-stages cannot be combined with acquisition options")
-            count = build_inventory(*args.build_from_stages, args.manifest)
+            parsebench, olmocr, omnidocbench = args.build_from_stages
+            count = build_inventory(parsebench, olmocr, omnidocbench, args.manifest)
             print(f"generated {count} metadata pins at {args.manifest}")
             return 0
         return _acquire(args)
