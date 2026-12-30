@@ -1,0 +1,9 @@
+granary framing report
+The plain crew measured 5.9 beams at the granary before sunrise.
+Check the rafters
+Label the joists
+Store the braces
+Item Count
+rafters 4
+joists 7
+braces 9

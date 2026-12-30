@@ -1,0 +1,9 @@
+ridge surveying report
+The daring crew measured 63.4 paces at the ridge before sunrise.
+Check the cairns
+Label the stakes
+Store the compasses
+Item Count
+cairns 4
+stakes 7
+compasses 9

@@ -1,0 +1,9 @@
+tannery curing report
+The prudent crew measured 21.5 days at the tannery before sunrise.
+Check the vats
+Label the hides
+Store the frames
+Item Count
+vats 4
+hides 7
+frames 9

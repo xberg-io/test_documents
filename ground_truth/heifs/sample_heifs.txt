@@ -1,0 +1,9 @@
+loft weaving report
+The indigo crew measured 10.5 spools at the loft before sunrise.
+Check the looms
+Label the shuttles
+Store the skeins
+Item Count
+looms 4
+shuttles 7
+skeins 9

@@ -1,0 +1,9 @@
+kiln bracket report
+The spare crew measured 2.9 flanges at the kiln before sunrise.
+Check the rivets
+Label the shims
+Store the washers
+Item Count
+rivets 4
+shims 7
+washers 9

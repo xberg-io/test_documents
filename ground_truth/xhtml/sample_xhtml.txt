@@ -1,0 +1,9 @@
+meadow mowing report
+The gentle crew measured 0.9 hectares at the meadow before sunrise.
+Check the scythes
+Label the rakes
+Store the barrows
+Item Count
+scythes 4
+rakes 7
+barrows 9

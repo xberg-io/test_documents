@@ -1,0 +1,9 @@
+quarry blasting report
+The sturdy crew measured 5.4 cubic at the quarry before sunrise.
+Check the drills
+Label the wedges
+Store the carts
+Item Count
+drills 4
+wedges 7
+carts 9

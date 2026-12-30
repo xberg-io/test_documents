@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="sample" id="sample">
+	<SimpleField name="note" type="string"></SimpleField>
+</Schema>
+<Folder><name>sample</name>
+  <Placemark>
+	<name>point 1</name>
+	<ExtendedData><SchemaData schemaUrl="#sample">
+		<SimpleData name="note">terrace planting report</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>0.001,0.002</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<name>point 2</name>
+	<ExtendedData><SchemaData schemaUrl="#sample">
+		<SimpleData name="note">The sunny crew measured 4.2 squares at the terrace before sunrise.</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>0.002,0.004</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<name>point 3</name>
+	<ExtendedData><SchemaData schemaUrl="#sample">
+		<SimpleData name="note">Check the herbs</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>0.003,0.006</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<name>point 4</name>
+	<ExtendedData><SchemaData schemaUrl="#sample">
+		<SimpleData name="note">Label the trellises</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>0.004,0.008</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<name>point 5</name>
+	<ExtendedData><SchemaData schemaUrl="#sample">
+		<SimpleData name="note">Store the urns</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>0.005,0.01</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<name>point 6</name>
+	<ExtendedData><SchemaData schemaUrl="#sample">
+		<SimpleData name="note">Item Count</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>0.006,0.012</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<name>point 7</name>
+	<ExtendedData><SchemaData schemaUrl="#sample">
+		<SimpleData name="note">herbs 4</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>0.007,0.014</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<name>point 8</name>
+	<ExtendedData><SchemaData schemaUrl="#sample">
+		<SimpleData name="note">trellises 7</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>0.008,0.016</coordinates></Point>
+  </Placemark>
+  <Placemark>
+	<name>point 9</name>
+	<ExtendedData><SchemaData schemaUrl="#sample">
+		<SimpleData name="note">urns 9</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>0.009,0.018</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

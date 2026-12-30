@@ -1,0 +1,9 @@
+harbour dredge report
+The misty crew measured 2.1 buckets at the harbour before sunrise.
+Check the chains
+Label the anchors
+Store the floats
+Item Count
+chains 4
+anchors 7
+floats 9

@@ -1,0 +1,9 @@
+grove thinning report
+The shaded crew measured 92.5 stems at the grove before sunrise.
+Check the saws
+Label the wedges
+Store the slings
+Item Count
+saws 4
+wedges 7
+slings 9

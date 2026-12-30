@@ -1,0 +1,9 @@
+carnival ticketing report
+The jolly crew measured 2.4 rides at the carnival before sunrise.
+Check the booths
+Label the wheels
+Store the flags
+Item Count
+booths 4
+wheels 7
+flags 9

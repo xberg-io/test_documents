@@ -1,0 +1,132 @@
+{
+ "type": "FeatureCollection",
+ "name": "sample_geojson.geojson",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.001,
+     0.002
+    ]
+   },
+   "properties": {
+    "name": "point 1",
+    "note": "ridge surveying report"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.002,
+     0.004
+    ]
+   },
+   "properties": {
+    "name": "point 2",
+    "note": "The daring crew measured 63.4 paces at the ridge before sunrise."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.003,
+     0.006
+    ]
+   },
+   "properties": {
+    "name": "point 3",
+    "note": "Check the cairns"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.004,
+     0.008
+    ]
+   },
+   "properties": {
+    "name": "point 4",
+    "note": "Label the stakes"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.005,
+     0.01
+    ]
+   },
+   "properties": {
+    "name": "point 5",
+    "note": "Store the compasses"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.006,
+     0.012
+    ]
+   },
+   "properties": {
+    "name": "point 6",
+    "note": "Item Count"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.007,
+     0.014
+    ]
+   },
+   "properties": {
+    "name": "point 7",
+    "note": "cairns 4"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.008,
+     0.016
+    ]
+   },
+   "properties": {
+    "name": "point 8",
+    "note": "stakes 7"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     0.009000000000000001,
+     0.018000000000000002
+    ]
+   },
+   "properties": {
+    "name": "point 9",
+    "note": "compasses 9"
+   }
+  }
+ ]
+}

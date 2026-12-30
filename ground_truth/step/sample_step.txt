@@ -1,0 +1,9 @@
+clockshop gearing report
+The crisp crew measured 48.5 teeth at the clockshop before sunrise.
+Check the pinions
+Label the springs
+Store the dials
+Item Count
+pinions 4
+springs 7
+dials 9

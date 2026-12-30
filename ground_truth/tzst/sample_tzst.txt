@@ -1,0 +1,9 @@
+brewery mashing report
+The amber crew measured 3.9 barrels at the brewery before sunrise.
+Check the hops
+Label the kettles
+Store the taps
+Item Count
+hops 4
+kettles 7
+taps 9

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//xberg test corpus//sample//EN
+BEGIN:VEVENT
+UID:sample-ics@example.invalid
+DTSTAMP:20260101T000000Z
+DTSTART:20260105T090000Z
+DTEND:20260105T100000Z
+SUMMARY:library shelving report
+DESCRIPTION:The patient crew measured 2.25 hours at the library before sunr
+ ise.\nCheck the atlases\nLabel the folders\nStore the stamps\nItem Count\n
+ atlases 4\nfolders 7\nstamps 9
+END:VEVENT
+END:VCALENDAR

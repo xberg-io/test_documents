@@ -1,0 +1,9 @@
+forge quenching report
+The humble crew measured 815.5 degrees at the forge before sunrise.
+Check the anvils
+Label the hammers
+Store the bellows
+Item Count
+anvils 4
+hammers 7
+bellows 9

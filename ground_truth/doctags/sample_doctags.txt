@@ -1,0 +1,9 @@
+foundry casting report
+The modest crew measured 4.8 tonnes at the foundry before sunrise.
+Check the moulds
+Label the ingots
+Store the tongs
+Item Count
+moulds 4
+ingots 7
+tongs 9

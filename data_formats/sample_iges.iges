@@ -1,0 +1,17 @@
+boatyard hull report                                                    S0000001
+The smooth crew measured 27.5 frames at the boatyard before sunrise.    S0000002
+Check the keels                                                         S0000003
+Label the ribs                                                          S0000004
+Store the transoms                                                      S0000005
+Item Count                                                              S0000006
+keels 4                                                                 S0000007
+ribs 7                                                                  S0000008
+transoms 9                                                              S0000009
+,,31HOpen CASCADE IGES processor 8.0,13HFilename.iges,                  G0000001
+16HOpen CASCADE 8.0,31HOpen CASCADE IGES processor 8.0,32,308,15,308,15,G0000002
+,1.,2,2HMM,1,0.01,15H20260101.000000,5E-08,0.,16Hsample generator,      G0000003
+16Hsample generator,11,0,15H20260101.000000,;                           G0000004
+     116       1       0       0       0       0       0       000000000D0000001
+     116       0       0       1       0                               0D0000002
+116,0.,0.,0.,0;                                                  0000001P0000001
+S      9G      4D      2P      1                                        T0000001

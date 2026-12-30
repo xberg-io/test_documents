@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<gpx version="1.1" creator="GDAL 3.8.4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.topografix.com/GPX/1/1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+<metadata>
+<bounds minlat="0.002000000000000" minlon="0.001000000000000" maxlat="0.018000000000000" maxlon="0.009000000000000"/>                                           
+</metadata>
+<wpt lat="0.002" lon="0.001">
+  <name>point 1</name>
+  <desc>trail waymarking report</desc>
+</wpt>
+<wpt lat="0.004" lon="0.002">
+  <name>point 2</name>
+  <desc>The rugged crew measured 14.3 miles at the trail before sunrise.</desc>
+</wpt>
+<wpt lat="0.006" lon="0.003">
+  <name>point 3</name>
+  <desc>Check the signs</desc>
+</wpt>
+<wpt lat="0.008" lon="0.004">
+  <name>point 4</name>
+  <desc>Label the blazes</desc>
+</wpt>
+<wpt lat="0.01" lon="0.005">
+  <name>point 5</name>
+  <desc>Store the bridges</desc>
+</wpt>
+<wpt lat="0.012" lon="0.006">
+  <name>point 6</name>
+  <desc>Item Count</desc>
+</wpt>
+<wpt lat="0.014" lon="0.007">
+  <name>point 7</name>
+  <desc>signs 4</desc>
+</wpt>
+<wpt lat="0.016" lon="0.008">
+  <name>point 8</name>
+  <desc>blazes 7</desc>
+</wpt>
+<wpt lat="0.018" lon="0.009">
+  <name>point 9</name>
+  <desc>bridges 9</desc>
+</wpt>
+</gpx>

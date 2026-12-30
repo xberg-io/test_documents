@@ -1,0 +1,9 @@
+orchard frost report
+The early crew measured 1.5 degrees at the orchard before sunrise.
+Check the apples
+Label the ladders
+Store the baskets
+Item Count
+apples 4
+ladders 7
+baskets 9

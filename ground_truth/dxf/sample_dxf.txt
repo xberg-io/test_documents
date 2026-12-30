@@ -1,0 +1,9 @@
+hangar layout report
+The exact crew measured 12.4 bays at the hangar before sunrise.
+Check the jacks
+Label the ramps
+Store the chocks
+Item Count
+jacks 4
+ramps 7
+chocks 9

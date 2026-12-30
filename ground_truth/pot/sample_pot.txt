@@ -1,0 +1,9 @@
+sawmill planing report
+The plucky crew measured 31.5 boards at the sawmill before sunrise.
+Check the planks
+Label the blades
+Store the sleds
+Item Count
+planks 4
+blades 7
+sleds 9

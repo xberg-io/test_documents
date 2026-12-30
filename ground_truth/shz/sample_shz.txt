@@ -1,0 +1,9 @@
+savanna tracking report
+The dusty crew measured 33.3 hooves at the savanna before sunrise.
+Check the collars
+Label the hides
+Store the burrows
+Item Count
+collars 4
+hides 7
+burrows 9

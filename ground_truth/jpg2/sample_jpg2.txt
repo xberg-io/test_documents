@@ -1,0 +1,9 @@
+rink resurfacing report
+The silver crew measured 8.1 laps at the rink before sunrise.
+Check the scrapers
+Label the hoses
+Store the pucks
+Item Count
+scrapers 4
+hoses 7
+pucks 9

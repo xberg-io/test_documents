@@ -1,0 +1,9 @@
+cellar cheese report
+The sober crew measured 44.5 wheels at the cellar before sunrise.
+Check the racks
+Label the cloths
+Store the brine
+Item Count
+racks 4
+cloths 7
+brine 9

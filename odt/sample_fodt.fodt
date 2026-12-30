@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<office:document xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0"
+ xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0"
+ xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0"
+ office:version="1.3" office:mimetype="application/vnd.oasis.opendocument.text">
+<office:body><office:text>
+<text:h text:outline-level="1">chapel tuning report</text:h>
+<text:p>The calm crew measured 440.5 hertz at the chapel before sunrise.</text:p>
+<text:list><text:list-item><text:p>Check the pipes</text:p></text:list-item><text:list-item><text:p>Label the bellows</text:p></text:list-item><text:list-item><text:p>Store the stops</text:p></text:list-item></text:list>
+<table:table table:name="Counts"><table:table-column table:number-columns-repeated="2"/><table:table-row><table:table-cell><text:p>Item</text:p></table:table-cell><table:table-cell><text:p>Count</text:p></table:table-cell></table:table-row><table:table-row><table:table-cell><text:p>pipes</text:p></table:table-cell><table:table-cell><text:p>4</text:p></table:table-cell></table:table-row><table:table-row><table:table-cell><text:p>bellows</text:p></table:table-cell><table:table-cell><text:p>7</text:p></table:table-cell></table:table-row><table:table-row><table:table-cell><text:p>stops</text:p></table:table-cell><table:table-cell><text:p>9</text:p></table:table-cell></table:table-row></table:table>
+</office:text></office:body>
+</office:document>

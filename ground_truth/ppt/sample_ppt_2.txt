@@ -1,0 +1,9 @@
+lighthouse rotation report
+The hardy crew measured 5.5 seconds at the lighthouse before sunrise.
+Check the lenses
+Label the gears
+Store the lamps
+Item Count
+lenses 4
+gears 7
+lamps 9

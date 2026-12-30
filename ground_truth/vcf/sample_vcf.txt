@@ -1,0 +1,9 @@
+bakery flour report
+The cheerful crew measured 12.6 kilograms at the bakery before sunrise.
+Check the trays
+Label the ovens
+Store the scales
+Item Count
+trays 4
+ovens 7
+scales 9

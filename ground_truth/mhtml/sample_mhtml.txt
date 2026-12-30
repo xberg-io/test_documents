@@ -1,0 +1,9 @@
+theatre lighting report
+The bright crew measured 9.5 lumens at the theatre before sunrise.
+Check the spotlights
+Label the cables
+Store the gels
+Item Count
+spotlights 4
+cables 7
+gels 9

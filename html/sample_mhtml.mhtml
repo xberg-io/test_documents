@@ -1,0 +1,26 @@
+Subject: theatre lighting report
+Date: Thu, 01 Jan 2026 00:00:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/related; type="text/html";
+ boundary="----=_sample_boundary_5724"
+
+------=_sample_boundary_5724
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+Content-Location: http://example.invalid/sample.html
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head><meta charset=3D"utf-8" /><title>theatre lighting report</title></head>
+<body>
+<h1>theatre lighting report</h1>
+<p>The bright crew measured 9.5 lumens at the theatre before sunrise.</p>
+<ul><li>Check the spotlights</li><li>Label the cables</li><li>Store the gels<=
+/li></ul>
+<table><tr><th>Item</th><th>Count</th></tr><tr><td>spotlights</td><td>4</td><=
+/tr><tr><td>cables</td><td>7</td></tr><tr><td>gels</td><td>9</td></tr></table>
+</body>
+</html>
+
+------=_sample_boundary_5724--
