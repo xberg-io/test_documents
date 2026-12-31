@@ -1,0 +1,26 @@
+Subject: workshop joinery report
+Date: Thu, 01 Jan 2026 00:00:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/related; type="text/html";
+ boundary="----=_sample_boundary_5724"
+
+------=_sample_boundary_5724
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+Content-Location: http://example.invalid/sample.html
+
+<!DOCTYPE html>
+<html lang=3D"en">
+<head><meta charset=3D"utf-8" /><title>workshop joinery report</title></head>
+<body>
+<h1>workshop joinery report</h1>
+<p>The tidy crew measured 2.8 millimetres at the workshop before sunrise.</p>
+<ul><li>Check the chisels</li><li>Label the clamps</li><li>Store the pegs</li=
+></ul>
+<table><tr><th>Item</th><th>Count</th></tr><tr><td>chisels</td><td>4</td></tr=
+><tr><td>clamps</td><td>7</td></tr><tr><td>pegs</td><td>9</td></tr></table>
+</body>
+</html>
+
+------=_sample_boundary_5724--

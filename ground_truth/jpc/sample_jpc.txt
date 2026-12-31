@@ -1,0 +1,9 @@
+bakery proofing report
+The orange crew measured 36.5 loaves at the bakery before sunrise.
+Check the cloths
+Label the peels
+Store the tins
+Item Count
+cloths 4
+peels 7
+tins 9

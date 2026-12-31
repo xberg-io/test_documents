@@ -1,0 +1,9 @@
+boatyard hull report
+The smooth crew measured 27.5 frames at the boatyard before sunrise.
+Check the keels
+Label the ribs
+Store the transoms
+Item Count
+keels 4
+ribs 7
+transoms 9

@@ -1,0 +1,9 @@
+depot sorting report
+The golden crew measured 57.5 parcels at the depot before sunrise.
+Check the bins
+Label the scales
+Store the labels
+Item Count
+bins 4
+scales 7
+labels 9

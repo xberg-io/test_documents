@@ -1,0 +1,9 @@
+depot loading report
+The crimson crew measured 22.5 pallets at the depot before sunrise.
+Check the forks
+Label the straps
+Store the dollies
+Item Count
+forks 4
+straps 7
+dollies 9

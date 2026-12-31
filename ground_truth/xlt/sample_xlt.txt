@@ -1,0 +1,9 @@
+bindery stitching report
+The swift crew measured 16.4 folios at the bindery before sunrise.
+Check the needles
+Label the thread
+Store the presses
+Item Count
+needles 4
+thread 7
+presses 9

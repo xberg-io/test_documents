@@ -67,7 +67,9 @@ matches a basename at any depth. Every line in it is mirrored in `.gitignore`, a
 **Bucket-managed** (never committed): `.pdf .doc .docx .odt .rtf .msg .pst .xls .xlsx .xlsm .xlsb
 .xlam .xla .ods .ppt .pptx .pptm .ppsx .odp .key .epub .fb2 .pages .numbers .hwp .hwpx .png .jpg
 .jpeg .gif .bmp .webp .tiff .tif .heif .heic .avif .jp2 .jpx .jpm .j2k .j2c .mj2 .ppm .pnm .pgm
-.pbm .wav .mp3 .zip .tar .tgz .gz .7z .dbf`, plus `ground_truth/structured/parsebench/*.jsonl`.
+.pbm .wav .mp3 .zip .tar .tgz .gz .7z .dbf .docm .dotx .dotm .potx .potm .pot .pps .xlt .xltm .xltx
+.ott .odg .sqlite .sqlite3 .db .gpkg .gpkx .kmz .shp .shx .shz .tbz2 .txz .tzst .jpc .jpg2 .jb2
+.jbig2 .hif .heics .heifs .avcs`, plus `ground_truth/structured/parsebench/*.jsonl`.
 
 **Git-tracked**: everything else — all ground truth, and the text-format fixtures
 (`.svg .xml .html .md .rst .org .tex .typ .json .yaml .csv .tsv .eml .opml .ipynb .wp .wpd .wpg
@@ -243,6 +245,9 @@ proof that a consumer with a stock interpreter and no credentials can resolve th
 The unittest suite also covers the corpus itself where the corpus can contradict its own answer
 key — `scripts/tests/test_diagram_manifest.py` checks `diagrams/manifest.json` against the files, against
 `corpus.lock.json` for the fixtures that are corpus binaries, and against the ground truth on disk.
+`scripts/build_format_samples.py` writes small documents for formats that had no file or too few, and
+their ground truth. It needs the tools that each row names, so CI does not run it.
+
 Two further checks need renderers and so are not part of CI:
 
 ```sh

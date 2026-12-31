@@ -1,0 +1,9 @@
+market pricing report
+The lively crew measured 0.45 coins at the market before sunrise.
+Check the stalls
+Label the awnings
+Store the crates
+Item Count
+stalls 4
+awnings 7
+crates 9

@@ -1,0 +1,9 @@
+estuary sampling report
+The muddy crew measured 18.5 vials at the estuary before sunrise.
+Check the waders
+Label the augers
+Store the coolers
+Item Count
+waders 4
+augers 7
+coolers 9

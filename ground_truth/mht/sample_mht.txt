@@ -1,0 +1,9 @@
+workshop joinery report
+The tidy crew measured 2.8 millimetres at the workshop before sunrise.
+Check the chisels
+Label the clamps
+Store the pegs
+Item Count
+chisels 4
+clamps 7
+pegs 9

@@ -1,0 +1,9 @@
+harbour tide report
+The quiet crew measured 3.75 metres at the harbour before sunrise.
+Check the buoys
+Label the ropes
+Store the lanterns
+Item Count
+buoys 4
+ropes 7
+lanterns 9

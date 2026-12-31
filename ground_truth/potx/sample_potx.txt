@@ -1,0 +1,9 @@
+nursery seeding report
+The merry crew measured 24.5 trays at the nursery before sunrise.
+Check the pots
+Label the compost
+Store the markers
+Item Count
+pots 4
+compost 7
+markers 9

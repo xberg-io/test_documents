@@ -1,0 +1,9 @@
+summit anchoring report
+The frosty crew measured 7.4 bolts at the summit before sunrise.
+Check the pitons
+Label the axes
+Store the crampons
+Item Count
+pitons 4
+axes 7
+crampons 9

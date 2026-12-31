@@ -1,0 +1,9 @@
+canal dredging report
+The polite crew measured 2.6 fathoms at the canal before sunrise.
+Check the barges
+Label the locks
+Store the winches
+Item Count
+barges 4
+locks 7
+winches 9

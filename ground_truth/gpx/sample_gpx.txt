@@ -1,0 +1,9 @@
+trail waymarking report
+The rugged crew measured 14.3 miles at the trail before sunrise.
+Check the signs
+Label the blazes
+Store the bridges
+Item Count
+signs 4
+blazes 7
+bridges 9

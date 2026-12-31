@@ -1,0 +1,9 @@
+teahouse steeping report
+The serene crew measured 3.2 minutes at the teahouse before sunrise.
+Check the kettles
+Label the strainers
+Store the cups
+Item Count
+kettles 4
+strainers 7
+cups 9

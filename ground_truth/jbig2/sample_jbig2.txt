@@ -1,0 +1,9 @@
+studio glazing report
+The violet crew measured 4.6 bowls at the studio before sunrise.
+Check the brushes
+Label the kilns
+Store the sponges
+Item Count
+brushes 4
+kilns 7
+sponges 9

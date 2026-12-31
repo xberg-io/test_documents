@@ -1,0 +1,9 @@
+kennel grooming report
+The keen crew measured 8.9 visits at the kennel before sunrise.
+Check the combs
+Label the leashes
+Store the towels
+Item Count
+combs 4
+leashes 7
+towels 9

@@ -1,0 +1,9 @@
+pier painting report
+The copper crew measured 2.7 coats at the pier before sunrise.
+Check the rollers
+Label the primers
+Store the tarps
+Item Count
+rollers 4
+primers 7
+tarps 9

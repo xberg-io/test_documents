@@ -1,0 +1,9 @@
+studio carving report
+The ivory crew measured 6.2 blocks at the studio before sunrise.
+Check the gouges
+Label the rasps
+Store the mallets
+Item Count
+gouges 4
+rasps 7
+mallets 9

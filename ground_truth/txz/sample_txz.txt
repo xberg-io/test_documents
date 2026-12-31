@@ -1,0 +1,9 @@
+tailor cutting report
+The quaint crew measured 9.8 yards at the tailor before sunrise.
+Check the patterns
+Label the thimbles
+Store the bolts
+Item Count
+patterns 4
+thimbles 7
+bolts 9

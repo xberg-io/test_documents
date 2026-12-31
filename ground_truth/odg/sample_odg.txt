@@ -1,0 +1,9 @@
+observatory alignment report
+The clever crew measured 0.8 arcseconds at the observatory before sunrise.
+Check the mirrors
+Label the tripods
+Store the filters
+Item Count
+mirrors 4
+tripods 7
+filters 9

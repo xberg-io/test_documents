@@ -1,0 +1,9 @@
+granary storage report
+The frugal crew measured 17.5 bushels at the granary before sunrise.
+Check the sacks
+Label the scoops
+Store the sieves
+Item Count
+sacks 4
+scoops 7
+sieves 9

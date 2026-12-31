@@ -1,0 +1,9 @@
+mill grinding report
+The upbeat crew measured 11.5 quarts at the mill before sunrise.
+Check the stones
+Label the hoppers
+Store the chutes
+Item Count
+stones 4
+hoppers 7
+chutes 9

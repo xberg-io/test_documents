@@ -1,0 +1,9 @@
+greenhouse watering report
+The wary crew measured 7.8 gallons at the greenhouse before sunrise.
+Check the sprinklers
+Label the hoses
+Store the timers
+Item Count
+sprinklers 4
+hoses 7
+timers 9

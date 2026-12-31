@@ -1,0 +1,9 @@
+aquarium salinity report
+The curious crew measured 3.1 grams at the aquarium before sunrise.
+Check the corals
+Label the kelp
+Store the snails
+Item Count
+corals 4
+kelp 7
+snails 9

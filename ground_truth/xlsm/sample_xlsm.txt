@@ -1,0 +1,9 @@
+apiary harvest report
+The diligent crew measured 19.5 jars at the apiary before sunrise.
+Check the frames
+Label the smokers
+Store the veils
+Item Count
+frames 4
+smokers 7
+veils 9

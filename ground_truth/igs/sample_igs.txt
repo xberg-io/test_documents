@@ -1,0 +1,9 @@
+turbine blade report
+The narrow crew measured 6.3 vanes at the turbine before sunrise.
+Check the hubs
+Label the spinners
+Store the cowls
+Item Count
+hubs 4
+spinners 7
+cowls 9

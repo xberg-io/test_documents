@@ -1,0 +1,9 @@
+terrace planting report
+The sunny crew measured 4.2 squares at the terrace before sunrise.
+Check the herbs
+Label the trellises
+Store the urns
+Item Count
+herbs 4
+trellises 7
+urns 9

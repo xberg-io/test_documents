@@ -1,0 +1,9 @@
+pond stocking report
+The placid crew measured 250.5 fingerlings at the pond before sunrise.
+Check the nets
+Label the feeders
+Store the sluices
+Item Count
+nets 4
+feeders 7
+sluices 9

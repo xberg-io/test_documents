@@ -1,0 +1,9 @@
+plateau mapping report
+The windy crew measured 1.7 leagues at the plateau before sunrise.
+Check the flags
+Label the masts
+Store the beacons
+Item Count
+flags 4
+masts 7
+beacons 9

@@ -1,0 +1,9 @@
+stable feeding report
+The nimble crew measured 3.5 bales at the stable before sunrise.
+Check the buckets
+Label the halters
+Store the brushes
+Item Count
+buckets 4
+halters 7
+brushes 9

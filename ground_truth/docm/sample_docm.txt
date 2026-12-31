@@ -1,0 +1,9 @@
+printshop binding report
+The eager crew measured 1.8 reams at the printshop before sunrise.
+Check the staples
+Label the glue
+Store the covers
+Item Count
+staples 4
+glue 7
+covers 9

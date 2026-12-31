@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:4.0
+KIND:org
+FN:bakery flour report
+ORG:bakery flour report
+NOTE:The cheerful crew measured 12.6 kilograms at the bakery before sunrise
+ .\nCheck the trays\nLabel the ovens\nStore the scales\nItem Count\ntrays 4
+ \novens 7\nscales 9
+END:VCARD

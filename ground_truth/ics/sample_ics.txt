@@ -1,0 +1,9 @@
+library shelving report
+The patient crew measured 2.25 hours at the library before sunrise.
+Check the atlases
+Label the folders
+Store the stamps
+Item Count
+atlases 4
+folders 7
+stamps 9

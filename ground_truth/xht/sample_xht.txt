@@ -1,0 +1,9 @@
+marina mooring report
+The brisk crew measured 7.2 knots at the marina before sunrise.
+Check the cleats
+Label the fenders
+Store the pumps
+Item Count
+cleats 4
+fenders 7
+pumps 9
